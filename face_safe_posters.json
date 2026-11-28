@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-28T19:19:00+00:00",
+  "generatedAt": "2026-11-28T20:23:20.707Z",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -1260,9 +1260,9 @@
         },
         "trending": {
           "baseline": "/4o7wIbeTAqWs0Nya8DnwinyEgTr.jpg",
-          "posterPath": "/z5mg0VPTwznJziRLn6CPbRrkLMf.jpg",
-          "before": 0.015,
-          "after": 0,
+          "posterPath": "/4o7wIbeTAqWs0Nya8DnwinyEgTr.jpg",
+          "before": 0,
+          "after": 0.0146,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -1273,16 +1273,23 @@
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.75571,
+            "edgeStrength": 0.0312,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.7072,
             "edgeStrength": 0.03237,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.75571,
-            "edgeStrength": 0.0312,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46184290248,
+            "artifactId": 15279372423,
+            "similarity": 0.9992,
+            "previousSimilarity": 0.7807,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -6176,5 +6183,11 @@
         "to": "/rfrTOHci3qrmcZNLC9omMzK8QEt.jpg"
       }
     ]
+  },
+  "keyArtPriorityPromotion": {
+    "sourceRun": 46184290248,
+    "sourceArtifact": 15279372423,
+    "changed": 1,
+    "retained": 331
   }
 }
