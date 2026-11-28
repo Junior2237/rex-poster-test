@@ -739,6 +739,7 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
   var choice=rule&&rule.layouts&&rule.layouts[premiumPortrait?"trending":"top20"];
   if(!choice||choice.textCheck!=="clear"||choice.textModel!=="ppocrv3-en"||!/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(choice.posterPath||""))return artwork;
   if(choice.posterPath==="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg")return artwork;
+  if(key==="tv:291507"&&choice.posterPath==="/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg"&&choice.userException==="reject_previous_poster"&&choice.faceCheck==="overlap_detected")return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,userArtworkException:true});
   if(!(typeof choice.after==="number"&&choice.after>=0&&choice.after<=.04))return artwork;
   if(manifest.algorithm==="yunet-ppocr-v3"||manifest.algorithm==="yunet-ppocr-v4"||manifest.algorithm==="yunet-ppocr-v5"){
     if(choice.faceCheck!=="clear"||(choice.selection!=="confirmed"&&choice.selection!=="alternate"))return artwork;

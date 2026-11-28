@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-28T22:06:04.373Z",
+  "generatedAt": "2026-11-28T23:56:41.483Z",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -5317,31 +5317,35 @@
       "layouts": {
         "top20": {
           "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-          "posterPath": "/iAbat5mIHdWcnj0wZJ8847SOWVO.jpg",
-          "before": 0.229,
-          "after": 0,
+          "posterPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+          "before": 0,
+          "after": 1,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
-          "faceCheck": "clear",
-          "faceCount": 2,
-          "faceAssessment": "overlap_within_limit",
-          "width": 618,
-          "height": 927,
-          "selection": "alternate"
+          "faceCheck": "overlap_detected",
+          "faceAssessment": "explicit_user_exception",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate",
+          "userException": "reject_previous_poster",
+          "verificationRun": 46194990102,
+          "previousPath": "/iAbat5mIHdWcnj0wZJ8847SOWVO.jpg"
         },
         "trending": {
           "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-          "posterPath": "/iAbat5mIHdWcnj0wZJ8847SOWVO.jpg",
-          "before": 0.193,
-          "after": 0,
+          "posterPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+          "before": 0,
+          "after": 1,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
-          "faceCheck": "clear",
-          "faceCount": 2,
-          "faceAssessment": "overlap_within_limit",
-          "width": 618,
-          "height": 927,
-          "selection": "alternate"
+          "faceCheck": "overlap_detected",
+          "faceAssessment": "explicit_user_exception",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate",
+          "userException": "reject_previous_poster",
+          "verificationRun": 46194990102,
+          "previousPath": "/iAbat5mIHdWcnj0wZJ8847SOWVO.jpg"
         }
       }
     },
@@ -7110,5 +7114,13 @@
     "unresolved": [
       "tv:291507"
     ]
+  },
+  "targetedUserReplacement": {
+    "key": "tv:291507",
+    "from": "/iAbat5mIHdWcnj0wZJ8847SOWVO.jpg",
+    "to": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+    "layouts": 2,
+    "faceOverlapException": true,
+    "verificationRun": 46194990102
   }
 }
