@@ -17,9 +17,9 @@
  * - Genres and network metadata
  * - Permanent textless poster selections; no alternate poster fallback
  *
- * Daily TV Top 20: exact personal Trakt list order.
- * Daily movie Top 20: exact personal Trakt list order.
- * No independent rating reranking or substitute titles.
+ * Daily TV Top 20: 85% IMDb / 15% community quality when available.
+ * Daily movie Top 20: 90% normalized IMDb / 10% community quality,
+ * with outlier verification and community fallback; no substitute titles.
  * Source popularity determines membership and breaks exact score ties.
  * Optional Cinemeta IMDb fallback and per-title diagnostic logging.
  * All five other chart modules retain their existing ranking.
@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Fast Top 20 with native posters and compatible title logos",
   author: "Junior",
-  version: "3.6.19",
+  version: "3.6.20",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1184,34 +1184,77 @@ function rankDailyMovies(items, imdbRatings) {
   });
 }
 
-async function loadNativeList(mediaType,slug,params) {
-  var entries=await fetchTraktList(slug,mediaType,(params||{}).traktClientId);
-  if(!entries.length)throw new Error("Trakt returned no titles: "+slug);
-  var results=new Array(entries.length),next=0;
-  async function worker(){
-    while(next<entries.length){
-      var i=next++,entry=entries[i];
-      try{results[i]=await buildItem(entry,mediaType,false,false);}
-      catch(error){console.warn("Trakt item failed:",entry.rank,errorText(error));results[i]=null;}
+async function loadNativeList(
+  mediaType,
+  slug,
+  params
+) {
+  var entries = await fetchTraktList(
+    slug,
+    mediaType,
+    (params || {}).traktClientId
+  );
+
+  if (!entries.length) {
+    throw new Error(
+      "Trakt returned no titles: " + slug
+    );
+  }
+
+  // IMDb IDs are already present in the Trakt list, so retrieve ratings
+  // concurrently with artwork instead of adding a second serial stage.
+  var ratingCandidates = entries.map(function(entry) {
+    var row = entry.row;
+    var subject = row.movie || row.show || row;
+    var ids = subject.ids || row.ids || {};
+    return {
+      _dailyImdbId: String(ids.imdb || subject.imdb_id || subject.imdbId || ""),
+      mediaType: mediaType
+    };
+  });
+  var imdbRatingsPromise = fetchDailyImdbRatings(ratingCandidates).catch(function(error) {
+    console.warn("Daily IMDb ratings unavailable:", errorText(error));
+    return Object.create(null);
+  });
+
+  // Rolling bounded worker pool: no waiting for a slow item at each batch boundary.
+  var results = new Array(entries.length);
+  var next = 0;
+  async function worker() {
+    while (next < entries.length) {
+      var index = next++;
+      var entry = entries[index];
+      try {
+        results[index] = await buildItem(entry, mediaType, false, true);
+      } catch (error) {
+        console.warn("Item failed:", entry.rank, errorText(error));
+        results[index] = null;
+      }
     }
   }
-  var workers=[];
-  for(var w=0;w<Math.min(DAILY_WORKERS,entries.length);w++)workers.push(worker());
+  var workers = [];
+  for (var w = 0; w < Math.min(DAILY_WORKERS, entries.length); w++) workers.push(worker());
   await Promise.all(workers);
-  // Never substitute a chart item or independently reorder the personal list.
-  return results.filter(Boolean);
+  results = results.filter(Boolean);
+
+  var imdbRatings = await imdbRatingsPromise;
+  if (mediaType === "movie") {
+    imdbRatings = await completeDailyMovieRatings(results, imdbRatings);
+    return rankDailyMovies(results, imdbRatings);
+  }
+  return rankDailyItems(results, imdbRatings);
 }
 
 async function loadNativeMovies(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
-  return loadCachedRow("daily-movies-trakt-exact-v369", MAX_ITEMS, function() {
+  return loadCachedRow("daily-movies-trakt-ranked-v3620", MAX_ITEMS, function() {
     return loadNativeList("movie", MOVIES_LIST, params);
   });
 }
 
 async function loadNativeShows(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
-  return loadCachedRow("daily-shows-trakt-exact-v369", MAX_ITEMS, function() {
+  return loadCachedRow("daily-shows-trakt-ranked-v3620", MAX_ITEMS, function() {
     return loadNativeList("tv", TV_LIST, params);
   });
 }
