@@ -162,7 +162,7 @@ function tmdbPath(value) {
 }
 
 function tmdbUrl(path) {
-  return path ? TMDB_BASE + path : "";
+  return path==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg" ? path : (path ? TMDB_BASE + path : "");
 }
 
 function errorText(error) {
@@ -828,7 +828,7 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
   if(!artwork||!manifest||!manifest.overrides)return artwork;
   var key=mediaType+":"+tmdbId,rule=manifest.overrides[key];
   var choice=rule&&rule.layouts&&rule.layouts[premiumPortrait?"trending":"top20"];
-  if(!choice||choice.textCheck!=="clear"||choice.textModel!=="ppocrv3-en"||!/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(choice.posterPath||""))return artwork;
+  if(!choice||choice.textCheck!=="clear"||choice.textModel!=="ppocrv3-en"||!(/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(choice.posterPath||"")||(key==="tv:225171"&&choice.posterPath==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"&&choice.provider==="fanart")))return artwork;
   if(choice.posterPath==="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg")return artwork;
   if(key==="tv:291507"&&choice.posterPath==="/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg"&&choice.userException==="reject_previous_poster"&&choice.faceCheck==="overlap_detected")return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,userArtworkException:true});
   if(!(typeof choice.after==="number"&&choice.after>=0&&choice.after<=.04))return artwork;
@@ -840,7 +840,7 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
 }
 
 function hasEligibleTextlessPoster(artwork){
-  return !!(artwork&&!artwork.nativePosterOnly&&artwork.verifiedPoster===artwork.cleanPoster&&artwork.verifiedPoster!=="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"&&/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(artwork.cleanPoster||""));
+  return !!(artwork&&!artwork.nativePosterOnly&&artwork.verifiedPoster===artwork.cleanPoster&&artwork.verifiedPoster!=="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"&&(/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(artwork.cleanPoster||"")||artwork.cleanPoster==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"));
 }
 
 async function buildItem(

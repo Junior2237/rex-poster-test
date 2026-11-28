@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-28T23:56:41.483Z",
+  "generatedAt": "2026-11-28T23:59:19.560Z",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -373,7 +373,7 @@
       "layouts": {
         "top20": {
           "baseline": "/7mL0PR2jGC283JbPApFS8aJ2x1F.jpg",
-          "posterPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+          "posterPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
@@ -383,22 +383,22 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.1687,
-            "edgeStrength": 0.05788,
+            "score": 1.96284,
+            "edgeStrength": 0.04171,
             "width": 780,
             "height": 1170
           },
+          "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/cdGVNiyUt289DgopWUdImNVVDaw.jpg",
-            "previousSimilarity": 0.1647,
-            "similarity": 0.2031
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+            "similarity": 0.1903
           }
         },
         "trending": {
           "baseline": "/7mL0PR2jGC283JbPApFS8aJ2x1F.jpg",
-          "posterPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+          "posterPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
@@ -408,17 +408,17 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.1687,
-            "edgeStrength": 0.05788,
+            "score": 1.96284,
+            "edgeStrength": 0.04171,
             "width": 780,
             "height": 1170
           },
+          "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/cdGVNiyUt289DgopWUdImNVVDaw.jpg",
-            "previousSimilarity": 0.1647,
-            "similarity": 0.2031
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+            "similarity": 0.1903
           }
         }
       }
@@ -3517,7 +3517,7 @@
       "layouts": {
         "top20": {
           "baseline": "/A46i2ECLE1bVrl9YTWVnfBEWuzh.jpg",
-          "posterPath": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+          "posterPath": "/nyAgpa26J20KNwut1BFGlcoAJdg.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
@@ -3527,22 +3527,22 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.56775,
-            "edgeStrength": 0.0528,
+            "score": 2.40524,
+            "edgeStrength": 0.03773,
             "width": 780,
             "height": 1170
           },
+          "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/dTFeULXN1AIEinHLBNenk5ZSy7I.jpg",
-            "previousSimilarity": 0.2713,
-            "similarity": 0.2747
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+            "similarity": 0.9981
           }
         },
         "trending": {
           "baseline": "/A46i2ECLE1bVrl9YTWVnfBEWuzh.jpg",
-          "posterPath": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+          "posterPath": "/nyAgpa26J20KNwut1BFGlcoAJdg.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
@@ -3552,17 +3552,17 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.56775,
-            "edgeStrength": 0.0528,
+            "score": 2.40524,
+            "edgeStrength": 0.03773,
             "width": 780,
             "height": 1170
           },
+          "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/dTFeULXN1AIEinHLBNenk5ZSy7I.jpg",
-            "previousSimilarity": 0.2713,
-            "similarity": 0.2747
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+            "similarity": 0.9981
           }
         }
       }
@@ -5038,64 +5038,52 @@
       "layouts": {
         "top20": {
           "baseline": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
-          "posterPath": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+          "posterPath": "https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "width": 2000,
-          "height": 3000,
+          "width": 1000,
+          "height": 1426,
           "displayDetail": {
-            "score": 1.63374,
-            "edgeStrength": 0.04136,
+            "score": 1.68461,
+            "edgeStrength": 0.04165,
             "width": 780,
-            "height": 1170
+            "height": 1112
           },
+          "provider": "fanart",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/tG7HFLaP3bNiBkgJIbGdg87VhEw.jpg",
-            "previousSimilarity": 0.998,
-            "similarity": 0
-          },
-          "displayPreviousDetail": {
-            "score": 1.79369,
-            "edgeStrength": 0.04119,
-            "width": 780,
-            "height": 1170
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+            "similarity": 0.8933
           }
         },
         "trending": {
           "baseline": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
-          "posterPath": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+          "posterPath": "https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg",
           "before": 0,
           "after": 0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "width": 2000,
-          "height": 3000,
+          "width": 1000,
+          "height": 1426,
           "displayDetail": {
-            "score": 1.63374,
-            "edgeStrength": 0.04136,
+            "score": 1.68461,
+            "edgeStrength": 0.04165,
             "width": 780,
-            "height": 1170
+            "height": 1112
           },
+          "provider": "fanart",
           "userArtworkReplacement": {
-            "runId": 46186407408,
-            "artifactId": 15282660773,
-            "previousPath": "/tG7HFLaP3bNiBkgJIbGdg87VhEw.jpg",
-            "previousSimilarity": 0.998,
-            "similarity": 0
-          },
-          "displayPreviousDetail": {
-            "score": 1.79369,
-            "edgeStrength": 0.04119,
-            "width": 780,
-            "height": 1170
+            "runId": 46201402860,
+            "artifactId": 15286069470,
+            "previousPath": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+            "similarity": 0.8933
           }
         }
       }
@@ -7122,5 +7110,47 @@
     "layouts": 2,
     "faceOverlapException": true,
     "verificationRun": 46194990102
+  },
+  "multiProviderTargetedReplacement": {
+    "runId": 46201402860,
+    "artifactId": 15286069470,
+    "changes": [
+      {
+        "key": "movie:687163",
+        "layout": "top20",
+        "from": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+        "to": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg"
+      },
+      {
+        "key": "movie:687163",
+        "layout": "trending",
+        "from": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
+        "to": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg"
+      },
+      {
+        "key": "tv:225171",
+        "layout": "top20",
+        "from": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+        "to": "https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"
+      },
+      {
+        "key": "tv:225171",
+        "layout": "trending",
+        "from": "/g6y5N9aTnvgrI092oflyoK82IGj.jpg",
+        "to": "https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"
+      },
+      {
+        "key": "tv:202555",
+        "layout": "top20",
+        "from": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+        "to": "/nyAgpa26J20KNwut1BFGlcoAJdg.jpg"
+      },
+      {
+        "key": "tv:202555",
+        "layout": "trending",
+        "from": "/yqgVMFtpobM5BDrkjF7ONblqIpZ.jpg",
+        "to": "/nyAgpa26J20KNwut1BFGlcoAJdg.jpg"
+      }
+    ]
   }
 }
