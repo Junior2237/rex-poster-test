@@ -37,7 +37,7 @@ var BATCH_SIZE = 4;
 var CACHE_SECONDS = 1800;
 var ARTWORK_CACHE_SECONDS = 14400;
 var DAILY_WORKERS = 6;
-var STARTUP_CACHE_PREFIX = "rex-recovery-v3617:";
+var STARTUP_CACHE_PREFIX = "rex-recovery-v3618:";
 
 var TMDB_BASE =
   "https://image.tmdb.org/t/p/original";
@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Fast Top 20 with native posters and compatible title logos",
   author: "Junior",
-  version: "3.6.17",
+  version: "3.6.18",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -450,7 +450,7 @@ async function loadCachedRow(key, target, loader) {
   // The manifest version participates in the row-cache identity so a new
   // scheduled selection cannot be hidden by the module's old cached list.
   var manifest=await faceManifest();
-  key="locked-v3617:"+key;
+  key="locked-v3618:"+key;
   if(manifest&&manifest.generatedAt)key+=":"+manifest.generatedAt;
   var cached = startupCacheRead("row:" + key, CACHE_SECONDS);
   if (Array.isArray(cached) && cached.length === target) return cached;
@@ -773,7 +773,7 @@ async function artworkRegistry(){
   if(artworkRegistryPromise)return artworkRegistryPromise;
   artworkRegistryPromise=(async function(){
     try{
-      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3617",{headers:{Accept:"application/json"}}));
+      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3618",{headers:{Accept:"application/json"}}));
       if(data&&data.schemaVersion===1&&data.overrides&&typeof data.overrides==="object"){
         startupCacheWrite("registry-v3615",data);return data.overrides;
       }
@@ -809,16 +809,16 @@ function validFaceManifest(data){
 }
 async function faceManifest(){
   if(faceManifestMemory&&Date.now()-faceManifestAt<300000)return faceManifestMemory;
-  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3617",300));
+  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3618",300));
   if(cached)return cached;
   if(faceManifestPromise)return faceManifestPromise;
   faceManifestPromise=(async function(){
     var data=null;
     try{
-      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3617",{headers:{Accept:"application/json"}})));
+      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3618",{headers:{Accept:"application/json"}})));
     }catch(e){}
-    if(data)startupCacheWrite("face-manifest-recovery-v3617",data);
-    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3617",Infinity))||{overrides:{}};
+    if(data)startupCacheWrite("face-manifest-recovery-v3618",data);
+    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3618",Infinity))||{overrides:{}};
     faceManifestAt=Date.now();
     return faceManifestMemory;
   })();
