@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-28T20:23:20.707Z",
+  "generatedAt": "2026-11-28T21:43:11.757834+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -120,56 +120,64 @@
       "layouts": {
         "top20": {
           "baseline": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
-          "posterPath": "/x8NSkBCYPRUJYxFfNCv1LlaNpfP.jpg",
+          "posterPath": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.88772,
+            "edgeStrength": 0.05592,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.79344,
             "edgeStrength": 0.07701,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.88772,
-            "edgeStrength": 0.05592,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9972,
+            "previousSimilarity": 0.1991,
+            "reason": "key_art_improvement"
           }
         },
         "trending": {
           "baseline": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
-          "posterPath": "/x8NSkBCYPRUJYxFfNCv1LlaNpfP.jpg",
+          "posterPath": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.88772,
+            "edgeStrength": 0.05592,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.79344,
             "edgeStrength": 0.07701,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.88772,
-            "edgeStrength": 0.05592,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9972,
+            "previousSimilarity": 0.1991,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -234,56 +242,64 @@
       "layouts": {
         "top20": {
           "baseline": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
-          "posterPath": "/hRwSJg4Q9LUl36lqFHm0ou420oA.jpg",
+          "posterPath": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 3,
-          "faceAssessment": "overlap_within_limit",
-          "width": 1680,
-          "height": 2520,
+          "width": 2000,
+          "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.96104,
+            "edgeStrength": 0.04351,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.13807,
             "edgeStrength": 0.08208,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.96104,
-            "edgeStrength": 0.04351,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.4715,
+            "previousSimilarity": 0.1099,
+            "reason": "weak_match_recovery"
           }
         },
         "trending": {
           "baseline": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
-          "posterPath": "/hRwSJg4Q9LUl36lqFHm0ou420oA.jpg",
+          "posterPath": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 3,
-          "faceAssessment": "overlap_within_limit",
-          "width": 1680,
-          "height": 2520,
+          "width": 2000,
+          "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.96104,
+            "edgeStrength": 0.04351,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.13807,
             "edgeStrength": 0.08208,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.96104,
-            "edgeStrength": 0.04351,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.4715,
+            "previousSimilarity": 0.1099,
+            "reason": "weak_match_recovery"
           }
         }
       }
@@ -536,23 +552,51 @@
       "layouts": {
         "top20": {
           "baseline": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
-          "posterPath": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+          "posterPath": "/pcEDagiCAHs7kBrn11gVQoOkjz0.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.42639,
+            "edgeStrength": 0.04459,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9992,
+            "previousSimilarity": 0.183,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
-          "posterPath": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+          "posterPath": "/pcEDagiCAHs7kBrn11gVQoOkjz0.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.42639,
+            "edgeStrength": 0.04459,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9992,
+            "previousSimilarity": 0.183,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -1184,56 +1228,64 @@
       "layouts": {
         "top20": {
           "baseline": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-          "posterPath": "/pZ6rf4h2c4HyMEgDPudOIjzdAfB.jpg",
+          "posterPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.8789,
+            "edgeStrength": 0.07084,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.77432,
             "edgeStrength": 0.0338,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.89498,
-            "edgeStrength": 0.03598,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9979,
+            "previousSimilarity": 0.1607,
+            "reason": "key_art_improvement"
           }
         },
         "trending": {
           "baseline": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-          "posterPath": "/pZ6rf4h2c4HyMEgDPudOIjzdAfB.jpg",
+          "posterPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.8789,
+            "edgeStrength": 0.07084,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.77432,
             "edgeStrength": 0.0338,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.89498,
-            "edgeStrength": 0.03598,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9979,
+            "previousSimilarity": 0.1607,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -1324,23 +1376,51 @@
       "layouts": {
         "top20": {
           "baseline": "/sbTWI3BOkEsGeSzLjEBmkKIAwTp.jpg",
-          "posterPath": "/c6iv1EvwsmTRH4cqzwfDQf1O0NG.jpg",
+          "posterPath": "/r3QL8u5tdv4zIUnpEiJDvLMotTx.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 1332,
+          "height": 2000,
+          "displayDetail": {
+            "score": 1.74137,
+            "edgeStrength": 0.06888,
+            "width": 780,
+            "height": 1171
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9991,
+            "previousSimilarity": 0.097,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/sbTWI3BOkEsGeSzLjEBmkKIAwTp.jpg",
-          "posterPath": "/c6iv1EvwsmTRH4cqzwfDQf1O0NG.jpg",
+          "posterPath": "/r3QL8u5tdv4zIUnpEiJDvLMotTx.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 1332,
+          "height": 2000,
+          "displayDetail": {
+            "score": 1.74137,
+            "edgeStrength": 0.06888,
+            "width": 780,
+            "height": 1171
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9991,
+            "previousSimilarity": 0.097,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -1399,23 +1479,51 @@
       "layouts": {
         "top20": {
           "baseline": "/fIYsNCce4HdUiw5MEx2l3gZdAR7.jpg",
-          "posterPath": "/idfbOZ6QBziR6suqFGIMJsSk3lV.jpg",
+          "posterPath": "/263IoONvRa1OLQg5zU3ZuOAw9wI.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.16961,
+            "edgeStrength": 0.08495,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9982,
+            "previousSimilarity": 0.0901,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/fIYsNCce4HdUiw5MEx2l3gZdAR7.jpg",
-          "posterPath": "/idfbOZ6QBziR6suqFGIMJsSk3lV.jpg",
+          "posterPath": "/263IoONvRa1OLQg5zU3ZuOAw9wI.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.16961,
+            "edgeStrength": 0.08495,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9982,
+            "previousSimilarity": 0.0901,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -1424,42 +1532,60 @@
       "layouts": {
         "trending": {
           "baseline": "/8tI06eBsuHPStjP2x9V7aUo6Q4I.jpg",
-          "posterPath": "/pYu5uBU7TpflPvqijUwY1NvEchi.jpg",
+          "posterPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.48802,
+            "edgeStrength": 0.06822,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.72618,
             "edgeStrength": 0.04738,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.6198,
-            "edgeStrength": 0.03514,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.4087,
+            "previousSimilarity": 0.0,
+            "reason": "weak_match_recovery"
           }
         },
         "top20": {
           "baseline": "/eiU7F1MBfY88EQRxp5ykLWqqnTx.jpg",
-          "posterPath": "/pYu5uBU7TpflPvqijUwY1NvEchi.jpg",
-          "before": null,
-          "after": 0,
+          "posterPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.48802,
+            "edgeStrength": 0.06822,
+            "width": 780,
+            "height": 1170
+          },
+          "width": 2000,
+          "height": 3000,
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.4087,
+            "previousSimilarity": 0.0,
+            "reason": "weak_match_recovery"
+          },
+          "displayPreviousDetail": {
             "score": 3.72618,
             "edgeStrength": 0.04738,
             "width": 780,
@@ -1593,15 +1719,29 @@
       "layouts": {
         "trending": {
           "baseline": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
-          "posterPath": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
+          "posterPath": "/xMQPJ58oradSdkpkUagLkziOjDm.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed",
+          "selection": "alternate",
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 2.09968,
+            "edgeStrength": 0.0403,
+            "width": 780,
+            "height": 1170
+          },
+          "width": 2000,
+          "height": 3000,
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9698,
+            "previousSimilarity": 0.2882,
+            "reason": "key_art_improvement"
+          },
+          "displayPreviousDetail": {
             "score": 2.78746,
             "edgeStrength": 0.04976,
             "width": 780,
@@ -2084,9 +2224,9 @@
       "layouts": {
         "top20": {
           "baseline": "/A3LSzbNOitRlzmRlcEnpe0tAfBm.jpg",
-          "posterPath": "/8j1L7KrrD5lhyY7djEOpsZzpCXV.jpg",
+          "posterPath": "/kwh9Hdn2dT2I3AkJRUlAVlHFxbP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -2094,8 +2234,8 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.52053,
-            "edgeStrength": 0.04845,
+            "score": 1.84408,
+            "edgeStrength": 0.06376,
             "width": 780,
             "height": 1170
           },
@@ -2105,13 +2245,25 @@
             "similarity": 0.5871,
             "score": 63.71,
             "revision": 1
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.6814,
+            "previousSimilarity": 0.5871,
+            "reason": "key_art_improvement"
+          },
+          "displayPreviousDetail": {
+            "score": 2.52053,
+            "edgeStrength": 0.04845,
+            "width": 780,
+            "height": 1170
           }
         },
         "trending": {
           "baseline": "/A3LSzbNOitRlzmRlcEnpe0tAfBm.jpg",
-          "posterPath": "/8j1L7KrrD5lhyY7djEOpsZzpCXV.jpg",
+          "posterPath": "/kwh9Hdn2dT2I3AkJRUlAVlHFxbP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -2119,8 +2271,8 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.52053,
-            "edgeStrength": 0.04845,
+            "score": 1.84408,
+            "edgeStrength": 0.06376,
             "width": 780,
             "height": 1170
           },
@@ -2130,6 +2282,18 @@
             "similarity": 0.5871,
             "score": 63.71,
             "revision": 1
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.6814,
+            "previousSimilarity": 0.5871,
+            "reason": "key_art_improvement"
+          },
+          "displayPreviousDetail": {
+            "score": 2.52053,
+            "edgeStrength": 0.04845,
+            "width": 780,
+            "height": 1170
           }
         }
       }
@@ -2189,27 +2353,51 @@
       "layouts": {
         "trending": {
           "baseline": "/pv0NvyYW8sAVrFbOcnQgrGNMd0t.jpg",
-          "posterPath": "/eaX60GUoRHYCD3JAEtNFKrGpZeE.jpg",
-          "before": null,
-          "after": 0,
+          "posterPath": "/cNB10YFSs9ZvmZ2wN8bHXLZhNFd.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 1920,
+          "height": 2880,
+          "displayDetail": {
+            "score": 2.79179,
+            "edgeStrength": 0.05744,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.8808,
+            "previousSimilarity": 0.055,
+            "reason": "key_art_improvement"
+          }
         },
         "top20": {
           "baseline": "/pv0NvyYW8sAVrFbOcnQgrGNMd0t.jpg",
-          "posterPath": "/pv0NvyYW8sAVrFbOcnQgrGNMd0t.jpg",
+          "posterPath": "/cNB10YFSs9ZvmZ2wN8bHXLZhNFd.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
-          "width": 2000,
-          "height": 3000,
-          "selection": "confirmed"
+          "width": 1920,
+          "height": 2880,
+          "selection": "alternate",
+          "displayDetail": {
+            "score": 2.79179,
+            "edgeStrength": 0.05744,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.8808,
+            "previousSimilarity": 0.0989,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -2473,29 +2661,33 @@
         },
         "trending": {
           "baseline": "/pcTweebSCQYIbdpjbN3r0Tw8iI2.jpg",
-          "posterPath": "/zCROPC3TmgPL4AIyXGEP4wBPKVe.jpg",
+          "posterPath": "/6RmUnKyBfLu6MfC7sya2WXjyVut.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
-          "width": 1000,
-          "height": 1500,
+          "width": 2000,
+          "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 1.92319,
+            "edgeStrength": 0.06784,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 2.52057,
             "edgeStrength": 0.04287,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.00038,
-            "edgeStrength": 0.04677,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9988,
+            "previousSimilarity": 0.1837,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -2505,23 +2697,51 @@
       "layouts": {
         "top20": {
           "baseline": "/xHyWDAJ4Dz3eVUqEQ2HQ6pXISDL.jpg",
-          "posterPath": "/AsiPtN0mHVaofCT9BrKVMu4GeUB.jpg",
-          "before": null,
-          "after": 0.03,
+          "posterPath": "/cFgyvQS46P9KXdI8SwAYV3u02sJ.jpg",
+          "before": 0.03,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 1500,
+          "height": 2250,
+          "displayDetail": {
+            "score": 2.42618,
+            "edgeStrength": 0.05084,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9974,
+            "previousSimilarity": 0.0,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/xHyWDAJ4Dz3eVUqEQ2HQ6pXISDL.jpg",
-          "posterPath": "/AsiPtN0mHVaofCT9BrKVMu4GeUB.jpg",
-          "before": null,
-          "after": 0.03,
+          "posterPath": "/cFgyvQS46P9KXdI8SwAYV3u02sJ.jpg",
+          "before": 0.03,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 1500,
+          "height": 2250,
+          "displayDetail": {
+            "score": 2.42618,
+            "edgeStrength": 0.05084,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9974,
+            "previousSimilarity": 0.0,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -2530,9 +2750,9 @@
       "layouts": {
         "top20": {
           "baseline": "/AaY8qJx1KbOvZuAj1IIL5HTDjaP.jpg",
-          "posterPath": "/cJUUrY0xjX38xHTFd2zOLEcJirY.jpg",
+          "posterPath": "/sQvlqmky04B7MHgRsNIRJHGP0GP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -2540,8 +2760,8 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.0473,
-            "edgeStrength": 0.05468,
+            "score": 2.12421,
+            "edgeStrength": 0.05948,
             "width": 780,
             "height": 1170
           },
@@ -2551,13 +2771,25 @@
             "similarity": 0.8112,
             "score": 77.24,
             "revision": 1
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9881,
+            "previousSimilarity": 0.8126,
+            "reason": "key_art_improvement"
+          },
+          "displayPreviousDetail": {
+            "score": 2.0473,
+            "edgeStrength": 0.05468,
+            "width": 780,
+            "height": 1170
           }
         },
         "trending": {
           "baseline": "/AaY8qJx1KbOvZuAj1IIL5HTDjaP.jpg",
-          "posterPath": "/cJUUrY0xjX38xHTFd2zOLEcJirY.jpg",
+          "posterPath": "/sQvlqmky04B7MHgRsNIRJHGP0GP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -2565,8 +2797,8 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 2.0473,
-            "edgeStrength": 0.05468,
+            "score": 2.12421,
+            "edgeStrength": 0.05948,
             "width": 780,
             "height": 1170
           },
@@ -2576,6 +2808,18 @@
             "similarity": 0.8112,
             "score": 77.24,
             "revision": 1
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9881,
+            "previousSimilarity": 0.8126,
+            "reason": "key_art_improvement"
+          },
+          "displayPreviousDetail": {
+            "score": 2.0473,
+            "edgeStrength": 0.05468,
+            "width": 780,
+            "height": 1170
           }
         }
       }
@@ -2585,56 +2829,64 @@
       "layouts": {
         "top20": {
           "baseline": "/9WyCDqi6ogIWYCnlCLJfvNuR9dF.jpg",
-          "posterPath": "/mCOEjgLhWWtcX3qsZGANM5mjX8W.jpg",
+          "posterPath": "/nzugCQqynsUqrx1bnHVzHnrpbGP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 2.50902,
+            "edgeStrength": 0.04578,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.52881,
             "edgeStrength": 0.06609,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.60751,
-            "edgeStrength": 0.04859,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9964,
+            "previousSimilarity": 0.0892,
+            "reason": "key_art_improvement"
           }
         },
         "trending": {
           "baseline": "/9WyCDqi6ogIWYCnlCLJfvNuR9dF.jpg",
-          "posterPath": "/mCOEjgLhWWtcX3qsZGANM5mjX8W.jpg",
+          "posterPath": "/nzugCQqynsUqrx1bnHVzHnrpbGP.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 2.50902,
+            "edgeStrength": 0.04578,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.52881,
             "edgeStrength": 0.06609,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.60751,
-            "edgeStrength": 0.04859,
-            "width": 780,
-            "height": 1170
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9964,
+            "previousSimilarity": 0.0892,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -2797,23 +3049,51 @@
       "layouts": {
         "top20": {
           "baseline": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
-          "posterPath": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
+          "posterPath": "/cPhncXputO7my0G0oklYaXGBnEZ.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.17936,
+            "edgeStrength": 0.04953,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9947,
+            "previousSimilarity": 0.7445,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
-          "posterPath": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
+          "posterPath": "/cPhncXputO7my0G0oklYaXGBnEZ.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.17936,
+            "edgeStrength": 0.04953,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9947,
+            "previousSimilarity": 0.7445,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -3154,23 +3434,51 @@
       "layouts": {
         "top20": {
           "baseline": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
-          "posterPath": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
+          "posterPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.46426,
+            "edgeStrength": 0.03442,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 1.0,
+            "previousSimilarity": 0.2125,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
-          "posterPath": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
+          "posterPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.46426,
+            "edgeStrength": 0.03442,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 1.0,
+            "previousSimilarity": 0.2125,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -3258,23 +3566,51 @@
       "layouts": {
         "top20": {
           "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "/ipj4SerOtCTdIEqMuerAohD6Hfv.jpg",
-          "before": 0.375,
-          "after": 0,
+          "posterPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.86387,
+            "edgeStrength": 0.03829,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9962,
+            "previousSimilarity": 0.2058,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "/ipj4SerOtCTdIEqMuerAohD6Hfv.jpg",
-          "before": 0.283,
-          "after": 0,
+          "posterPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.86387,
+            "edgeStrength": 0.03829,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9962,
+            "previousSimilarity": 0.2058,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -3498,23 +3834,51 @@
       "layouts": {
         "top20": {
           "baseline": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
-          "posterPath": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
+          "posterPath": "/tJaYbbPUlbCesrJFiEYKDfiVa5a.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.30354,
+            "edgeStrength": 0.05798,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9985,
+            "previousSimilarity": 0.3081,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
-          "posterPath": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
+          "posterPath": "/tJaYbbPUlbCesrJFiEYKDfiVa5a.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 2.30354,
+            "edgeStrength": 0.05798,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9985,
+            "previousSimilarity": 0.3081,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -4028,13 +4392,27 @@
       "layouts": {
         "trending": {
           "baseline": "/d62YzdOrC4LfObyb2q1qGVxUvID.jpg",
-          "posterPath": "/w39fBQxL8rVqxC0PqcFkl8nEyBi.jpg",
-          "before": 1,
-          "after": 0,
+          "posterPath": "/691n42Ajo3Bt4KqmEdM1BbYd9OF.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.54112,
+            "edgeStrength": 0.04828,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.8977,
+            "previousSimilarity": 0.2583,
+            "reason": "key_art_improvement"
+          }
         },
         "top20": {
           "baseline": "/hckmpqmkWyj7ZNldWDdeccfbDB.jpg",
@@ -4325,56 +4703,64 @@
       "layouts": {
         "top20": {
           "baseline": "/7wKuuZvEh54r5LACiRLkCEAiKjp.jpg",
-          "posterPath": "/xiRvdKL1fGtaS4cTR5o7TViRq3E.jpg",
+          "posterPath": "/4uKCk1L5pVWxjwCxMsbfhxWesGd.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 2.35108,
+            "edgeStrength": 0.03542,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.61365,
             "edgeStrength": 0.06007,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.56476,
-            "edgeStrength": 0.05922,
-            "width": 780,
-            "height": 1114
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9991,
+            "previousSimilarity": 0.05,
+            "reason": "key_art_improvement"
           }
         },
         "trending": {
           "baseline": "/7wKuuZvEh54r5LACiRLkCEAiKjp.jpg",
-          "posterPath": "/xiRvdKL1fGtaS4cTR5o7TViRq3E.jpg",
+          "posterPath": "/4uKCk1L5pVWxjwCxMsbfhxWesGd.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
           "displayAuditVersion": 1,
           "displayDetail": {
+            "score": 2.35108,
+            "edgeStrength": 0.03542,
+            "width": 780,
+            "height": 1170
+          },
+          "displayPreviousDetail": {
             "score": 3.61365,
             "edgeStrength": 0.06007,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 1.56476,
-            "edgeStrength": 0.05922,
-            "width": 780,
-            "height": 1114
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9991,
+            "previousSimilarity": 0.05,
+            "reason": "key_art_improvement"
           }
         }
       }
@@ -4806,31 +5192,51 @@
       "layouts": {
         "top20": {
           "baseline": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
-          "posterPath": "/uUm4oooZLRcuutZ6JOAj8WOBy7n.jpg",
+          "posterPath": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
-          "width": 2000,
-          "height": 3000,
-          "selection": "alternate"
+          "width": 1600,
+          "height": 2400,
+          "selection": "alternate",
+          "displayDetail": {
+            "score": 2.27839,
+            "edgeStrength": 0.09155,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9879,
+            "previousSimilarity": 0.1148,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
-          "posterPath": "/uUm4oooZLRcuutZ6JOAj8WOBy7n.jpg",
+          "posterPath": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
-          "width": 2000,
-          "height": 3000,
-          "selection": "alternate"
+          "width": 1600,
+          "height": 2400,
+          "selection": "alternate",
+          "displayDetail": {
+            "score": 2.27839,
+            "edgeStrength": 0.09155,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9879,
+            "previousSimilarity": 0.1148,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -5004,31 +5410,51 @@
       "layouts": {
         "top20": {
           "baseline": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-          "posterPath": "/cwLLPcaJ0Z7T5Wg2TIETXacOKDa.jpg",
+          "posterPath": "/gH5580ALwx5aEVjl2gYr58RE6Af.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
-          "selection": "alternate"
+          "selection": "alternate",
+          "displayDetail": {
+            "score": 1.59211,
+            "edgeStrength": 0.02599,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9976,
+            "previousSimilarity": 0.185,
+            "reason": "key_art_improvement"
+          }
         },
         "trending": {
           "baseline": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-          "posterPath": "/cwLLPcaJ0Z7T5Wg2TIETXacOKDa.jpg",
+          "posterPath": "/gH5580ALwx5aEVjl2gYr58RE6Af.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
           "width": 2000,
           "height": 3000,
-          "selection": "alternate"
+          "selection": "alternate",
+          "displayDetail": {
+            "score": 1.59211,
+            "edgeStrength": 0.02599,
+            "width": 780,
+            "height": 1170
+          },
+          "keyArtPriority": {
+            "runId": 46186407408,
+            "similarity": 0.9976,
+            "previousSimilarity": 0.185,
+            "reason": "key_art_improvement"
+          }
         }
       }
     },
@@ -6189,5 +6615,382 @@
     "sourceArtifact": 15279372423,
     "changed": 1,
     "retained": 331
+  },
+  "keyArtFullRollout": {
+    "runId": 46186407408,
+    "snapshot": "31e32b0859f5d336b70662edc4e669bee1fc78be",
+    "changed": 41,
+    "retained": 291,
+    "changes": [
+      {
+        "key": "movie:1170608",
+        "layout": "trending",
+        "from": "/pYu5uBU7TpflPvqijUwY1NvEchi.jpg",
+        "to": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+        "oldSimilarity": 0.0,
+        "newSimilarity": 0.4087,
+        "reason": "weak_match_recovery"
+      },
+      {
+        "key": "movie:1170608",
+        "layout": "top20",
+        "from": "/pYu5uBU7TpflPvqijUwY1NvEchi.jpg",
+        "to": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+        "oldSimilarity": 0.0,
+        "newSimilarity": 0.4087,
+        "reason": "weak_match_recovery"
+      },
+      {
+        "key": "movie:1081003",
+        "layout": "top20",
+        "from": "/mCOEjgLhWWtcX3qsZGANM5mjX8W.jpg",
+        "to": "/nzugCQqynsUqrx1bnHVzHnrpbGP.jpg",
+        "oldSimilarity": 0.0892,
+        "newSimilarity": 0.9964,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1081003",
+        "layout": "trending",
+        "from": "/mCOEjgLhWWtcX3qsZGANM5mjX8W.jpg",
+        "to": "/nzugCQqynsUqrx1bnHVzHnrpbGP.jpg",
+        "oldSimilarity": 0.0892,
+        "newSimilarity": 0.9964,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1101383",
+        "layout": "top20",
+        "from": "/x8NSkBCYPRUJYxFfNCv1LlaNpfP.jpg",
+        "to": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
+        "oldSimilarity": 0.1991,
+        "newSimilarity": 0.9972,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1101383",
+        "layout": "trending",
+        "from": "/x8NSkBCYPRUJYxFfNCv1LlaNpfP.jpg",
+        "to": "/ffDlu6T4f3sxJqKzuzf0N5DFhBg.jpg",
+        "oldSimilarity": 0.1991,
+        "newSimilarity": 0.9972,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1195803",
+        "layout": "top20",
+        "from": "/pZ6rf4h2c4HyMEgDPudOIjzdAfB.jpg",
+        "to": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+        "oldSimilarity": 0.1607,
+        "newSimilarity": 0.9979,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1195803",
+        "layout": "trending",
+        "from": "/pZ6rf4h2c4HyMEgDPudOIjzdAfB.jpg",
+        "to": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+        "oldSimilarity": 0.1607,
+        "newSimilarity": 0.9979,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1204680",
+        "layout": "top20",
+        "from": "/xiRvdKL1fGtaS4cTR5o7TViRq3E.jpg",
+        "to": "/4uKCk1L5pVWxjwCxMsbfhxWesGd.jpg",
+        "oldSimilarity": 0.05,
+        "newSimilarity": 0.9991,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1204680",
+        "layout": "trending",
+        "from": "/xiRvdKL1fGtaS4cTR5o7TViRq3E.jpg",
+        "to": "/4uKCk1L5pVWxjwCxMsbfhxWesGd.jpg",
+        "oldSimilarity": 0.05,
+        "newSimilarity": 0.9991,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1226863",
+        "layout": "trending",
+        "from": "/zCROPC3TmgPL4AIyXGEP4wBPKVe.jpg",
+        "to": "/6RmUnKyBfLu6MfC7sya2WXjyVut.jpg",
+        "oldSimilarity": 0.1837,
+        "newSimilarity": 0.9988,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1263337",
+        "layout": "trending",
+        "from": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
+        "to": "/xMQPJ58oradSdkpkUagLkziOjDm.jpg",
+        "oldSimilarity": 0.2882,
+        "newSimilarity": 0.9698,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1280115",
+        "layout": "top20",
+        "from": "/hRwSJg4Q9LUl36lqFHm0ou420oA.jpg",
+        "to": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
+        "oldSimilarity": 0.1099,
+        "newSimilarity": 0.4715,
+        "reason": "weak_match_recovery"
+      },
+      {
+        "key": "movie:1280115",
+        "layout": "trending",
+        "from": "/hRwSJg4Q9LUl36lqFHm0ou420oA.jpg",
+        "to": "/yKUkPG3Es9YWWg68Nmz4TeYxiCb.jpg",
+        "oldSimilarity": 0.1099,
+        "newSimilarity": 0.4715,
+        "reason": "weak_match_recovery"
+      },
+      {
+        "key": "movie:1314481",
+        "layout": "top20",
+        "from": "/AsiPtN0mHVaofCT9BrKVMu4GeUB.jpg",
+        "to": "/cFgyvQS46P9KXdI8SwAYV3u02sJ.jpg",
+        "oldSimilarity": 0.0,
+        "newSimilarity": 0.9974,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1314481",
+        "layout": "trending",
+        "from": "/AsiPtN0mHVaofCT9BrKVMu4GeUB.jpg",
+        "to": "/cFgyvQS46P9KXdI8SwAYV3u02sJ.jpg",
+        "oldSimilarity": 0.0,
+        "newSimilarity": 0.9974,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1327819",
+        "layout": "top20",
+        "from": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
+        "to": "/cPhncXputO7my0G0oklYaXGBnEZ.jpg",
+        "oldSimilarity": 0.7445,
+        "newSimilarity": 0.9947,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1327819",
+        "layout": "trending",
+        "from": "/p5G1Fbn6hjQprNijkcjarf8FZWG.jpg",
+        "to": "/cPhncXputO7my0G0oklYaXGBnEZ.jpg",
+        "oldSimilarity": 0.7445,
+        "newSimilarity": 0.9947,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1595124",
+        "layout": "top20",
+        "from": "/idfbOZ6QBziR6suqFGIMJsSk3lV.jpg",
+        "to": "/263IoONvRa1OLQg5zU3ZuOAw9wI.jpg",
+        "oldSimilarity": 0.0901,
+        "newSimilarity": 0.9982,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1595124",
+        "layout": "trending",
+        "from": "/idfbOZ6QBziR6suqFGIMJsSk3lV.jpg",
+        "to": "/263IoONvRa1OLQg5zU3ZuOAw9wI.jpg",
+        "oldSimilarity": 0.0901,
+        "newSimilarity": 0.9982,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1765072",
+        "layout": "top20",
+        "from": "/cwLLPcaJ0Z7T5Wg2TIETXacOKDa.jpg",
+        "to": "/gH5580ALwx5aEVjl2gYr58RE6Af.jpg",
+        "oldSimilarity": 0.185,
+        "newSimilarity": 0.9976,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:1765072",
+        "layout": "trending",
+        "from": "/cwLLPcaJ0Z7T5Wg2TIETXacOKDa.jpg",
+        "to": "/gH5580ALwx5aEVjl2gYr58RE6Af.jpg",
+        "oldSimilarity": 0.185,
+        "newSimilarity": 0.9976,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:454639",
+        "layout": "top20",
+        "from": "/cJUUrY0xjX38xHTFd2zOLEcJirY.jpg",
+        "to": "/sQvlqmky04B7MHgRsNIRJHGP0GP.jpg",
+        "oldSimilarity": 0.8126,
+        "newSimilarity": 0.9881,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:454639",
+        "layout": "trending",
+        "from": "/cJUUrY0xjX38xHTFd2zOLEcJirY.jpg",
+        "to": "/sQvlqmky04B7MHgRsNIRJHGP0GP.jpg",
+        "oldSimilarity": 0.8126,
+        "newSimilarity": 0.9881,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:940721",
+        "layout": "top20",
+        "from": "/uUm4oooZLRcuutZ6JOAj8WOBy7n.jpg",
+        "to": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
+        "oldSimilarity": 0.1148,
+        "newSimilarity": 0.9879,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:940721",
+        "layout": "trending",
+        "from": "/uUm4oooZLRcuutZ6JOAj8WOBy7n.jpg",
+        "to": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
+        "oldSimilarity": 0.1148,
+        "newSimilarity": 0.9879,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "movie:948",
+        "layout": "trending",
+        "from": "/w39fBQxL8rVqxC0PqcFkl8nEyBi.jpg",
+        "to": "/691n42Ajo3Bt4KqmEdM1BbYd9OF.jpg",
+        "oldSimilarity": 0.2583,
+        "newSimilarity": 0.8977,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:125988",
+        "layout": "top20",
+        "from": "/ipj4SerOtCTdIEqMuerAohD6Hfv.jpg",
+        "to": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+        "oldSimilarity": 0.2058,
+        "newSimilarity": 0.9962,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:125988",
+        "layout": "trending",
+        "from": "/ipj4SerOtCTdIEqMuerAohD6Hfv.jpg",
+        "to": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+        "oldSimilarity": 0.2058,
+        "newSimilarity": 0.9962,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:30957",
+        "layout": "trending",
+        "from": "/eaX60GUoRHYCD3JAEtNFKrGpZeE.jpg",
+        "to": "/cNB10YFSs9ZvmZ2wN8bHXLZhNFd.jpg",
+        "oldSimilarity": 0.055,
+        "newSimilarity": 0.8808,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:30957",
+        "layout": "top20",
+        "from": "/pv0NvyYW8sAVrFbOcnQgrGNMd0t.jpg",
+        "to": "/cNB10YFSs9ZvmZ2wN8bHXLZhNFd.jpg",
+        "oldSimilarity": 0.0989,
+        "newSimilarity": 0.8808,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:310209",
+        "layout": "top20",
+        "from": "/c6iv1EvwsmTRH4cqzwfDQf1O0NG.jpg",
+        "to": "/r3QL8u5tdv4zIUnpEiJDvLMotTx.jpg",
+        "oldSimilarity": 0.097,
+        "newSimilarity": 0.9991,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:310209",
+        "layout": "trending",
+        "from": "/c6iv1EvwsmTRH4cqzwfDQf1O0NG.jpg",
+        "to": "/r3QL8u5tdv4zIUnpEiJDvLMotTx.jpg",
+        "oldSimilarity": 0.097,
+        "newSimilarity": 0.9991,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:84773",
+        "layout": "top20",
+        "from": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+        "to": "/pcEDagiCAHs7kBrn11gVQoOkjz0.jpg",
+        "oldSimilarity": 0.183,
+        "newSimilarity": 0.9992,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:84773",
+        "layout": "trending",
+        "from": "/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+        "to": "/pcEDagiCAHs7kBrn11gVQoOkjz0.jpg",
+        "oldSimilarity": 0.183,
+        "newSimilarity": 0.9992,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:94997",
+        "layout": "top20",
+        "from": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
+        "to": "/tJaYbbPUlbCesrJFiEYKDfiVa5a.jpg",
+        "oldSimilarity": 0.3081,
+        "newSimilarity": 0.9985,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:94997",
+        "layout": "trending",
+        "from": "/elwO2VlWzvUWsGGeeypZzpa61Jm.jpg",
+        "to": "/tJaYbbPUlbCesrJFiEYKDfiVa5a.jpg",
+        "oldSimilarity": 0.3081,
+        "newSimilarity": 0.9985,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:95350",
+        "layout": "top20",
+        "from": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
+        "to": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+        "oldSimilarity": 0.2125,
+        "newSimilarity": 1.0,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:95350",
+        "layout": "trending",
+        "from": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
+        "to": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+        "oldSimilarity": 0.2125,
+        "newSimilarity": 1.0,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:95480",
+        "layout": "top20",
+        "from": "/8j1L7KrrD5lhyY7djEOpsZzpCXV.jpg",
+        "to": "/kwh9Hdn2dT2I3AkJRUlAVlHFxbP.jpg",
+        "oldSimilarity": 0.5871,
+        "newSimilarity": 0.6814,
+        "reason": "key_art_improvement"
+      },
+      {
+        "key": "tv:95480",
+        "layout": "trending",
+        "from": "/8j1L7KrrD5lhyY7djEOpsZzpCXV.jpg",
+        "to": "/kwh9Hdn2dT2I3AkJRUlAVlHFxbP.jpg",
+        "oldSimilarity": 0.5871,
+        "newSimilarity": 0.6814,
+        "reason": "key_art_improvement"
+      }
+    ]
   }
 }
