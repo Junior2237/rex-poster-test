@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T06:26:40.270450+00:00",
+  "generatedAt": "2026-11-29T13:51:04.915509+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -3661,59 +3661,6 @@
         }
       }
     },
-    "tv:125988": {
-      "title": "Silo",
-      "layouts": {
-        "top20": {
-          "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
-          "before": 0,
-          "after": 0,
-          "textCheck": "clear",
-          "textModel": "ppocrv3-en",
-          "faceCheck": "clear",
-          "selection": "alternate",
-          "width": 1000,
-          "height": 1426,
-          "displayDetail": {
-            "score": 1.65175,
-            "edgeStrength": 0.04217,
-            "width": 780,
-            "height": 1112
-          },
-          "provider": "fanart",
-          "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
-            "similarity": 0.9874
-          }
-        },
-        "trending": {
-          "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
-          "before": 0,
-          "after": 0,
-          "textCheck": "clear",
-          "textModel": "ppocrv3-en",
-          "faceCheck": "clear",
-          "selection": "alternate",
-          "width": 1000,
-          "height": 1426,
-          "displayDetail": {
-            "score": 1.65175,
-            "edgeStrength": 0.04217,
-            "width": 780,
-            "height": 1112
-          },
-          "provider": "fanart",
-          "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
-            "similarity": 0.9874
-          }
-        }
-      }
-    },
     "tv:245927": {
       "title": "Paradise",
       "layouts": {
@@ -4059,18 +4006,6 @@
           "height": 1152,
           "selection": "alternate"
         }
-      },
-      "customDisplayPoster": {
-        "url": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/670f05177469e.jpg",
-        "provider": "tvdb",
-        "width": 680,
-        "height": 1000,
-        "textCheck": "clear",
-        "textModel": "ppocrv3-en",
-        "faceRisk": 0,
-        "sourceRun": 46218672678,
-        "mode": "custom-renderer-only",
-        "nativeFallback": "existing-layout"
       }
     },
     "tv:136315": {
@@ -6353,65 +6288,142 @@
         }
       }
     },
-    "tv:291507": {
-      "title": "The Body",
+    "movie:562": {
+      "title": "Die Hard",
       "layouts": {
         "top20": {
-          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-          "posterPath": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
-          "before": 1,
-          "after": 0.14552217568487025,
-          "textCheck": "text",
+          "baseline": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+          "posterPath": "/hHr1FzYoZuVCJOTaAwnXZSl4j7.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
           "textModel": "ppocrv3-en",
-          "faceCheck": "overlap_detected",
-          "selection": "alternate",
-          "width": 1080,
-          "height": 1620,
-          "displayDetail": {
-            "score": 2.48294,
-            "edgeStrength": 0.02692,
-            "width": 780,
-            "height": 1170
-          },
-          "provider": "tmdb",
-          "userArtworkReplacement": {
-            "runId": 46213384777,
-            "previousPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
-            "similarity": 0.264
-          },
-          "userException": "reject_previous_poster"
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
         },
         "trending": {
-          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-          "posterPath": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
-          "before": 1,
-          "after": 0.10144445891409637,
-          "textCheck": "text",
+          "baseline": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+          "posterPath": "/hHr1FzYoZuVCJOTaAwnXZSl4j7.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
           "textModel": "ppocrv3-en",
-          "faceCheck": "overlap_detected",
-          "selection": "alternate",
-          "width": 1080,
-          "height": 1620,
-          "displayDetail": {
-            "score": 2.48294,
-            "edgeStrength": 0.02692,
-            "width": 780,
-            "height": 1170
-          },
-          "provider": "tmdb",
-          "userArtworkReplacement": {
-            "runId": 46213384777,
-            "previousPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
-            "similarity": 0.264
-          },
-          "userException": "reject_previous_poster"
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:274660": {
+      "title": "The Melody of Love",
+      "layouts": {
+        "top20": {
+          "baseline": "/vpHXzr2IHLW6wJOeGkinQYhkLmF.jpg",
+          "posterPath": "/qNkVlXYjDELiuJixgXzszrhJIyG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vpHXzr2IHLW6wJOeGkinQYhkLmF.jpg",
+          "posterPath": "/qNkVlXYjDELiuJixgXzszrhJIyG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:312580": {
+      "title": "The Grim Lover",
+      "layouts": {
+        "top20": {
+          "baseline": "/5w4AUtfUuiDcqMnCOPHwCJPJsrz.jpg",
+          "posterPath": "/e0gx2BUXzAPz9YYdEfMMWVXPH1i.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/5w4AUtfUuiDcqMnCOPHwCJPJsrz.jpg",
+          "posterPath": "/e0gx2BUXzAPz9YYdEfMMWVXPH1i.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:125988": {
+      "title": "Silo",
+      "layouts": {
+        "top20": {
+          "baseline": "/cxB16Cc7xZuqWgNDo7QlqLMlinu.jpg",
+          "posterPath": "/tyf3xtT7X0W6iRyIjghEl5An7Co.jpg",
+          "before": 0.375,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/cxB16Cc7xZuqWgNDo7QlqLMlinu.jpg",
+          "posterPath": "/tyf3xtT7X0W6iRyIjghEl5An7Co.jpg",
+          "before": 0.284,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
         }
       }
     }
   },
   "textScreening": {
-    "clear": 9,
-    "text": 687,
+    "clear": 7,
+    "text": 785,
     "unknown": 0
   },
   "unresolved": {
@@ -6440,6 +6452,11 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "movie:1329471": {
+      "title": "Carolina Caroline",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
@@ -6447,6 +6464,11 @@
     },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:291507": {
+      "title": "The Body",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -6460,29 +6482,44 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:339503": {
-      "title": "The Circle",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:298852": {
-      "title": "WAR",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1269325": {
       "title": "Drishyam: The Conclusion",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:314360": {
+      "title": "YAGA",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1643567": {
+      "title": "Ghosts: The Possession of Button House",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:292044": {
+      "title": "The Story Untold",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1811599": {
+      "title": "Tyson Fury",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:87007": {
+      "title": "Martial Universe",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:314360": {
-      "title": "YAGA",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:292742": {
@@ -6525,498 +6562,5 @@
       "status": "unresolved",
       "mode": "excluded"
     }
-  },
-  "bodyReplacement": {
-    "runId": 46213384777,
-    "reference": "577cd4b931191e2f9ca1e082c83a8362d84368dc",
-    "changes": [
-      {
-        "key": "tv:291507",
-        "title": "The Body",
-        "layout": "top20",
-        "from": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
-        "to": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
-        "provider": "tmdb",
-        "width": 1080,
-        "height": 1620,
-        "similarity": 0.264,
-        "textCheck": "text",
-        "faceRisk": 0.14552217568487025,
-        "exception": true
-      },
-      {
-        "key": "tv:291507",
-        "title": "The Body",
-        "layout": "trending",
-        "from": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
-        "to": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
-        "provider": "tmdb",
-        "width": 1080,
-        "height": 1620,
-        "similarity": 0.264,
-        "textCheck": "text",
-        "faceRisk": 0.10144445891409637,
-        "exception": true
-      }
-    ],
-    "retained": []
-  },
-  "remainingEightReplacement": {
-    "runId": 46214394354,
-    "reference": "577cd4b931191e2f9ca1e082c83a8362d84368dc",
-    "changes": [
-      {
-        "key": "movie:687163",
-        "title": "Project Hail Mary",
-        "layout": "top20",
-        "from": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
-        "to": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.19,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:687163",
-        "title": "Project Hail Mary",
-        "layout": "trending",
-        "from": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
-        "to": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.19,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1170608",
-        "title": "Dune: Part Three",
-        "layout": "trending",
-        "from": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
-        "to": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.169,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1170608",
-        "title": "Dune: Part Three",
-        "layout": "top20",
-        "from": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
-        "to": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.169,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:326247",
-        "title": "Fool Night",
-        "layout": "top20",
-        "from": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
-        "to": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
-        "provider": "tmdb",
-        "width": 1200,
-        "height": 1800,
-        "similarity": 0.0509,
-        "textCheck": "clear",
-        "faceRisk": 0.022150274074026366,
-        "exception": false
-      },
-      {
-        "key": "tv:326247",
-        "title": "Fool Night",
-        "layout": "trending",
-        "from": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
-        "to": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
-        "provider": "tmdb",
-        "width": 1200,
-        "height": 1800,
-        "similarity": 0.0509,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:157741",
-        "title": "Landman",
-        "layout": "top20",
-        "from": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
-        "to": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.2555,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:157741",
-        "title": "Landman",
-        "layout": "trending",
-        "from": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
-        "to": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.2555,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1275779",
-        "title": "Disclosure Day",
-        "layout": "top20",
-        "from": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-        "to": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.066,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1275779",
-        "title": "Disclosure Day",
-        "layout": "trending",
-        "from": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-        "to": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.066,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:125988",
-        "title": "Silo",
-        "layout": "top20",
-        "from": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
-        "to": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
-        "provider": "fanart",
-        "width": 1000,
-        "height": 1426,
-        "similarity": 0.9874,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:125988",
-        "title": "Silo",
-        "layout": "trending",
-        "from": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
-        "to": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
-        "provider": "fanart",
-        "width": 1000,
-        "height": 1426,
-        "similarity": 0.9874,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:936075",
-        "title": "Michael",
-        "layout": "top20",
-        "from": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
-        "to": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9751,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:936075",
-        "title": "Michael",
-        "layout": "trending",
-        "from": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
-        "to": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9751,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      }
-    ],
-    "retained": [
-      {
-        "key": "tv:2190",
-        "reason": "no eligible alternative in every layout"
-      }
-    ]
-  },
-  "clayfaceReplacement": {
-    "runId": 46216605550,
-    "reference": "b20c6622b9ecf26fca7ca4a87ac4a6f1f21d141e",
-    "changes": [
-      {
-        "key": "movie:1400940",
-        "title": "Clayface",
-        "layout": "top20",
-        "from": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
-        "to": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9966,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1400940",
-        "title": "Clayface",
-        "layout": "trending",
-        "from": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
-        "to": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9966,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      }
-    ],
-    "retained": []
-  },
-  "fourTitleReplacement": {
-    "runId": 46218672678,
-    "reference": "c701eb3d56e2155aea5636d7602d7399ff103f4a",
-    "changes": [
-      {
-        "key": "movie:1195803",
-        "title": "Wicker",
-        "layout": "top20",
-        "from": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
-        "to": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9979,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1195803",
-        "title": "Wicker",
-        "layout": "trending",
-        "from": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
-        "to": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.9979,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1275779",
-        "title": "Disclosure Day",
-        "layout": "top20",
-        "from": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-        "to": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "movie:1275779",
-        "title": "Disclosure Day",
-        "layout": "trending",
-        "from": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-        "to": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:250923",
-        "title": "Nobody Wants This",
-        "layout": "trending",
-        "from": "/pb7ZRFWp9Y3gre049cpiarjUXhh.jpg",
-        "to": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
-        "provider": "tvdb",
-        "width": 680,
-        "height": 1000,
-        "similarity": 0.1847,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:250923",
-        "title": "Nobody Wants This",
-        "layout": "top20",
-        "from": "/uOsvjNjYYshi44tR5onbTGAiexS.jpg",
-        "to": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
-        "provider": "tvdb",
-        "width": 680,
-        "height": 1000,
-        "similarity": 0.1847,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      }
-    ],
-    "retained": [
-      {
-        "key": "tv:226637",
-        "reason": "no eligible alternative in every layout"
-      }
-    ]
-  },
-  "nobodyWantsThisRecovery": {
-    "reference": "c701eb3d56e2155aea5636d7602d7399ff103f4a",
-    "restoredPaths": [
-      "/pb7ZRFWp9Y3gre049cpiarjUXhh.jpg",
-      "/uOsvjNjYYshi44tR5onbTGAiexS.jpg"
-    ],
-    "previousReplacement": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
-    "reason": "Restore prior TMDB artwork after user reported disappearance"
-  },
-  "twoTvReplacement": {
-    "runId": 46221476131,
-    "reference": "c1a97f46eb78f635a88319e099ba463a6fe2fc02",
-    "changes": [
-      {
-        "key": "tv:203857",
-        "title": "The Diplomat",
-        "layout": "top20",
-        "from": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-        "to": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      },
-      {
-        "key": "tv:203857",
-        "title": "The Diplomat",
-        "layout": "trending",
-        "from": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-        "to": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0,
-        "textCheck": "clear",
-        "faceRisk": 0,
-        "exception": false
-      }
-    ],
-    "retained": [
-      {
-        "key": "tv:250923",
-        "reason": "no eligible alternative in every layout"
-      }
-    ]
-  },
-  "lanternsReplacement": {
-    "runId": 46232941729,
-    "reference": "c9b63e2d047505288cd268775d8bb79943248bed",
-    "changes": [
-      {
-        "key": "tv:95350",
-        "title": "Lanterns",
-        "layout": "top20",
-        "from": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
-        "to": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.2494,
-        "textCheck": "clear",
-        "faceRisk": 0.0,
-        "exception": false
-      },
-      {
-        "key": "tv:95350",
-        "title": "Lanterns",
-        "layout": "trending",
-        "from": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
-        "to": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
-        "provider": "tmdb",
-        "width": 2000,
-        "height": 3000,
-        "similarity": 0.2494,
-        "textCheck": "clear",
-        "faceRisk": 0.0,
-        "exception": false
-      }
-    ],
-    "retained": []
-  },
-  "foolNightReplacement": {
-    "runId": 46233439219,
-    "reference": "0db3cb58f4ae9b0b4bde85ca748427cf2e02a5da",
-    "changes": [
-      {
-        "key": "tv:326247",
-        "title": "Fool Night",
-        "layout": "top20",
-        "from": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
-        "to": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
-        "provider": "tmdb",
-        "width": 1200,
-        "height": 1800,
-        "similarity": 0.0,
-        "textCheck": "clear",
-        "faceRisk": 0.0,
-        "exception": false
-      },
-      {
-        "key": "tv:326247",
-        "title": "Fool Night",
-        "layout": "trending",
-        "from": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
-        "to": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
-        "provider": "tmdb",
-        "width": 1200,
-        "height": 1800,
-        "similarity": 0.0,
-        "textCheck": "clear",
-        "faceRisk": 0.0,
-        "exception": false
-      }
-    ],
-    "retained": []
   }
 }
