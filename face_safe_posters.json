@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T02:38:32.044427+00:00",
+  "generatedAt": "2026-11-29T03:08:11.014827+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -1256,64 +1256,50 @@
       "layouts": {
         "top20": {
           "baseline": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-          "posterPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+          "posterPath": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
           "width": 2000,
           "height": 3000,
-          "displayAuditVersion": 1,
           "displayDetail": {
-            "score": 1.8789,
-            "edgeStrength": 0.07084,
+            "score": 1.78824,
+            "edgeStrength": 0.03581,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.77432,
-            "edgeStrength": 0.0338,
-            "width": 780,
-            "height": 1170
-          },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.9979,
-            "previousSimilarity": 0.1607,
-            "reason": "key_art_improvement"
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46218672678,
+            "previousPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+            "similarity": 0.9979
           }
         },
         "trending": {
           "baseline": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
-          "posterPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+          "posterPath": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
           "width": 2000,
           "height": 3000,
-          "displayAuditVersion": 1,
           "displayDetail": {
-            "score": 1.8789,
-            "edgeStrength": 0.07084,
+            "score": 1.78824,
+            "edgeStrength": 0.03581,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 2.77432,
-            "edgeStrength": 0.0338,
-            "width": 780,
-            "height": 1170
-          },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.9979,
-            "previousSimilarity": 0.1607,
-            "reason": "key_art_improvement"
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46218672678,
+            "previousPath": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+            "similarity": 0.9979
           }
         }
       }
@@ -2520,8 +2506,8 @@
       "layouts": {
         "top20": {
           "baseline": "/701aTHRSfEm2IHchyMXoZt4T1yV.jpg",
-          "posterPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-          "before": 0,
+          "posterPath": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
+          "before": 0.0,
           "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
@@ -2530,22 +2516,22 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.4567,
-            "edgeStrength": 0.03223,
+            "score": 1.2049,
+            "edgeStrength": 0.02442,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-            "similarity": 0.066
+            "runId": 46218672678,
+            "previousPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+            "similarity": 0.0
           }
         },
         "trending": {
           "baseline": "/701aTHRSfEm2IHchyMXoZt4T1yV.jpg",
-          "posterPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
-          "before": 0,
+          "posterPath": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
+          "before": 0.0,
           "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
@@ -2554,16 +2540,16 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.4567,
-            "edgeStrength": 0.03223,
+            "score": 1.2049,
+            "edgeStrength": 0.02442,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-            "similarity": 0.066
+            "runId": 46218672678,
+            "previousPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+            "similarity": 0.0
           }
         }
       }
@@ -4051,27 +4037,51 @@
       "layouts": {
         "trending": {
           "baseline": "/43vUlUQJ7OCfcFV1fMJhddC0TPN.jpg",
-          "posterPath": "/pb7ZRFWp9Y3gre049cpiarjUXhh.jpg",
-          "before": 0,
-          "after": 0.005,
+          "posterPath": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
+          "before": 0.005,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 680,
+          "height": 1000,
+          "displayDetail": {
+            "score": 2.25506,
+            "edgeStrength": 0.07093,
+            "width": 680,
+            "height": 1000
+          },
+          "provider": "tvdb",
+          "userArtworkReplacement": {
+            "runId": 46218672678,
+            "previousPath": "/pb7ZRFWp9Y3gre049cpiarjUXhh.jpg",
+            "similarity": 0.1847
+          }
         },
         "top20": {
           "baseline": "/xcWMs3eNj7mG3jPCwZCCAXNT6Rr.jpg",
-          "posterPath": "/uOsvjNjYYshi44tR5onbTGAiexS.jpg",
-          "before": 0.093,
-          "after": 0,
+          "posterPath": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 2,
-          "faceAssessment": "overlap_within_limit",
-          "width": 768,
-          "height": 1152,
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 680,
+          "height": 1000,
+          "displayDetail": {
+            "score": 2.25506,
+            "edgeStrength": 0.07093,
+            "width": 680,
+            "height": 1000
+          },
+          "provider": "tvdb",
+          "userArtworkReplacement": {
+            "runId": 46218672678,
+            "previousPath": "/uOsvjNjYYshi44tR5onbTGAiexS.jpg",
+            "similarity": 0.1847
+          }
         }
       }
     },
@@ -6777,5 +6787,101 @@
       }
     ],
     "retained": []
+  },
+  "fourTitleReplacement": {
+    "runId": 46218672678,
+    "reference": "c701eb3d56e2155aea5636d7602d7399ff103f4a",
+    "changes": [
+      {
+        "key": "movie:1195803",
+        "title": "Wicker",
+        "layout": "top20",
+        "from": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+        "to": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9979,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1195803",
+        "title": "Wicker",
+        "layout": "trending",
+        "from": "/bmKi51fcW1pAGtq67OPMi6xD3fW.jpg",
+        "to": "/18U1TLC154qmWPXuiMt8PiFi83v.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9979,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1275779",
+        "title": "Disclosure Day",
+        "layout": "top20",
+        "from": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+        "to": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.0,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1275779",
+        "title": "Disclosure Day",
+        "layout": "trending",
+        "from": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+        "to": "/oSMAJE6ENRzYjFhfz94XwRWgAP7.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.0,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:250923",
+        "title": "Nobody Wants This",
+        "layout": "trending",
+        "from": "/pb7ZRFWp9Y3gre049cpiarjUXhh.jpg",
+        "to": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "similarity": 0.1847,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:250923",
+        "title": "Nobody Wants This",
+        "layout": "top20",
+        "from": "/uOsvjNjYYshi44tR5onbTGAiexS.jpg",
+        "to": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "similarity": 0.1847,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": [
+      {
+        "key": "tv:226637",
+        "reason": "no eligible alternative in every layout"
+      }
+    ]
   }
 }
