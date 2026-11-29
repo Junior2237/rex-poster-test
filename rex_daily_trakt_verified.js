@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Verified personal Trakt daily lists with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.7.11",
+  version: "3.7.12",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -676,17 +676,17 @@ function selectHuntingWivesStill(episode, excluded){
 
 var artworkRegistryPromise=null;
 async function artworkRegistry(){
-  var cached=startupCacheRead("registry-v3626",300);
+  var cached=startupCacheRead("registry-v3627",300);
   if(cached&&cached.schemaVersion===1&&cached.overrides)return cached.overrides;
   if(artworkRegistryPromise)return artworkRegistryPromise;
   artworkRegistryPromise=(async function(){
     try{
-      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3626",{headers:{Accept:"application/json"}}));
+      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3627",{headers:{Accept:"application/json"}}));
       if(data&&data.schemaVersion===1&&data.overrides&&typeof data.overrides==="object"){
-        startupCacheWrite("registry-v3626",data);return data.overrides;
+        startupCacheWrite("registry-v3627",data);return data.overrides;
       }
     }catch(e){}
-    var lastKnown=startupCacheRead("registry-v3626",Infinity);
+    var lastKnown=startupCacheRead("registry-v3627",Infinity);
     return lastKnown&&lastKnown.overrides||{"tv:244447":{"title":"The Hunting Wives","logoPath":"/dT0HdklknEGQYkn1dNACIs4IeAt.png","revision":3,"logoAlternates":["/vuIB3iTCnBXkSo4eYoCY8fZ3SXU.png","/5qE6Fm2d9fbH8m72kDPi40msky9.png"]},"movie:13963":{"title":"The Last Waltz","logoPath":"/dI3b6DHMYGZDyZMfSqq8hHNrFBi.png","revision":3,"logoAlternates":["/z0mhltWcY0kIpdRTPpdpTfD9Ks.png"],"autoLogo":true},"movie:9089":{"title":"Home for the Holidays","logoPath":"/AtMN8tMKMQ8PDo760zKoLkRl4LA.png","revision":2,"logoAlternates":["/gkbavCi5ubuVp9XleopJDuWPplT.png","/buEFy3l1eKjoM5PfxUuuEhiHKLS.png"]},"movie:950237":{"title":"The 90s Club","requireManualLogo":true,"revision":1}};
   })();
   try{return await artworkRegistryPromise;}finally{artworkRegistryPromise=null;}
@@ -717,16 +717,16 @@ function validFaceManifest(data){
 }
 async function faceManifest(){
   if(faceManifestMemory&&Date.now()-faceManifestAt<300000)return faceManifestMemory;
-  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3626",300));
+  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3627",300));
   if(cached)return cached;
   if(faceManifestPromise)return faceManifestPromise;
   faceManifestPromise=(async function(){
     var data=null;
     try{
-      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3626",{headers:{Accept:"application/json"}})));
+      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3627",{headers:{Accept:"application/json"}})));
     }catch(e){}
-    if(data)startupCacheWrite("face-manifest-recovery-v3626",data);
-    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3626",Infinity))||{overrides:{}};
+    if(data)startupCacheWrite("face-manifest-recovery-v3627",data);
+    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3627",Infinity))||{overrides:{}};
     faceManifestAt=Date.now();
     return faceManifestMemory;
   })();
@@ -743,7 +743,7 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
   if(manifest.algorithm==="yunet-ppocr-v3"||manifest.algorithm==="yunet-ppocr-v4"||manifest.algorithm==="yunet-ppocr-v5"){
     if(choice.faceCheck!=="clear"||(choice.selection!=="confirmed"&&choice.selection!=="alternate"))return artwork;
   }else if(!(Number(choice.before)>=.12&&Number(choice.before)-choice.after>=.10))return artwork;
-  var custom=(key==="tv:250923"||key==="tv:95350")&&rule.customDisplayPoster;
+  var custom=(key==="tv:250923"||key==="tv:95350"||key==="tv:326247")&&rule.customDisplayPoster;
   var external=custom&&custom.mode==="custom-renderer-only"&&["tvdb","fanart","tvmaze"].indexOf(custom.provider)>=0&&custom.textCheck==="clear"&&custom.textModel==="ppocrv3-en"&&typeof custom.faceRisk==="number"&&custom.faceRisk>=0&&custom.faceRisk<=.04&&approvedPosterRef(custom.url)&&/^https:/i.test(custom.url)?custom.url:"";
   return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,rexCustomPoster:external});
 }
@@ -848,7 +848,7 @@ async function buildItem(
     item.backdropPath = artwork.cleanPoster;
     item.backdropPaths = nativeArtworkBundle(artwork);
     item.cleanPosterAlternates = [];
-    if(mediaType==="tv"&&["250923","95350"].indexOf(String(tmdbId))>=0&&artwork.rexCustomPoster){
+    if(mediaType==="tv"&&["250923","95350","326247"].indexOf(String(tmdbId))>=0&&artwork.rexCustomPoster){
       item.rexPosterOverride=artwork.rexCustomPoster;
       item.lockedPosterPath=artwork.rexCustomPoster;
     }

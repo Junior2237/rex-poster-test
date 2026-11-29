@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T06:21:20.051476+00:00",
+  "generatedAt": "2026-11-29T06:26:40.270450+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -5396,9 +5396,9 @@
       "layouts": {
         "top20": {
           "baseline": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-          "posterPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
-          "before": 0,
-          "after": 0.022150274074026366,
+          "posterPath": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
+          "before": 0.022150274074026366,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -5406,23 +5406,23 @@
           "width": 1200,
           "height": 1800,
           "displayDetail": {
-            "score": 1.86547,
-            "edgeStrength": 0.07312,
+            "score": 2.04685,
+            "edgeStrength": 0.08832,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
-            "similarity": 0.0509
+            "runId": 46233439219,
+            "previousPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+            "similarity": 0.0
           }
         },
         "trending": {
           "baseline": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-          "posterPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+          "posterPath": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -5430,16 +5430,16 @@
           "width": 1200,
           "height": 1800,
           "displayDetail": {
-            "score": 1.86547,
-            "edgeStrength": 0.07312,
+            "score": 2.04685,
+            "edgeStrength": 0.08832,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46214394354,
-            "previousPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
-            "similarity": 0.0509
+            "runId": 46233439219,
+            "previousPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+            "similarity": 0.0
           }
         }
       }
@@ -6977,6 +6977,41 @@
         "width": 2000,
         "height": 3000,
         "similarity": 0.2494,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": []
+  },
+  "foolNightReplacement": {
+    "runId": 46233439219,
+    "reference": "0db3cb58f4ae9b0b4bde85ca748427cf2e02a5da",
+    "changes": [
+      {
+        "key": "tv:326247",
+        "title": "Fool Night",
+        "layout": "top20",
+        "from": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+        "to": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
+        "provider": "tmdb",
+        "width": 1200,
+        "height": 1800,
+        "similarity": 0.0,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:326247",
+        "title": "Fool Night",
+        "layout": "trending",
+        "from": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+        "to": "/xCsGJHaP4Gh6dzYyaC41PpJPZ36.jpg",
+        "provider": "tmdb",
+        "width": 1200,
+        "height": 1800,
+        "similarity": 0.0,
         "textCheck": "clear",
         "faceRisk": 0.0,
         "exception": false
