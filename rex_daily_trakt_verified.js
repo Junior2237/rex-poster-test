@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Verified personal Trakt daily lists with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.7.8",
+  version: "3.7.10",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -717,16 +717,16 @@ function validFaceManifest(data){
 }
 async function faceManifest(){
   if(faceManifestMemory&&Date.now()-faceManifestAt<300000)return faceManifestMemory;
-  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3623",300));
+  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3625",300));
   if(cached)return cached;
   if(faceManifestPromise)return faceManifestPromise;
   faceManifestPromise=(async function(){
     var data=null;
     try{
-      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3623",{headers:{Accept:"application/json"}})));
+      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3625",{headers:{Accept:"application/json"}})));
     }catch(e){}
-    if(data)startupCacheWrite("face-manifest-recovery-v3623",data);
-    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3623",Infinity))||{overrides:{}};
+    if(data)startupCacheWrite("face-manifest-recovery-v3625",data);
+    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3625",Infinity))||{overrides:{}};
     faceManifestAt=Date.now();
     return faceManifestMemory;
   })();
@@ -743,8 +743,9 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
   if(manifest.algorithm==="yunet-ppocr-v3"||manifest.algorithm==="yunet-ppocr-v4"||manifest.algorithm==="yunet-ppocr-v5"){
     if(choice.faceCheck!=="clear"||(choice.selection!=="confirmed"&&choice.selection!=="alternate"))return artwork;
   }else if(!(Number(choice.before)>=.12&&Number(choice.before)-choice.after>=.10))return artwork;
-  var changed=choice.posterPath!==artwork.cleanPoster;
-  return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath});
+  var custom=key==="tv:250923"&&rule.customDisplayPoster;
+  var external=custom&&custom.mode==="custom-renderer-only"&&custom.provider==="tvdb"&&custom.textCheck==="clear"&&custom.textModel==="ppocrv3-en"&&typeof custom.faceRisk==="number"&&custom.faceRisk>=0&&custom.faceRisk<=.04&&approvedPosterRef(custom.url)&&custom.url.indexOf("https://artworks.thetvdb.com/")===0?custom.url:"";
+  return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,rexCustomPoster:external});
 }
 
 function hasEligibleTextlessPoster(artwork){
@@ -847,6 +848,10 @@ async function buildItem(
     item.backdropPath = artwork.cleanPoster;
     item.backdropPaths = nativeArtworkBundle(artwork);
     item.cleanPosterAlternates = [];
+    if(mediaType==="tv"&&String(tmdbId)==="250923"&&artwork.rexCustomPoster){
+      item.rexPosterOverride=artwork.rexCustomPoster;
+      item.lockedPosterPath=artwork.rexCustomPoster;
+    }
 
     if (artwork.logo) {
       var logoUrl = tmdbUrl(artwork.logo);

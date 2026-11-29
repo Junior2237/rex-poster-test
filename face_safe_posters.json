@@ -4059,6 +4059,18 @@
           "height": 1152,
           "selection": "alternate"
         }
+      },
+      "customDisplayPoster": {
+        "url": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/670f05177469e.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "textCheck": "clear",
+        "textModel": "ppocrv3-en",
+        "faceRisk": 0,
+        "sourceRun": 46218672678,
+        "mode": "custom-renderer-only",
+        "nativeFallback": "existing-layout"
       }
     },
     "tv:136315": {
@@ -4637,7 +4649,7 @@
           "baseline": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
           "posterPath": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
           "before": 0,
-          "after": 0.0,
+          "after": 0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -4654,14 +4666,14 @@
           "userArtworkReplacement": {
             "runId": 46221476131,
             "previousPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-            "similarity": 0.0
+            "similarity": 0
           }
         },
         "trending": {
           "baseline": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
           "posterPath": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
           "before": 0,
-          "after": 0.0,
+          "after": 0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -4678,7 +4690,7 @@
           "userArtworkReplacement": {
             "runId": 46221476131,
             "previousPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-            "similarity": 0.0
+            "similarity": 0
           }
         }
       }
@@ -6910,9 +6922,9 @@
         "provider": "tmdb",
         "width": 2000,
         "height": 3000,
-        "similarity": 0.0,
+        "similarity": 0,
         "textCheck": "clear",
-        "faceRisk": 0.0,
+        "faceRisk": 0,
         "exception": false
       },
       {
@@ -6924,9 +6936,9 @@
         "provider": "tmdb",
         "width": 2000,
         "height": 3000,
-        "similarity": 0.0,
+        "similarity": 0,
         "textCheck": "clear",
-        "faceRisk": 0.0,
+        "faceRisk": 0,
         "exception": false
       }
     ],
