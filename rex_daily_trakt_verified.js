@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Verified personal Trakt daily lists with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.7.7",
+  version: "3.7.8",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -681,7 +681,7 @@ async function artworkRegistry(){
   if(artworkRegistryPromise)return artworkRegistryPromise;
   artworkRegistryPromise=(async function(){
     try{
-      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3622",{headers:{Accept:"application/json"}}));
+      var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/artwork_overrides.json?recovery=v3623",{headers:{Accept:"application/json"}}));
       if(data&&data.schemaVersion===1&&data.overrides&&typeof data.overrides==="object"){
         startupCacheWrite("registry-v3615",data);return data.overrides;
       }
@@ -717,16 +717,16 @@ function validFaceManifest(data){
 }
 async function faceManifest(){
   if(faceManifestMemory&&Date.now()-faceManifestAt<300000)return faceManifestMemory;
-  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3622",300));
+  var cached=validFaceManifest(startupCacheRead("face-manifest-recovery-v3623",300));
   if(cached)return cached;
   if(faceManifestPromise)return faceManifestPromise;
   faceManifestPromise=(async function(){
     var data=null;
     try{
-      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3622",{headers:{Accept:"application/json"}})));
+      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3623",{headers:{Accept:"application/json"}})));
     }catch(e){}
-    if(data)startupCacheWrite("face-manifest-recovery-v3622",data);
-    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3622",Infinity))||{overrides:{}};
+    if(data)startupCacheWrite("face-manifest-recovery-v3623",data);
+    faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3623",Infinity))||{overrides:{}};
     faceManifestAt=Date.now();
     return faceManifestMemory;
   })();

@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T03:08:11.014827+00:00",
+  "generatedAt": "2026-11-29T03:42:33.878374+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4635,23 +4635,51 @@
       "layouts": {
         "top20": {
           "baseline": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-          "posterPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+          "posterPath": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.1886,
+            "edgeStrength": 0.0307,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46221476131,
+            "previousPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+            "similarity": 0.0
+          }
         },
         "trending": {
           "baseline": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
-          "posterPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+          "posterPath": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "confirmed"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.1886,
+            "edgeStrength": 0.0307,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46221476131,
+            "previousPath": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+            "similarity": 0.0
+          }
         }
       }
     },
@@ -6868,5 +6896,45 @@
     ],
     "previousReplacement": "https://artworks.thetvdb.com/banners/v4/series/450093/posters/6ab9f6927019d.jpg",
     "reason": "Restore prior TMDB artwork after user reported disappearance"
+  },
+  "twoTvReplacement": {
+    "runId": 46221476131,
+    "reference": "c1a97f46eb78f635a88319e099ba463a6fe2fc02",
+    "changes": [
+      {
+        "key": "tv:203857",
+        "title": "The Diplomat",
+        "layout": "top20",
+        "from": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+        "to": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.0,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:203857",
+        "title": "The Diplomat",
+        "layout": "trending",
+        "from": "/wnhAyE5ruuJAkLlPSHN8IzBtV4J.jpg",
+        "to": "/9qwlnY1Kiqtq6jf8aatmtd0we3A.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.0,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": [
+      {
+        "key": "tv:250923",
+        "reason": "no eligible alternative in every layout"
+      }
+    ]
   }
 }
