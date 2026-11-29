@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T03:42:33.878374+00:00",
+  "generatedAt": "2026-11-29T06:21:20.051476+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -3476,9 +3476,9 @@
       "layouts": {
         "top20": {
           "baseline": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
-          "posterPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+          "posterPath": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -3486,23 +3486,23 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.46426,
-            "edgeStrength": 0.03442,
+            "score": 1.73615,
+            "edgeStrength": 0.03859,
             "width": 780,
             "height": 1170
           },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 1,
-            "previousSimilarity": 0.2125,
-            "reason": "key_art_improvement"
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46232941729,
+            "previousPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+            "similarity": 0.2494
           }
         },
         "trending": {
           "baseline": "/9i6966Py1jvnGHFFwxf3CGku7GV.jpg",
-          "posterPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+          "posterPath": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -3510,16 +3510,16 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.46426,
-            "edgeStrength": 0.03442,
+            "score": 1.73615,
+            "edgeStrength": 0.03859,
             "width": 780,
             "height": 1170
           },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 1,
-            "previousSimilarity": 0.2125,
-            "reason": "key_art_improvement"
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46232941729,
+            "previousPath": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+            "similarity": 0.2494
           }
         }
       }
@@ -6948,5 +6948,40 @@
         "reason": "no eligible alternative in every layout"
       }
     ]
+  },
+  "lanternsReplacement": {
+    "runId": 46232941729,
+    "reference": "c9b63e2d047505288cd268775d8bb79943248bed",
+    "changes": [
+      {
+        "key": "tv:95350",
+        "title": "Lanterns",
+        "layout": "top20",
+        "from": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+        "to": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.2494,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:95350",
+        "title": "Lanterns",
+        "layout": "trending",
+        "from": "/1hbe0qjz9Mw7zcHcUCDgofP9Hyr.jpg",
+        "to": "/g3g2HPtvhURupyGajsM9Dosnp9m.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.2494,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": []
   }
 }
