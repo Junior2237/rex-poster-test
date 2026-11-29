@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T13:51:04.915509+00:00",
+  "generatedAt": "2026-11-29T22:59:26.629442+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -6419,11 +6419,176 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:293607": {
+      "title": "100 Days of Deception",
+      "layouts": {
+        "top20": {
+          "baseline": "/yukp2lBvw4ENQvdLN1slneX6jxN.jpg",
+          "posterPath": "/qxfwKUQUujFTnr5ucIUaIuOBk3J.jpg",
+          "before": 0.0,
+          "after": 0.015,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yukp2lBvw4ENQvdLN1slneX6jxN.jpg",
+          "posterPath": "/qxfwKUQUujFTnr5ucIUaIuOBk3J.jpg",
+          "before": 0.0,
+          "after": 0.015,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:85077": {
+      "title": "The Chosen",
+      "layouts": {
+        "trending": {
+          "baseline": "/yo4xocXp1MvkZvMLI3iOHFEHfJi.jpg",
+          "posterPath": "/rNBAhlElISQT5KsBLiP1IhzXFnR.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/yo4xocXp1MvkZvMLI3iOHFEHfJi.jpg",
+          "posterPath": "/6HfrVF3AAlGYSTyHnxnpUhDRgRX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1280,
+          "height": 1919,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:312359": {
+      "title": "Dragon Ball Super: Beerus",
+      "layouts": {
+        "top20": {
+          "baseline": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
+          "posterPath": "/nKY64SQ2qRBqN3UcGWDwALPOYc5.jpg",
+          "before": 0.347,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
+          "posterPath": "/nKY64SQ2qRBqN3UcGWDwALPOYc5.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:324502": {
+      "title": "Overgeared",
+      "layouts": {
+        "top20": {
+          "baseline": "/tUFiieKZCoThoxqWJjnxXRPagbV.jpg",
+          "posterPath": "/iOPh7CR2EJpjVQU4EJMbIRu5NL.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1711,
+          "height": 2566,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/tUFiieKZCoThoxqWJjnxXRPagbV.jpg",
+          "posterPath": "/iOPh7CR2EJpjVQU4EJMbIRu5NL.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1711,
+          "height": 2566,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:253372": {
+      "title": "The Institute",
+      "layouts": {
+        "top20": {
+          "baseline": "/y3azimn2U4BYuzNnalcwnTtKNga.jpg",
+          "posterPath": "/x0ShvxpIW1BUyBdMRjpb3dbdKaD.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/y3azimn2U4BYuzNnalcwnTtKNga.jpg",
+          "posterPath": "/x0ShvxpIW1BUyBdMRjpb3dbdKaD.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 785,
+    "clear": 10,
+    "text": 738,
     "unknown": 0
   },
   "unresolved": {
@@ -6482,38 +6647,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1269325": {
-      "title": "Drishyam: The Conclusion",
+    "movie:1817736": {
+      "title": "Dasher",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:314360": {
-      "title": "YAGA",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1643567": {
-      "title": "Ghosts: The Possession of Button House",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:292044": {
-      "title": "The Story Untold",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1811599": {
-      "title": "Tyson Fury",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:87007": {
-      "title": "Martial Universe",
+    "movie:1594516": {
+      "title": "Holiday Ever After: A Disney World Wish Come True",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1457866": {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:87007": {
+      "title": "Martial Universe",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -6524,6 +6674,11 @@
     },
     "tv:292742": {
       "title": "S.W.A.T. Exiles",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:314360": {
+      "title": "YAGA",
       "status": "unresolved",
       "mode": "excluded"
     },
