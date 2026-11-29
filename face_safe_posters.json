@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T02:15:10.462577+00:00",
+  "generatedAt": "2026-11-29T02:38:32.044427+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -6246,31 +6246,51 @@
       "layouts": {
         "top20": {
           "baseline": "/yBjKCiDCGn6eqpzLvr13Hn61a8I.jpg",
-          "posterPath": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
-          "before": 0.202,
+          "posterPath": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
+          "before": 0.0,
           "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
+          "selection": "alternate",
           "width": 2000,
           "height": 3000,
-          "selection": "alternate"
+          "displayDetail": {
+            "score": 1.94661,
+            "edgeStrength": 0.0352,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46216605550,
+            "previousPath": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
+            "similarity": 0.9966
+          }
         },
         "trending": {
           "baseline": "/yBjKCiDCGn6eqpzLvr13Hn61a8I.jpg",
-          "posterPath": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
-          "before": 0.184,
+          "posterPath": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
+          "before": 0.0,
           "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 0,
-          "faceAssessment": "no_faces_detected",
+          "selection": "alternate",
           "width": 2000,
           "height": 3000,
-          "selection": "alternate"
+          "displayDetail": {
+            "score": 1.94661,
+            "edgeStrength": 0.0352,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46216605550,
+            "previousPath": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
+            "similarity": 0.9966
+          }
         }
       }
     },
@@ -6722,5 +6742,40 @@
         "reason": "no eligible alternative in every layout"
       }
     ]
+  },
+  "clayfaceReplacement": {
+    "runId": 46216605550,
+    "reference": "b20c6622b9ecf26fca7ca4a87ac4a6f1f21d141e",
+    "changes": [
+      {
+        "key": "movie:1400940",
+        "title": "Clayface",
+        "layout": "top20",
+        "from": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
+        "to": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9966,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1400940",
+        "title": "Clayface",
+        "layout": "trending",
+        "from": "/yI1HEaaAunwfP7Dp7oOPo6RJuRI.jpg",
+        "to": "/3r0C7bb8B92QzHAAYf6MkaWmulm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9966,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": []
   }
 }
