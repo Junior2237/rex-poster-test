@@ -58,60 +58,32 @@ var TRAKT_PARAM = {
 
 var WidgetMetadata = {
   id: "junior.trakt.top20.native.test",
-  title: "Today's Top 20 — Fast Posters + Title Logos",
+  title: "TMDB — Trending & Popular",
   description:
-    "Fast Top 20 with native posters and compatible title logos",
+    "Independent daily trending and popularity charts with locked artwork.",
   author: "Junior",
-  version: "3.6.20",
+  version: "3.6.21",
   requiredVersion: "0.0.1",
 
   modules: [
     {
-      id: "native-top20-movies-with-posters",
-      title: "Today's Top 20 Movies — Fast",
-      functionName: "loadNativeMovies",
-      cacheDuration: CACHE_SECONDS,
-      params: [TRAKT_PARAM]
-    },
-    {
-      id: "native-top20-shows-with-posters",
-      title: "Today's Top 20 TV Shows — Fast",
-      functionName: "loadNativeShows",
-      cacheDuration: CACHE_SECONDS,
-      params: [TRAKT_PARAM]
-    },
-    {
       id: "combined-trending-with-posters",
-      title: "Trending Movies & TV Shows — Apple Style",
+      title: "Trending Movies + TV Shows",
       functionName: "loadCombinedTrending",
       cacheDuration: CACHE_SECONDS,
       params: [TRAKT_PARAM]
     },
     {
-      id: "trending-movies-with-posters",
-      title: "Trending Movies — Apple Style",
-      functionName: "loadTrendingMovies",
-      cacheDuration: CACHE_SECONDS,
-      params: [TRAKT_PARAM]
-    },
-    {
-      id: "trending-shows-with-posters",
-      title: "Trending TV Shows — Apple Style",
-      functionName: "loadTrendingShows",
+      id: "popular-shows-with-posters",
+      title: "Popular TV Shows",
+      functionName: "loadPopularShows",
       cacheDuration: CACHE_SECONDS,
       params: [TRAKT_PARAM]
     },
     {
       id: "popular-movies-with-posters",
-      title: "Popular Movies — Apple Style",
+      title: "Popular Movies",
       functionName: "loadPopularMovies",
-      cacheDuration: CACHE_SECONDS,
-      params: [TRAKT_PARAM]
-    },
-    {
-      id: "popular-shows-with-posters",
-      title: "Popular TV Shows — Apple Style",
-      functionName: "loadPopularShows",
       cacheDuration: CACHE_SECONDS,
       params: [TRAKT_PARAM]
     }

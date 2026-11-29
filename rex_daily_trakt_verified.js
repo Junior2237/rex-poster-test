@@ -58,16 +58,16 @@ var TRAKT_PARAM = {
 
 var WidgetMetadata = {
   id: "junior.trakt.daily.verified",
-  title: "Verified Trakt Daily Top 20",
+  title: "Trakt — Daily Top 20",
   description:
-    "Fast Top 20 with native posters and compatible title logos",
+    "Verified personal Trakt daily lists with locked artwork.",
   author: "Junior",
-  version: "3.7.0",
+  version: "3.7.2",
   requiredVersion: "0.0.1",
 
   modules: [
-    {id:"verified-trakt-daily-movies",title:"Verified Trakt Daily Top 20 Movies",functionName:"loadNativeMovies",cacheDuration:300,params:[]},
-    {id:"verified-trakt-daily-shows",title:"Verified Trakt Daily Top 20 TV Shows",functionName:"loadNativeShows",cacheDuration:300,params:[]}
+    {id:"verified-trakt-daily-movies",title:"Top 20 Movies",functionName:"loadNativeMovies",cacheDuration:300,params:[]},
+    {id:"verified-trakt-daily-shows",title:"Top 20 TV Shows",functionName:"loadNativeShows",cacheDuration:300,params:[]}
   ]
 };
 
