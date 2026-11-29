@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T01:56:47.291578+00:00",
+  "generatedAt": "2026-11-29T02:15:10.462577+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -373,9 +373,9 @@
       "layouts": {
         "top20": {
           "baseline": "/7mL0PR2jGC283JbPApFS8aJ2x1F.jpg",
-          "posterPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+          "posterPath": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -383,24 +383,23 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.96284,
-            "edgeStrength": 0.04171,
+            "score": 1.61785,
+            "edgeStrength": 0.03772,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46201402860,
-            "artifactId": 15286069470,
-            "previousPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
-            "similarity": 0.1903
+            "runId": 46214394354,
+            "previousPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+            "similarity": 0.19
           }
         },
         "trending": {
           "baseline": "/7mL0PR2jGC283JbPApFS8aJ2x1F.jpg",
-          "posterPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+          "posterPath": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
@@ -408,17 +407,16 @@
           "width": 2000,
           "height": 3000,
           "displayDetail": {
-            "score": 1.96284,
-            "edgeStrength": 0.04171,
+            "score": 1.61785,
+            "edgeStrength": 0.03772,
             "width": 780,
             "height": 1170
           },
           "provider": "tmdb",
           "userArtworkReplacement": {
-            "runId": 46201402860,
-            "artifactId": 15286069470,
-            "previousPath": "/qsZPaQl95RKt74LiQKDEWJjE2CL.jpg",
-            "similarity": 0.1903
+            "runId": 46214394354,
+            "previousPath": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+            "similarity": 0.19
           }
         }
       }
@@ -1562,64 +1560,50 @@
       "layouts": {
         "trending": {
           "baseline": "/8tI06eBsuHPStjP2x9V7aUo6Q4I.jpg",
-          "posterPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+          "posterPath": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
           "width": 2000,
           "height": 3000,
-          "displayAuditVersion": 1,
           "displayDetail": {
-            "score": 1.48802,
-            "edgeStrength": 0.06822,
+            "score": 1.66997,
+            "edgeStrength": 0.03985,
             "width": 780,
             "height": 1170
           },
-          "displayPreviousDetail": {
-            "score": 3.72618,
-            "edgeStrength": 0.04738,
-            "width": 780,
-            "height": 1170
-          },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.4087,
-            "previousSimilarity": 0,
-            "reason": "weak_match_recovery"
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+            "similarity": 0.169
           }
         },
         "top20": {
           "baseline": "/eiU7F1MBfY88EQRxp5ykLWqqnTx.jpg",
-          "posterPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+          "posterPath": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "displayAuditVersion": 1,
-          "displayDetail": {
-            "score": 1.48802,
-            "edgeStrength": 0.06822,
-            "width": 780,
-            "height": 1170
-          },
           "width": 2000,
           "height": 3000,
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.4087,
-            "previousSimilarity": 0,
-            "reason": "weak_match_recovery"
-          },
-          "displayPreviousDetail": {
-            "score": 3.72618,
-            "edgeStrength": 0.04738,
+          "displayDetail": {
+            "score": 1.66997,
+            "edgeStrength": 0.03985,
             "width": 780,
             "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+            "similarity": 0.169
           }
         }
       }
@@ -2536,36 +2520,50 @@
       "layouts": {
         "top20": {
           "baseline": "/701aTHRSfEm2IHchyMXoZt4T1yV.jpg",
-          "posterPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-          "before": 0.288,
-          "after": 0,
+          "posterPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "displayAuditVersion": 1,
+          "width": 2000,
+          "height": 3000,
           "displayDetail": {
-            "score": 2.38885,
-            "edgeStrength": 0.06351,
+            "score": 1.4567,
+            "edgeStrength": 0.03223,
             "width": 780,
             "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
+            "similarity": 0.066
           }
         },
         "trending": {
           "baseline": "/701aTHRSfEm2IHchyMXoZt4T1yV.jpg",
-          "posterPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
-          "before": 0.225,
-          "after": 0,
+          "posterPath": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+          "before": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "displayAuditVersion": 1,
+          "width": 2000,
+          "height": 3000,
           "displayDetail": {
-            "score": 2.38885,
-            "edgeStrength": 0.06351,
+            "score": 1.4567,
+            "edgeStrength": 0.03223,
             "width": 780,
             "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
+            "similarity": 0.066
           }
         }
       }
@@ -2575,23 +2573,51 @@
       "layouts": {
         "top20": {
           "baseline": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
-          "posterPath": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+          "posterPath": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.99986,
+            "edgeStrength": 0.03782,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+            "similarity": 0.9751
+          }
         },
         "trending": {
           "baseline": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
-          "posterPath": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+          "posterPath": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.99986,
+            "edgeStrength": 0.03782,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+            "similarity": 0.9751
+          }
         }
       }
     },
@@ -3601,23 +3627,51 @@
       "layouts": {
         "top20": {
           "baseline": "/iQIDcC3zC6XiPCZGjxArq4mfZRL.jpg",
-          "posterPath": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+          "posterPath": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.90519,
+            "edgeStrength": 0.03113,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+            "similarity": 0.2555
+          }
         },
         "trending": {
           "baseline": "/iQIDcC3zC6XiPCZGjxArq4mfZRL.jpg",
-          "posterPath": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+          "posterPath": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "selection": "alternate"
+          "selection": "alternate",
+          "width": 2000,
+          "height": 3000,
+          "displayDetail": {
+            "score": 1.90519,
+            "edgeStrength": 0.03113,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+            "similarity": 0.2555
+          }
         }
       }
     },
@@ -3626,50 +3680,50 @@
       "layouts": {
         "top20": {
           "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+          "posterPath": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "width": 2000,
-          "height": 3000,
+          "width": 1000,
+          "height": 1426,
           "displayDetail": {
-            "score": 1.86387,
-            "edgeStrength": 0.03829,
+            "score": 1.65175,
+            "edgeStrength": 0.04217,
             "width": 780,
-            "height": 1170
+            "height": 1112
           },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.9962,
-            "previousSimilarity": 0.2058,
-            "reason": "key_art_improvement"
+          "provider": "fanart",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+            "similarity": 0.9874
           }
         },
         "trending": {
           "baseline": "/bhujlLfcdfHNWKDLYqeDdYLcuKZ.jpg",
-          "posterPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+          "posterPath": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
           "selection": "alternate",
-          "width": 2000,
-          "height": 3000,
+          "width": 1000,
+          "height": 1426,
           "displayDetail": {
-            "score": 1.86387,
-            "edgeStrength": 0.03829,
+            "score": 1.65175,
+            "edgeStrength": 0.04217,
             "width": 780,
-            "height": 1170
+            "height": 1112
           },
-          "keyArtPriority": {
-            "runId": 46186407408,
-            "similarity": 0.9962,
-            "previousSimilarity": 0.2058,
-            "reason": "key_art_improvement"
+          "provider": "fanart",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+            "similarity": 0.9874
           }
         }
       }
@@ -5316,31 +5370,51 @@
       "layouts": {
         "top20": {
           "baseline": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-          "posterPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+          "posterPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.022150274074026366,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
+          "selection": "alternate",
           "width": 1200,
           "height": 1800,
-          "selection": "alternate"
+          "displayDetail": {
+            "score": 1.86547,
+            "edgeStrength": 0.07312,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+            "similarity": 0.0509
+          }
         },
         "trending": {
           "baseline": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-          "posterPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+          "posterPath": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
           "before": 0,
-          "after": 0,
+          "after": 0.0,
           "textCheck": "clear",
           "textModel": "ppocrv3-en",
           "faceCheck": "clear",
-          "faceCount": 1,
-          "faceAssessment": "overlap_within_limit",
+          "selection": "alternate",
           "width": 1200,
           "height": 1800,
-          "selection": "alternate"
+          "displayDetail": {
+            "score": 1.86547,
+            "edgeStrength": 0.07312,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46214394354,
+            "previousPath": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+            "similarity": 0.0509
+          }
         }
       }
     },
@@ -6440,5 +6514,213 @@
       }
     ],
     "retained": []
+  },
+  "remainingEightReplacement": {
+    "runId": 46214394354,
+    "reference": "577cd4b931191e2f9ca1e082c83a8362d84368dc",
+    "changes": [
+      {
+        "key": "movie:687163",
+        "title": "Project Hail Mary",
+        "layout": "top20",
+        "from": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+        "to": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.19,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:687163",
+        "title": "Project Hail Mary",
+        "layout": "trending",
+        "from": "/wJWld79AVOVFQodOFGDBipOQZy9.jpg",
+        "to": "/gyptp6LSrzr8lKi50EaMuOwq4Bm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.19,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1170608",
+        "title": "Dune: Part Three",
+        "layout": "trending",
+        "from": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+        "to": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.169,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1170608",
+        "title": "Dune: Part Three",
+        "layout": "top20",
+        "from": "/higGQg9mYUdsjYBfWVe3vjRKr2W.jpg",
+        "to": "/a5KGX3HAtuWOoAbF4pL5GcOAbkM.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.169,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:326247",
+        "title": "Fool Night",
+        "layout": "top20",
+        "from": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+        "to": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+        "provider": "tmdb",
+        "width": 1200,
+        "height": 1800,
+        "similarity": 0.0509,
+        "textCheck": "clear",
+        "faceRisk": 0.022150274074026366,
+        "exception": false
+      },
+      {
+        "key": "tv:326247",
+        "title": "Fool Night",
+        "layout": "trending",
+        "from": "/yvnbT2cpGClfx6ktTxGrKKkGhG3.jpg",
+        "to": "/yvTlcJhucpfWkHA9kBvgTH78fBL.jpg",
+        "provider": "tmdb",
+        "width": 1200,
+        "height": 1800,
+        "similarity": 0.0509,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:157741",
+        "title": "Landman",
+        "layout": "top20",
+        "from": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+        "to": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.2555,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:157741",
+        "title": "Landman",
+        "layout": "trending",
+        "from": "/ydEBy8eud6L5J5YA1SWso6oUkO2.jpg",
+        "to": "/xD5b3sNxGcQr65gRprmru4TKZf7.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.2555,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1275779",
+        "title": "Disclosure Day",
+        "layout": "top20",
+        "from": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
+        "to": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.066,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:1275779",
+        "title": "Disclosure Day",
+        "layout": "trending",
+        "from": "/mIOAQ1ljuiDaaCCxe6zcbbkUCbC.jpg",
+        "to": "/4bEnlc1qHEfKIf6mi5JXeTEhvNx.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.066,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:125988",
+        "title": "Silo",
+        "layout": "top20",
+        "from": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+        "to": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
+        "provider": "fanart",
+        "width": 1000,
+        "height": 1426,
+        "similarity": 0.9874,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "tv:125988",
+        "title": "Silo",
+        "layout": "trending",
+        "from": "/dMQJbMSmxA3ucAazx1bkQ2aQ5sn.jpg",
+        "to": "https://assets.fanart.tv/fanart/wool-640b5814e2bb8.jpg",
+        "provider": "fanart",
+        "width": 1000,
+        "height": 1426,
+        "similarity": 0.9874,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:936075",
+        "title": "Michael",
+        "layout": "top20",
+        "from": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+        "to": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9751,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      },
+      {
+        "key": "movie:936075",
+        "title": "Michael",
+        "layout": "trending",
+        "from": "/okOIo64WWHBAzE6mdig5le78jvk.jpg",
+        "to": "/5HgVwIzug5iCoprtj4ZSvcHjjI1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "similarity": 0.9751,
+        "textCheck": "clear",
+        "faceRisk": 0.0,
+        "exception": false
+      }
+    ],
+    "retained": [
+      {
+        "key": "tv:2190",
+        "reason": "no eligible alternative in every layout"
+      }
+    ]
   }
 }

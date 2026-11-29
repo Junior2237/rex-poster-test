@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Independent daily trending and popularity charts with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.6.22",
+  version: "3.6.23",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -786,7 +786,7 @@ async function faceManifest(){
   faceManifestPromise=(async function(){
     var data=null;
     try{
-      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3618",{headers:{Accept:"application/json"}})));
+      data=validFaceManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/face_safe_posters.json?recovery=v3619",{headers:{Accept:"application/json"}})));
     }catch(e){}
     if(data)startupCacheWrite("face-manifest-recovery-v3618",data);
     faceManifestMemory=data||validFaceManifest(startupCacheRead("face-manifest-recovery-v3618",Infinity))||{overrides:{}};
