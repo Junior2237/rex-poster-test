@@ -60,9 +60,9 @@ var WidgetMetadata = {
   id: "junior.trakt.top20.native.test",
   title: "TMDB — Trending & Popular",
   description:
-    "Independent daily trending and popularity charts with locked artwork.",
+    "Independent daily trending and popularity charts with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.6.21",
+  version: "3.6.22",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -133,9 +133,8 @@ function tmdbPath(value) {
   ) ? value : "";
 }
 
-function tmdbUrl(path) {
-  return path==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg" ? path : (path ? TMDB_BASE + path : "");
-}
+function approvedPosterRef(path){return typeof path==='string'&&(/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(path)||/^https:\/\/(?:assets\.fanart\.tv|static\.tvmaze\.com|artworks\.thetvdb\.com|(?:www\.)?thetvdb\.com)\/[A-Za-z0-9_./%~-]+\.(?:jpe?g|png|webp)$/i.test(path));}
+function tmdbUrl(path){return /^https:\/\/(?:assets\.fanart\.tv|static\.tvmaze\.com|artworks\.thetvdb\.com|(?:www\.)?thetvdb\.com)\/[A-Za-z0-9_./%~-]+\.(?:jpe?g|png|webp)$/i.test(path||'')?path:(path?TMDB_BASE+path:'');}
 
 function errorText(error) {
   return error && error.message
@@ -800,9 +799,9 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
   if(!artwork||!manifest||!manifest.overrides)return artwork;
   var key=mediaType+":"+tmdbId,rule=manifest.overrides[key];
   var choice=rule&&rule.layouts&&rule.layouts[premiumPortrait?"trending":"top20"];
-  if(!choice||choice.textCheck!=="clear"||choice.textModel!=="ppocrv3-en"||!(/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(choice.posterPath||"")||(key==="tv:225171"&&choice.posterPath==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"&&choice.provider==="fanart")))return artwork;
-  if(choice.posterPath==="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg")return artwork;
-  if(key==="tv:291507"&&choice.posterPath==="/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg"&&choice.userException==="reject_previous_poster"&&choice.faceCheck==="overlap_detected")return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,userArtworkException:true});
+  if(!choice||!approvedPosterRef(choice.posterPath)||choice.textModel!=="ppocrv3-en"||choice.posterPath==="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg")return artwork;
+  if(key==="tv:291507"&&choice.userException==="reject_previous_poster"&&(choice.textCheck==="clear"||choice.textCheck==="text")&&(choice.faceCheck==="clear"||choice.faceCheck==="overlap_detected")&&typeof choice.after==="number"&&choice.after>=0&&choice.after<=1)return Object.assign({},artwork,{cleanPoster:choice.posterPath,verifiedPoster:choice.posterPath,faceSafePoster:choice.posterPath,userArtworkException:true});
+  if(choice.textCheck!=="clear")return artwork;
   if(!(typeof choice.after==="number"&&choice.after>=0&&choice.after<=.04))return artwork;
   if(manifest.algorithm==="yunet-ppocr-v3"||manifest.algorithm==="yunet-ppocr-v4"||manifest.algorithm==="yunet-ppocr-v5"){
     if(choice.faceCheck!=="clear"||(choice.selection!=="confirmed"&&choice.selection!=="alternate"))return artwork;
@@ -812,7 +811,7 @@ function applyFaceSafePoster(artwork,manifest,mediaType,tmdbId,premiumPortrait){
 }
 
 function hasEligibleTextlessPoster(artwork){
-  return !!(artwork&&!artwork.nativePosterOnly&&artwork.verifiedPoster===artwork.cleanPoster&&artwork.verifiedPoster!=="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"&&(/^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(artwork.cleanPoster||"")||artwork.cleanPoster==="https://assets.fanart.tv/fanart/pluribus-69304b28762c0.jpg"));
+  return !!(artwork&&!artwork.nativePosterOnly&&artwork.verifiedPoster===artwork.cleanPoster&&artwork.verifiedPoster!=="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"&&approvedPosterRef(artwork.cleanPoster));
 }
 
 async function buildItem(

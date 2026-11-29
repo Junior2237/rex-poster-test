@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-29T01:43:45.204822+00:00",
+  "generatedAt": "2026-11-29T01:56:47.291578+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -6232,6 +6232,61 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:291507": {
+      "title": "The Body",
+      "layouts": {
+        "top20": {
+          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+          "posterPath": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
+          "before": 1,
+          "after": 0.14552217568487025,
+          "textCheck": "text",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "overlap_detected",
+          "selection": "alternate",
+          "width": 1080,
+          "height": 1620,
+          "displayDetail": {
+            "score": 2.48294,
+            "edgeStrength": 0.02692,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46213384777,
+            "previousPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+            "similarity": 0.264
+          },
+          "userException": "reject_previous_poster"
+        },
+        "trending": {
+          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+          "posterPath": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
+          "before": 1,
+          "after": 0.10144445891409637,
+          "textCheck": "text",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "overlap_detected",
+          "selection": "alternate",
+          "width": 1080,
+          "height": 1620,
+          "displayDetail": {
+            "score": 2.48294,
+            "edgeStrength": 0.02692,
+            "width": 780,
+            "height": 1170
+          },
+          "provider": "tmdb",
+          "userArtworkReplacement": {
+            "runId": 46213384777,
+            "previousPath": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+            "similarity": 0.264
+          },
+          "userException": "reject_previous_poster"
+        }
+      }
     }
   },
   "textScreening": {
@@ -6272,11 +6327,6 @@
     },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:291507": {
-      "title": "The Body",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -6355,5 +6405,40 @@
       "status": "unresolved",
       "mode": "excluded"
     }
+  },
+  "bodyReplacement": {
+    "runId": 46213384777,
+    "reference": "577cd4b931191e2f9ca1e082c83a8362d84368dc",
+    "changes": [
+      {
+        "key": "tv:291507",
+        "title": "The Body",
+        "layout": "top20",
+        "from": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+        "to": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
+        "provider": "tmdb",
+        "width": 1080,
+        "height": 1620,
+        "similarity": 0.264,
+        "textCheck": "text",
+        "faceRisk": 0.14552217568487025,
+        "exception": true
+      },
+      {
+        "key": "tv:291507",
+        "title": "The Body",
+        "layout": "trending",
+        "from": "/yEcRwiaVBX4YQrR4OHI2h3FjtD2.jpg",
+        "to": "/qAt9a1DHOEcTK4cNMbOWHLrJCH7.jpg",
+        "provider": "tmdb",
+        "width": 1080,
+        "height": 1620,
+        "similarity": 0.264,
+        "textCheck": "text",
+        "faceRisk": 0.10144445891409637,
+        "exception": true
+      }
+    ],
+    "retained": []
   }
 }
