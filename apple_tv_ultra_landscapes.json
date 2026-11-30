@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T15:00:58.446006+00:00",
+  "generatedAt": "2026-11-30T15:02:05.633702+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1922,6 +1922,302 @@
         }
       },
       "checkedAt": "2026-11-30T15:00:58.442267+00:00",
+      "qualityVersion": 4
+    },
+    "tv:292044": {
+      "title": "The Story Untold",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:59.482958+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1375441": {
+      "title": "Primetime",
+      "best": {
+        "path": "/9DLdnwZVgfqZMpMhj63cNhdLwQB.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6081,
+        "detail": 514.01
+      },
+      "native": {
+        "path": "/9DLdnwZVgfqZMpMhj63cNhdLwQB.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6081,
+        "detail": 514.01
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 235,
+          "checked": 24,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:01:25.274256+00:00",
+      "qualityVersion": 4
+    },
+    "tv:254630": {
+      "title": "12 12 12",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 19,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:01:31.951691+00:00",
+      "qualityVersion": 4
+    },
+    "tv:253372": {
+      "title": "The Institute",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:01:56.838805+00:00",
+      "qualityVersion": 4
+    },
+    "tv:81723": {
+      "title": "The Gilded Age",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 37,
+          "checked": 23,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:01:58.108401+00:00",
+      "qualityVersion": 4
+    },
+    "tv:247718": {
+      "title": "MobLand",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 32,
+          "checked": 22,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:01:59.293730+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1611767": {
+      "title": "Clashing Through the Snow",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 11,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:02:05.304634+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1496696": {
+      "title": "Breeder",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:02:05.630770+00:00",
       "qualityVersion": 4
     }
   }
