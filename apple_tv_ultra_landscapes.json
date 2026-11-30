@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:25:12.407419+00:00",
+  "generatedAt": "2026-11-30T16:25:20.267241+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -17389,6 +17389,104 @@
         }
       },
       "checkedAt": "2026-11-30T16:25:12.407316+00:00",
+      "qualityVersion": 4
+    },
+    "tv:95350": {
+      "title": "Lanterns",
+      "best": {
+        "path": "/fj3N1up4MXH0HIVUR0zT0tTyGo3.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6315,
+        "detail": 649.31
+      },
+      "native": {
+        "path": "/fj3N1up4MXH0HIVUR0zT0tTyGo3.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6315,
+        "detail": 649.31
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 28,
+          "checked": 23,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:25:14.569307+00:00",
+      "qualityVersion": 4
+    },
+    "movie:299534": {
+      "title": "Avengers: Endgame",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 123,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 170,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 28,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:25:20.263735+00:00",
       "qualityVersion": 4
     }
   }
