@@ -13,7 +13,7 @@
   "minimumFineDetail": 0.95,
   "minimumDetailCoverage": 0.25,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:32:30.331166+00:00",
+  "generatedAt": "2026-11-30T16:33:36.628977+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 246,
@@ -18119,6 +18119,270 @@
         }
       },
       "checkedAt": "2026-11-30T16:32:30.330953+00:00",
+      "qualityVersion": 5
+    },
+    "tv:82873": {
+      "title": "The Kelly Clarkson Show",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:01.611859+00:00",
+      "qualityVersion": 5
+    },
+    "tv:64190": {
+      "title": "Volle Kanne",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:02.353433+00:00",
+      "qualityVersion": 5
+    },
+    "tv:4614": {
+      "title": "NCIS",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 72,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 29,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 70,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:11.642261+00:00",
+      "qualityVersion": 5
+    },
+    "movie:509467": {
+      "title": "The Vanished",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:16.462216+00:00",
+      "qualityVersion": 5
+    },
+    "tv:4177": {
+      "title": "Perry Mason",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:26.813265+00:00",
+      "qualityVersion": 5
+    },
+    "tv:265167": {
+      "title": "ZIBB",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:27.433920+00:00",
+      "qualityVersion": 5
+    },
+    "movie:83533": {
+      "title": "Avatar: Fire and Ash",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 115,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:33.658784+00:00",
+      "qualityVersion": 5
+    },
+    "movie:299536": {
+      "title": "Avengers: Infinity War",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 210,
+          "checked": 22,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 75,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 37,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:33:36.628745+00:00",
       "qualityVersion": 5
     }
   }
