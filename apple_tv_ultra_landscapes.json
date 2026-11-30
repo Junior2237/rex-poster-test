@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T15:07:04.279336+00:00",
+  "generatedAt": "2026-11-30T15:17:36.265112+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3468,6 +3468,318 @@
         }
       },
       "checkedAt": "2026-11-30T15:07:04.276805+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1827764": {
+      "title": "Family Guy The Peter Clause",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-11-30T15:15:33.643860+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1642568": {
+      "title": "The Last Temptation of Becky",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 11,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:16:03.622148+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 39,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:16:10.803741+00:00",
+      "qualityVersion": 4
+    },
+    "tv:295778": {
+      "title": "Scrubs",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/610/1526172.jpg",
+        "provider": "tvmaze",
+        "width": 4000,
+        "height": 2250,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.8117,
+        "detail": 1213.23
+      },
+      "native": {
+        "path": "/cIXsk3TP3MjRYAo0FpEqvGrPiGM.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6943,
+        "detail": 1218.04
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 18,
+          "verified": 6,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:16:36.286057+00:00",
+      "qualityVersion": 4
+    },
+    "tv:338938": {
+      "title": "I Miss You",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:16:37.456370+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1480574": {
+      "title": "Just Play Dead",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 10,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:16:51.709247+00:00",
+      "qualityVersion": 4
+    },
+    "tv:87007": {
+      "title": "Martial Universe",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:17:14.123644+00:00",
+      "qualityVersion": 4
+    },
+    "tv:124364": {
+      "title": "FROM",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/618/1547006.jpg",
+        "provider": "tvmaze",
+        "width": 3200,
+        "height": 1800,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 23.1958,
+        "detail": 1606.0
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 52,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 20,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:17:36.264838+00:00",
       "qualityVersion": 4
     }
   }
