@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:17:04.725348+00:00",
+  "generatedAt": "2026-11-30T16:18:32.105943+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -15053,6 +15053,270 @@
         }
       },
       "checkedAt": "2026-11-30T16:17:04.722435+00:00",
+      "qualityVersion": 4
+    },
+    "tv:37678": {
+      "title": "The Voice",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 50,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 53,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:17:29.027785+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1400": {
+      "title": "Seinfeld",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 45,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 32,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:17:40.761311+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1668": {
+      "title": "Friends",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 103,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 48,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 90,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:17:41.239555+00:00",
+      "qualityVersion": 4
+    },
+    "tv:80240": {
+      "title": "The Queen of Flow",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:17:50.028182+00:00",
+      "qualityVersion": 4
+    },
+    "movie:891621": {
+      "title": "Wild Horse Nine",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 42,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:17:51.425412+00:00",
+      "qualityVersion": 4
+    },
+    "tv:76331": {
+      "title": "Succession",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 64,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 8,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 17,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 24,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:18:18.005462+00:00",
+      "qualityVersion": 4
+    },
+    "movie:101299": {
+      "title": "The Hunger Games: Catching Fire",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 306,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 23,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 22,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:18:18.129313+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1562642": {
+      "title": "Ghost Soldier",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-11-30T16:18:32.097153+00:00",
       "qualityVersion": 4
     }
   }
