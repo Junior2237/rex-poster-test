@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending Ultra HQ Strict",
   description: "32-title target, groups of eight, minimum 1440p, 4K preferred, high-detail menu-safe title artwork only. No unverified fallback.",
   author: "Junior",
-  version: "1.5.1",
+  version: "1.5.2",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending Ultra HQ Strict — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1585,11 +1585,11 @@ function appleTitleDetails(data,kind){
   var overview=typeof data.overview==="string"?data.overview.trim():"";
   if(overview){out.overview=overview;out.synopsis=overview;out.description=overview;}
   var genres=(Array.isArray(data.genres)?data.genres:[]).map(function(x){return x&&x.name;}).filter(Boolean);
-  if(genres.length){out.genres=genres;out.genreTitle=genres.join(" · ");}
+  if(genres.length){out.genres=genres;out.genreTitle=genres.join(" / ");out.genreItems=data.genres.filter(function(g){return g&&g.id!=null&&g.name;}).map(function(g){return {id:String(g.id),title:String(g.name)};});}
   var rate=Number(data.vote_average),votes=Number(data.vote_count);
   if(Number.isFinite(rate)&&rate>0&&rate<=10&&votes>0){out.rating=rate;out.voteAverage=rate;out.voteCount=votes;out.tmdbRating=rate;}
   var runtime=kind==="movie"?Number(data.runtime):Number((data.episode_run_time||[])[0]);
-  if(runtime>0)out.runtime=runtime;
+  if(runtime>0){out.runtime=runtime;out.duration=runtime*60;out.durationText=(Math.floor(runtime/60)>0?Math.floor(runtime/60)+"h ":"")+(runtime%60)+"m";}
   var date=nativeReleaseDate(kind==="movie"?data.release_date:data.first_air_date);
   if(date){out.releaseDate=date;out.year=Number(date.slice(0,4));}
   var credits=data.credits||{};
@@ -1597,6 +1597,21 @@ function appleTitleDetails(data,kind){
   if(cast.length){out.cast=cast;out.castTitle=cast.join(", ");}
   var creators=(kind==="tv"?(data.created_by||[]):(credits.crew||[]).filter(function(x){return x&&x.job==="Director";})).map(function(x){return x&&x.name;}).filter(Boolean);
   if(creators.length){if(kind==="tv")out.creators=creators;else out.directors=creators;out.directorTitle=creators.join(", ");}
+  // Rex's published VideoItem schema consumes peoples, not cast/directors.
+  var people=[],seen=Object.create(null);
+  function addPerson(person,role){
+    if(!person||person.id==null||!person.name)return;
+    var key=String(person.id)+":"+role;
+    if(seen[key])return;
+    seen[key]=true;
+    var p={id:String(person.id),title:String(person.name),role:role};
+    if(tmdbPath(person.profile_path))p.avatar=tmdbUrl(person.profile_path);
+    people.push(p);
+  }
+  (Array.isArray(credits.cast)?credits.cast:[]).slice(0,6).forEach(function(p){addPerson(p,"Actor");});
+  (Array.isArray(credits.crew)?credits.crew:[]).filter(function(p){return p&&p.job==="Director";}).slice(0,3).forEach(function(p){addPerson(p,"Director");});
+  if(kind==="tv")(Array.isArray(data.created_by)?data.created_by:[]).slice(0,3).forEach(function(p){addPerson(p,"Creator");});
+  if(people.length)out.peoples=people;
   if(kind==="tv"){
     if(Number(data.number_of_seasons)>0)out.numberOfSeasons=Number(data.number_of_seasons);
     if(Number(data.number_of_episodes)>0)out.numberOfEpisodes=Number(data.number_of_episodes);
@@ -1611,10 +1626,11 @@ function appleTitleDetails(data,kind){
     if(certification){out.certification=certification;out.contentRating=certification;out.certificationCountry=cert(ca)?"CA":"US";}
   }
   if(typeof data.status==="string"&&data.status)out.status=data.status;
+  if(typeof data.original_language==="string"&&data.original_language)out.language=data.original_language;
   return out;
 }
 async function appleEnrichDetails(item){
-  var key="apple-detail-v1:"+item.mediaType+":"+item.tmdbId;
+  var key="apple-detail-rex-native-v2:"+item.mediaType+":"+item.tmdbId;
   var cached=startupCacheRead(key,86400);
   if(!cached){
     try{
