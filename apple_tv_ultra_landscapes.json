@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T14:53:23.993502+00:00",
+  "generatedAt": "2026-11-30T14:54:24.545053+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -116,6 +116,300 @@
         }
       },
       "checkedAt": "2026-11-30T14:53:23.992694+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1280115": {
+      "title": "Way of the Warrior Kid",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:53:24.194308+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1281331": {
+      "title": "The Social Reckoning",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 48,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:53:27.519745+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1368337": {
+      "title": "The Odyssey",
+      "best": {
+        "path": "/fdopYVfkNArvvRe2FmVuup1txL6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6314,
+        "detail": 649.04
+      },
+      "native": {
+        "path": "/fdopYVfkNArvvRe2FmVuup1txL6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6314,
+        "detail": 649.04
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 292,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 11,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:53:28.334796+00:00",
+      "qualityVersion": 4
+    },
+    "tv:291507": {
+      "title": "The Body",
+      "best": {
+        "path": "/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+        "provider": "tmdb",
+        "width": 3827,
+        "height": 2154,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 23.602,
+        "detail": 528.55
+      },
+      "native": {
+        "path": "/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+        "provider": "tmdb",
+        "width": 3827,
+        "height": 2154,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 23.602,
+        "detail": 528.55
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 5,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:53:40.745574+00:00",
+      "qualityVersion": 4
+    },
+    "tv:316702": {
+      "title": "Final Table",
+      "best": {
+        "path": "/ib3wYYjs2Aczr00UAipQLWfAYhS.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7142,
+        "detail": 1486.11
+      },
+      "native": {
+        "path": "/ib3wYYjs2Aczr00UAipQLWfAYhS.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7142,
+        "detail": 1486.11
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 7,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:05.523223+00:00",
+      "qualityVersion": 4
+    },
+    "tv:203483": {
+      "title": "River of No Return",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:24.543935+00:00",
       "qualityVersion": 4
     }
   }
