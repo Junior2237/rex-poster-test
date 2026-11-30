@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:20:39.658333+00:00",
+  "generatedAt": "2026-11-30T16:21:42.514966+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -15909,6 +15909,334 @@
         }
       },
       "checkedAt": "2026-11-30T16:20:39.655024+00:00",
+      "qualityVersion": 4
+    },
+    "tv:136315": {
+      "title": "The Bear",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/413/1034786.jpg",
+        "provider": "tvmaze",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7282,
+        "detail": 1709.63
+      },
+      "native": {
+        "path": "/aspO0mXCYVYJ2y48d438qXmOhx4.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6359,
+        "detail": 678.64
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 136,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 3,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 22,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:45.612520+00:00",
+      "qualityVersion": 4
+    },
+    "tv:2734": {
+      "title": "Law & Order: Special Victims Unit",
+      "best": {
+        "path": "/8uS7Gpc7tQjtlK5sQCyl2SPzNos.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6664,
+        "detail": 921.72
+      },
+      "native": {
+        "path": "/8uS7Gpc7tQjtlK5sQCyl2SPzNos.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6664,
+        "detail": 921.72
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 127,
+          "checked": 24,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 77,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:57.945403+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1294189": {
+      "title": "The Mongoose",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:03.471907+00:00",
+      "qualityVersion": 4
+    },
+    "tv:60572": {
+      "title": "Pokémon",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 76,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 21,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:22.818751+00:00",
+      "qualityVersion": 4
+    },
+    "tv:46923": {
+      "title": "Shetland",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 45,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 24,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:24.287358+00:00",
+      "qualityVersion": 4
+    },
+    "movie:70160": {
+      "title": "The Hunger Games",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 204,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 31,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 23,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:36.256332+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1228834": {
+      "title": "The Fix",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:36.996716+00:00",
+      "qualityVersion": 4
+    },
+    "tv:33238": {
+      "title": "Running Man",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 17,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:21:42.514118+00:00",
       "qualityVersion": 4
     }
   }
