@@ -59,9 +59,9 @@ var TRAKT_PARAM = {
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
   title: "Apple TV — Trending HQ Strict",
-  description: "High-quality-only combined trending chart; eight-title rotation, verified original 16:9 titled artwork, 1080p minimum, 4K preferred, next-ranked backfill. All four artwork providers.",
+  description: "32 qualified trending titles in four rotating groups of eight; verified original 16:9 titled artwork, 1080p minimum, 4K preferred, next-ranked backfill. All four artwork providers.",
   author: "Junior",
-  version: "1.3.0",
+  version: "1.3.1",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending HQ Strict — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1419,6 +1419,7 @@ function appleTitledCandidate(records){
  * A compatible native fallback must itself pass the same rules. No weak fallback. */
 var APPLE_MIN_WIDTH=1920,APPLE_MIN_HEIGHT=1080,APPLE_MIN_DETAIL=250;
 var APPLE_SCAN_PAGES=10;
+var APPLE_HQ_TARGET=32;
 function appleValidRecord(r){
   return !!(r&&r.titleCheck==="ocr-title"&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL);
 }
@@ -1500,14 +1501,23 @@ async function appleRawTrending(){
   return rows;
 }
 function appleHQBackfill(rows,registry){
-  var out=[],tv=0,tvCap=Math.floor(CHART_TARGET/2);
-  for(var i=0;i<rows.length&&out.length<CHART_TARGET;i++){
-    var row=rows[i];
-    if(row.mediaType==="tv"&&tv>=tvCap)continue;
+  var out=[],deferred=[],tv=0,tvCap=Math.floor(APPLE_HQ_TARGET/2);
+  var seen=Object.create(null);
+  for(var i=0;i<rows.length&&out.length<APPLE_HQ_TARGET;i++){
+    var row=rows[i],key=row.mediaType+":"+row.tmdbId;
+    if(seen[key])continue;
+    seen[key]=true;
     var item=appleTitledItem(row,registry);
     if(!item)continue;
+    // Prefer the existing mixed-media balance, but never leave an eligible
+    // slot empty merely because fewer than sixteen movies qualify.
+    if(row.mediaType==="tv"&&tv>=tvCap){deferred.push(item);continue;}
     if(row.mediaType==="tv")tv++;
     out.push(item);
+  }
+  if(out.length<APPLE_HQ_TARGET){
+    out=out.concat(deferred.slice(0,APPLE_HQ_TARGET-out.length));
+    out.sort(function(a,b){return a.rank-b.rank;});
   }
   return out;
 }
@@ -1544,7 +1554,7 @@ async function loadAppleTVTrending(params){
   var raw=await appleRawTrending();
   var registry=await registryPromise;
   var rows=appleHQBackfill(raw,registry);
-  var key="top-shelf-rotation-hq-v1";
+  var key="top-shelf-rotation-hq-v2-32";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
