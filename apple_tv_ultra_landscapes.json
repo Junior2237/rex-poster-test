@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T14:54:24.545053+00:00",
+  "generatedAt": "2026-11-30T14:55:56.379106+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -410,6 +410,398 @@
         }
       },
       "checkedAt": "2026-11-30T14:54:24.543935+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1423191": {
+      "title": "Resident Evil",
+      "best": {
+        "path": "/ryiMqjkrwNyMZ05KxQvOhk9q1rW.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6817,
+        "detail": 1074.26
+      },
+      "native": {
+        "path": "/ryiMqjkrwNyMZ05KxQvOhk9q1rW.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6817,
+        "detail": 1074.26
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 123,
+          "checked": 24,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:24.998507+00:00",
+      "qualityVersion": 4
+    },
+    "tv:259909": {
+      "title": "Dexter: Resurrection",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 62,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:38.641823+00:00",
+      "qualityVersion": 4
+    },
+    "tv:207347": {
+      "title": "Blue Box",
+      "best": {
+        "path": "/ggj3XD5jBNCQ04IUMOS7YxJWpj6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6142,
+        "detail": 546.38
+      },
+      "native": {
+        "path": "/ggj3XD5jBNCQ04IUMOS7YxJWpj6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6142,
+        "detail": 546.38
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:51.867834+00:00",
+      "qualityVersion": 4
+    },
+    "tv:84773": {
+      "title": "The Lord of the Rings: The Rings of Power",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 105,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 14,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 33,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 39,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:54:54.009035+00:00",
+      "qualityVersion": 4
+    },
+    "tv:85077": {
+      "title": "The Chosen",
+      "best": {
+        "path": "/2y6lz7YoGVHa2ZEQkvm47kCIfVZ.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7124,
+        "detail": 1459.83
+      },
+      "native": {
+        "path": "/2y6lz7YoGVHa2ZEQkvm47kCIfVZ.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7124,
+        "detail": 1459.83
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 56,
+          "checked": 24,
+          "verified": 3,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 3,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 17,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:55:01.876173+00:00",
+      "qualityVersion": 4
+    },
+    "tv:73223": {
+      "title": "Black Clover",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 62,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 52,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:55:25.016913+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1339713": {
+      "title": "Obsession",
+      "best": {
+        "path": "/rEC5h0IDgUwM5x1U68m2MGw5h9A.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6898,
+        "detail": 1164.93
+      },
+      "native": {
+        "path": "/rEC5h0IDgUwM5x1U68m2MGw5h9A.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6898,
+        "detail": 1164.93
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 76,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:55:40.102718+00:00",
+      "qualityVersion": 4
+    },
+    "tv:207484": {
+      "title": "Outlander: Blood of My Blood",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 83,
+          "checked": 23,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 47,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T14:55:56.378805+00:00",
       "qualityVersion": 4
     }
   }
