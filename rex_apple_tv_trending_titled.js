@@ -59,9 +59,9 @@ var TRAKT_PARAM = {
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
   title: "Apple TV — Trending + Popular Ultra HQ",
-  description: "Combined TMDB daily trending movies/TV and popular movies/TV. 32 unique qualified titles, eight-title rotation, 1440p minimum, 4K preferred, menu-safe titles, native metadata. No weak fallback.",
+  description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 1440p minimum, 4K preferred, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.0",
+  version: "1.6.1",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1420,7 +1420,6 @@ function appleTitledCandidate(records){
 var APPLE_MIN_WIDTH=2560,APPLE_MIN_HEIGHT=1440,APPLE_MIN_DETAIL=400;
 var APPLE_REJECTED_ARTWORK={"/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg":true};
 var APPLE_SCAN_PAGES=15;
-var APPLE_HQ_TARGET=32;
 function appleValidRecord(r){
   return !!(r&&r.titleCheck==="ocr-title"&&!APPLE_REJECTED_ARTWORK[r.path]&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL);
 }
@@ -1544,25 +1543,19 @@ async function appleRawTrending(){
   return rows;
 }
 function appleHQBackfill(rows,registry){
-  var out=[],deferred=[],tv=0,tvCap=Math.floor(APPLE_HQ_TARGET/2);
-  var seen=Object.create(null);
-  for(var i=0;i<rows.length&&out.length<APPLE_HQ_TARGET;i++){
+  var out=[],seen=Object.create(null);
+  for(var i=0;i<rows.length;i++){
     var row=rows[i],key=row.mediaType+":"+row.tmdbId;
     if(seen[key])continue;
     seen[key]=true;
     var item=appleTitledItem(row,registry);
-    if(!item)continue;
-    // Prefer the existing mixed-media balance, but never leave an eligible
-    // slot empty merely because fewer than sixteen movies qualify.
-    if(row.mediaType==="tv"&&tv>=tvCap){deferred.push(item);continue;}
-    if(row.mediaType==="tv")tv++;
-    out.push(item);
+    if(item)out.push(item);
   }
-  if(out.length<APPLE_HQ_TARGET){
-    out=out.concat(deferred.slice(0,APPLE_HQ_TARGET-out.length));
-    out.sort(function(a,b){return a.rank-b.rank;});
-  }
-  return out;
+  // Keep every complete group. Hold the remaining 0–7 ranked candidates
+  // in reserve until enough eligible artwork exists to fill another group.
+  // If fewer than eight qualify, preserve the available titles.
+  var fullSize=Math.floor(out.length/APPLE_ROTATION_SIZE)*APPLE_ROTATION_SIZE;
+  return fullSize?out.slice(0,fullSize):out;
 }
 /* Top Shelf rotation is request-driven. Do not invalidate the 30-minute
  * underlying chart cache or any per-title artwork cache. */
@@ -1573,7 +1566,7 @@ var appleRotationMemory=null;
 function appleRotationPage(rows,now,previous){
   var count=Array.isArray(rows)?rows.length:0;
   if(!count)return {items:[],state:previous};
-  var pageCount=Math.ceil(count/APPLE_ROTATION_SIZE);
+  var pageCount=Math.max(1,Math.floor(count/APPLE_ROTATION_SIZE));
   var valid=previous&&Number.isInteger(previous.page)&&previous.page>=0&&
     Number.isFinite(previous.at)&&previous.at<=now;
   var page=valid?previous.page%pageCount:0;
@@ -1586,9 +1579,6 @@ function appleRotationPage(rows,now,previous){
   }
   var start=page*APPLE_ROTATION_SIZE;
   var items=rows.slice(start,start+APPLE_ROTATION_SIZE);
-  if(items.length<APPLE_ROTATION_SIZE&&count>APPLE_ROTATION_SIZE){
-    items=items.concat(rows.slice(0,APPLE_ROTATION_SIZE-items.length));
-  }
   return {items:items,state:{page:page,at:at}};
 }
 
@@ -1677,7 +1667,7 @@ async function loadAppleTVTrending(params){
   var raw=safe.chartRows.length?safe.chartRows:await appleRawTrending();
   var rows=appleHQBackfill(raw,safe);
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v1-32";
+  var key="top-shelf-ultra-combined-v2-dynamic";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
