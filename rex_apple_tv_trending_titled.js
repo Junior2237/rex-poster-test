@@ -59,11 +59,11 @@ var TRAKT_PARAM = {
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
   title: "Apple TV — Trending (4K Landscape)",
-  description: "Same combined Trending Movies + TV Shows chart; independent original-resolution title-bearing artwork. TMDB, TheTVDB, Fanart.tv and TVmaze.",
+  description: "Same combined Trending Movies + TV Shows chart; rotates eight landscape titles on fresh requests at least 60 seconds apart. Original-resolution artwork from TMDB, TheTVDB, Fanart.tv and TVmaze.",
   author: "Junior",
-  version: "1.1.0",
+  version: "1.2.0",
   requiredVersion: "0.0.1",
-  modules: [{id:"apple-tv-trending-titled",title:"Trending Movies + TV Shows — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:1800,params:[]}]
+  modules: [{id:"apple-tv-trending-titled",title:"Trending Movies + TV Shows — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
 
 function unwrap(response) {
@@ -1457,9 +1457,45 @@ function appleTitledItem(item,registry){
   ["rexPosterOverride","cleanPosterAlternates","_appleNativeTitle","_appleLandscapeFallback"].forEach(function(k){delete out[k];});
   return out;
 }
+/* Top Shelf rotation is request-driven. Do not invalidate the 30-minute
+ * underlying chart cache or any per-title artwork cache. */
+var APPLE_ROTATION_SIZE=8;
+var APPLE_ROTATION_MS=60000;
+var appleRotationMemory=null;
+
+function appleRotationPage(rows,now,previous){
+  var count=Array.isArray(rows)?rows.length:0;
+  if(!count)return {items:[],state:previous};
+  var pageCount=Math.ceil(count/APPLE_ROTATION_SIZE);
+  var valid=previous&&Number.isInteger(previous.page)&&previous.page>=0&&
+    Number.isFinite(previous.at)&&previous.at<=now;
+  var page=valid?previous.page%pageCount:0;
+  var at=valid?previous.at:now;
+  // Advance one group, even if tvOS does not request a refresh for hours.
+  // Do not skip unseen groups based on elapsed wall-clock minutes.
+  if(valid&&now-at>=APPLE_ROTATION_MS){
+    page=(page+1)%pageCount;
+    at=now;
+  }
+  var start=page*APPLE_ROTATION_SIZE;
+  var items=rows.slice(start,start+APPLE_ROTATION_SIZE);
+  if(items.length<APPLE_ROTATION_SIZE&&count>APPLE_ROTATION_SIZE){
+    items=items.concat(rows.slice(0,APPLE_ROTATION_SIZE-items.length));
+  }
+  return {items:items,state:{page:page,at:at}};
+}
+
 async function loadAppleTVTrending(params){
   var registryPromise=appleTitledRegistry();
   var rows=await loadCombinedTrending(params||{});
   var registry=await registryPromise;
-  return rows.map(function(item){return appleTitledItem(item,registry);});
+  var key="top-shelf-rotation-v1";
+  var stored=startupCacheRead(key,Infinity);
+  var previous=stored||appleRotationMemory;
+  var next=appleRotationPage(rows,Date.now(),previous);
+  if(next.state){
+    appleRotationMemory=next.state;
+    startupCacheWrite(key,next.state);
+  }
+  return next.items.map(function(item){return appleTitledItem(item,registry);});
 }
