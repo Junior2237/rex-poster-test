@@ -13,7 +13,7 @@
   "minimumFineDetail": 0.95,
   "minimumDetailCoverage": 0.25,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:30:17.121270+00:00",
+  "generatedAt": "2026-11-30T16:31:12.031449+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 246,
@@ -8280,13 +8280,13 @@
       "providers": {
         "tmdb": {
           "discovered": 83,
-          "checked": 23,
+          "checked": 20,
           "verified": 0,
           "status": "ok"
         },
         "tvmaze": {
           "discovered": 6,
-          "checked": 1,
+          "checked": 0,
           "verified": 0,
           "status": "ok"
         },
@@ -8303,8 +8303,8 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T14:55:56.378805+00:00",
-      "qualityVersion": 4
+      "checkedAt": "2026-11-30T16:30:55.498879+00:00",
+      "qualityVersion": 5
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -8514,7 +8514,7 @@
       "providers": {
         "tmdb": {
           "discovered": 65,
-          "checked": 30,
+          "checked": 20,
           "verified": 0,
           "status": "ok"
         },
@@ -8537,8 +8537,8 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T15:17:47.228850+00:00",
-      "qualityVersion": 4
+      "checkedAt": "2026-11-30T16:31:12.025804+00:00",
+      "qualityVersion": 5
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -17720,6 +17720,72 @@
         }
       },
       "checkedAt": "2026-11-30T16:30:17.121045+00:00",
+      "qualityVersion": 5
+    },
+    "movie:1022103": {
+      "title": "Conjuring: The Beyond",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:30:26.186215+00:00",
+      "qualityVersion": 5
+    },
+    "tv:206559": {
+      "title": "Binnelanders",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:30:26.872070+00:00",
       "qualityVersion": 5
     }
   }
