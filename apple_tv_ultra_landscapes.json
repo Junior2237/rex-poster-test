@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T15:06:50.527788+00:00",
+  "generatedAt": "2026-11-30T15:07:04.279336+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3370,6 +3370,104 @@
         }
       },
       "checkedAt": "2026-11-30T15:06:50.527691+00:00",
+      "qualityVersion": 4
+    },
+    "movie:791523": {
+      "title": "Wildwood",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 90,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:06:53.264560+00:00",
+      "qualityVersion": 4
+    },
+    "tv:30984": {
+      "title": "Bleach",
+      "best": {
+        "path": "/koIKSpNpGId6eKSFSeoIcbHdZ32.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7305,
+        "detail": 1749.68
+      },
+      "native": {
+        "path": "/koIKSpNpGId6eKSFSeoIcbHdZ32.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7305,
+        "detail": 1749.68
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 68,
+          "checked": 17,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 61,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:07:04.276805+00:00",
       "qualityVersion": 4
     }
   }
