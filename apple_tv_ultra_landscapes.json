@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:22:24.442373+00:00",
+  "generatedAt": "2026-11-30T16:22:56.354938+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -16565,6 +16565,270 @@
         }
       },
       "checkedAt": "2026-11-30T16:22:24.436032+00:00",
+      "qualityVersion": 4
+    },
+    "tv:61818": {
+      "title": "Late Night with Seth Meyers",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 11,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:38.342636+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1813355": {
+      "title": "A Story of Derry",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:40.868667+00:00",
+      "qualityVersion": 4
+    },
+    "tv:60574": {
+      "title": "Peaky Blinders",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 64,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 30,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 41,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:50.091925+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1615596": {
+      "title": "Best Pancakes in the County",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:50.236050+00:00",
+      "qualityVersion": 4
+    },
+    "movie:695721": {
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 194,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 10,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 25,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:51.610229+00:00",
+      "qualityVersion": 4
+    },
+    "tv:340566": {
+      "title": "The Witch Farm",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:51.669207+00:00",
+      "qualityVersion": 4
+    },
+    "tv:11890": {
+      "title": "Goede Tijden, Slechte Tijden",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 10,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 69,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:51.928769+00:00",
+      "qualityVersion": 4
+    },
+    "tv:498": {
+      "title": "Late Show with David Letterman",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:22:56.353487+00:00",
       "qualityVersion": 4
     }
   }
