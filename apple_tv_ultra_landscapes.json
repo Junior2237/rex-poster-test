@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:19:07.199679+00:00",
+  "generatedAt": "2026-11-30T16:20:39.658333+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -15581,6 +15581,334 @@
         }
       },
       "checkedAt": "2026-11-30T16:19:07.198732+00:00",
+      "qualityVersion": 4
+    },
+    "tv:194766": {
+      "title": "The Summer I Turned Pretty",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 45,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 34,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:19:27.441334+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1622": {
+      "title": "Supernatural",
+      "best": {
+        "path": "/csmmCptKjARYnGV0bEVcIYYXxBi.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7147,
+        "detail": 1494.37
+      },
+      "native": {
+        "path": "/csmmCptKjARYnGV0bEVcIYYXxBi.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7147,
+        "detail": 1494.37
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 183,
+          "checked": 24,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 12,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 82,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 173,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:19:37.976546+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1416": {
+      "title": "Grey's Anatomy",
+      "best": {
+        "path": "/yJHCXV7uOvRpRXK20GSAvTgQ6vN.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6361,
+        "detail": 680.09
+      },
+      "native": {
+        "path": "/yJHCXV7uOvRpRXK20GSAvTgQ6vN.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6361,
+        "detail": 680.09
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 157,
+          "checked": 24,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 13,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 28,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 59,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:07.024553+00:00",
+      "qualityVersion": 4
+    },
+    "movie:771": {
+      "title": "Home Alone",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 79,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 21,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:15.141914+00:00",
+      "qualityVersion": 4
+    },
+    "movie:131631": {
+      "title": "The Hunger Games: Mockingjay - Part 1",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 158,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 33,
+          "checked": 23,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 7,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:24.727297+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1877": {
+      "title": "Phineas and Ferb",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 45,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 18,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:27.681158+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1492566": {
+      "title": "Dracula Eternal",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:36.927303+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1286656": {
+      "title": "I Play Rocky",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 25,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:20:39.655024+00:00",
       "qualityVersion": 4
     }
   }
