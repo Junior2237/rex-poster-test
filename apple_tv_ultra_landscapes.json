@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T16:14:18.033420+00:00",
+  "generatedAt": "2026-11-30T16:15:35.346625+00:00",
   "chart": "tmdb/combined-trending-popular",
   "chartCounts": {
     "trending-movies": 243,
@@ -14301,6 +14301,430 @@
         }
       },
       "checkedAt": "2026-11-30T16:14:18.032778+00:00",
+      "qualityVersion": 4
+    },
+    "tv:5920": {
+      "title": "The Mentalist",
+      "best": {
+        "path": "/7n8JTVyb6Azo07eFlLbNhuX9tX2.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6834,
+        "detail": 1092.18
+      },
+      "native": {
+        "path": "/7n8JTVyb6Azo07eFlLbNhuX9tX2.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6834,
+        "detail": 1092.18
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 49,
+          "checked": 22,
+          "verified": 3,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 20,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 32,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:14:37.379688+00:00",
+      "qualityVersion": 4
+    },
+    "tv:79744": {
+      "title": "The Rookie",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058258.jpg",
+        "provider": "tvmaze",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.66,
+        "detail": 864.49
+      },
+      "native": {
+        "path": "/2FEIbHSL9NIDXtDnPzmj2yzCAwO.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6591,
+        "detail": 856.7
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 71,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 11,
+          "checked": 7,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 21,
+          "checked": 21,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 38,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:14:39.945326+00:00",
+      "qualityVersion": 4
+    },
+    "tv:57243": {
+      "title": "Doctor Who",
+      "best": {
+        "path": "/uxB6Wr1U5m2OQmfvocKf3pBHejK.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6844,
+        "detail": 1103.09
+      },
+      "native": {
+        "path": "/uxB6Wr1U5m2OQmfvocKf3pBHejK.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6844,
+        "detail": 1103.09
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 124,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 17,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 135,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 227,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:13.924235+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1100": {
+      "title": "How I Met Your Mother",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 94,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 28,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 69,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:15.643366+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1413": {
+      "title": "American Horror Story",
+      "best": {
+        "path": "/brTFjF2GFXnLTkG1e9HU6nyjQ86.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6953,
+        "detail": 1230.51
+      },
+      "native": {
+        "path": "/brTFjF2GFXnLTkG1e9HU6nyjQ86.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.6953,
+        "detail": 1230.51
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 147,
+          "checked": 24,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 78,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 108,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:16.143844+00:00",
+      "qualityVersion": 4
+    },
+    "tv:1421": {
+      "title": "Modern Family",
+      "best": {
+        "path": "/vl3J12L6KaVDZz6kLisje7DQwU7.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7192,
+        "detail": 1562.63
+      },
+      "native": {
+        "path": "/vl3J12L6KaVDZz6kLisje7DQwU7.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7192,
+        "detail": 1562.63
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 90,
+          "checked": 24,
+          "verified": 5,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 45,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 87,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:19.127093+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1507696": {
+      "title": "Apocalypse Z: New World",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 19,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:19.550268+00:00",
+      "qualityVersion": 4
+    },
+    "tv:32573": {
+      "title": "Strike Back",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 26,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 9,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 38,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T16:15:35.345327+00:00",
       "qualityVersion": 4
     }
   }
