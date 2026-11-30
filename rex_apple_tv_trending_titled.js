@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending Ultra HQ Strict",
   description: "32-title target, groups of eight, minimum 1440p, 4K preferred, high-detail menu-safe title artwork only. No unverified fallback.",
   author: "Junior",
-  version: "1.5.0",
+  version: "1.5.1",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending Ultra HQ Strict — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1418,10 +1418,11 @@ function appleTitledCandidate(records){
 /* Strict eligibility: measured resolution and detail, OCR-confirmed safe-area title.
  * A compatible native fallback must itself pass the same rules. No weak fallback. */
 var APPLE_MIN_WIDTH=2560,APPLE_MIN_HEIGHT=1440,APPLE_MIN_DETAIL=400;
+var APPLE_REJECTED_ARTWORK={"/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg":true};
 var APPLE_SCAN_PAGES=15;
 var APPLE_HQ_TARGET=32;
 function appleValidRecord(r){
-  return !!(r&&r.titleCheck==="ocr-title"&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL);
+  return !!(r&&r.titleCheck==="ocr-title"&&!APPLE_REJECTED_ARTWORK[r.path]&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL);
 }
 async function appleTitledRegistry(){
   var key="landscape-registry-v2";
@@ -1498,7 +1499,7 @@ function appleTitledItem(item,registry){
 /* Read the raw ranked feed, not the textless-eligible result. This lets lower
  * ranked entries replace weak artwork and avoids extra per-title network calls. */
 async function appleRawTrending(){
-  var key="ultra-raw-trending-v2-15";
+  var key="ultra-raw-trending-v3-meta";
   var cached=startupCacheRead(key,CACHE_SECONDS);
   if(Array.isArray(cached)&&cached.length)return cached;
   var rows=[],seen=Object.create(null),rank=0;
@@ -1516,7 +1517,7 @@ async function appleRawTrending(){
         var key=row.media_type+":"+id;
         if(seen[key])return;
         seen[key]=true;
-        rows.push({id:id,tmdbId:id,type:"tmdb",mediaType:row.media_type,title:row.title||row.name||"Untitled",rank:rank,position:rank,releaseDate:nativeReleaseDate(row.release_date||row.first_air_date)});
+        rows.push({id:id,tmdbId:id,type:"tmdb",mediaType:row.media_type,title:row.title||row.name||"Untitled",rank:rank,position:rank,releaseDate:nativeReleaseDate(row.release_date||row.first_air_date),overview:typeof row.overview==="string"?row.overview:"",voteAverage:Number(row.vote_average)||0,voteCount:Number(row.vote_count)||0,originalLanguage:row.original_language||""});
       });
       if(data&&Number(data.total_pages)>0&&page>=Number(data.total_pages))break;
     }
@@ -1577,6 +1578,68 @@ function appleRotationPage(rows,now,previous){
   return {items:items,state:{page:page,at:at}};
 }
 
+/* Metadata enrichment is independent of the locked artwork and rank. */
+function appleTitleDetails(data,kind){
+  if(!data||typeof data!=="object")return {};
+  var out={};
+  var overview=typeof data.overview==="string"?data.overview.trim():"";
+  if(overview){out.overview=overview;out.synopsis=overview;out.description=overview;}
+  var genres=(Array.isArray(data.genres)?data.genres:[]).map(function(x){return x&&x.name;}).filter(Boolean);
+  if(genres.length){out.genres=genres;out.genreTitle=genres.join(" · ");}
+  var rate=Number(data.vote_average),votes=Number(data.vote_count);
+  if(Number.isFinite(rate)&&rate>0&&rate<=10&&votes>0){out.rating=rate;out.voteAverage=rate;out.voteCount=votes;out.tmdbRating=rate;}
+  var runtime=kind==="movie"?Number(data.runtime):Number((data.episode_run_time||[])[0]);
+  if(runtime>0)out.runtime=runtime;
+  var date=nativeReleaseDate(kind==="movie"?data.release_date:data.first_air_date);
+  if(date){out.releaseDate=date;out.year=Number(date.slice(0,4));}
+  var credits=data.credits||{};
+  var cast=(Array.isArray(credits.cast)?credits.cast:[]).slice(0,6).map(function(x){return x&&x.name;}).filter(Boolean);
+  if(cast.length){out.cast=cast;out.castTitle=cast.join(", ");}
+  var creators=(kind==="tv"?(data.created_by||[]):(credits.crew||[]).filter(function(x){return x&&x.job==="Director";})).map(function(x){return x&&x.name;}).filter(Boolean);
+  if(creators.length){if(kind==="tv")out.creators=creators;else out.directors=creators;out.directorTitle=creators.join(", ");}
+  if(kind==="tv"){
+    if(Number(data.number_of_seasons)>0)out.numberOfSeasons=Number(data.number_of_seasons);
+    if(Number(data.number_of_episodes)>0)out.numberOfEpisodes=Number(data.number_of_episodes);
+    var network=(data.networks||[])[0];if(network&&network.name){out.originalNetwork=network.name;if(network.logo_path)out.networkLogoPath=network.logo_path;}
+  }
+  var ratingRows=kind==="tv"?(data.content_ratings||{}).results:(data.release_dates||{}).results;
+  if(Array.isArray(ratingRows)){
+    var ca=ratingRows.find(function(x){return x&&x.iso_3166_1==="CA";});
+    var us=ratingRows.find(function(x){return x&&x.iso_3166_1==="US";});
+    var cert=function(row){if(!row)return "";if(kind==="tv")return row.rating||"";var found=(row.release_dates||[]).find(function(x){return x&&x.certification;});return found&&found.certification||"";};
+    var certification=cert(ca)||cert(us);
+    if(certification){out.certification=certification;out.contentRating=certification;out.certificationCountry=cert(ca)?"CA":"US";}
+  }
+  if(typeof data.status==="string"&&data.status)out.status=data.status;
+  return out;
+}
+async function appleEnrichDetails(item){
+  var key="apple-detail-v1:"+item.mediaType+":"+item.tmdbId;
+  var cached=startupCacheRead(key,86400);
+  if(!cached){
+    try{
+      var detail=unwrap(await Widget.tmdb.get(item.mediaType+"/"+item.tmdbId,{params:{language:"en-US",append_to_response:item.mediaType==="movie"?"credits,release_dates":"credits,content_ratings"}}));
+      if(detail&&Number(detail.id)===Number(item.tmdbId)){
+        cached=appleTitleDetails(detail,item.mediaType);
+        startupCacheWrite(key,cached);
+      }
+    }catch(e){cached=startupCacheRead(key,Infinity);}
+  }
+  var out=Object.assign({},item,cached||{});
+  var synopsis=out.overview||out.synopsis||out.description;
+  if(synopsis){out.overview=synopsis;out.synopsis=synopsis;out.description=synopsis;}
+  if(!out.rating&&out.voteAverage>0&&out.voteCount>0){out.rating=out.voteAverage;out.tmdbRating=out.voteAverage;}
+  if(!out.year&&out.releaseDate)out.year=Number(out.releaseDate.slice(0,4));
+  return out;
+}
+async function appleEnrichGroup(items){
+  var results=[];
+  for(var i=0;i<items.length;i+=4){
+    var batch=await Promise.all(items.slice(i,i+4).map(appleEnrichDetails));
+    results=results.concat(batch);
+  }
+  return results;
+}
 async function loadAppleTVTrending(params){
   var safePromise=appleFetchMenuSafe();
   var raw=await appleRawTrending();
@@ -1591,5 +1654,5 @@ async function loadAppleTVTrending(params){
     appleRotationMemory=next.state;
     startupCacheWrite(key,next.state);
   }
-  return next.items;
+  return appleEnrichGroup(next.items);
 }
