@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T15:18:53.264250+00:00",
+  "generatedAt": "2026-11-30T15:20:23.116754+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -4011,6 +4011,302 @@
         }
       },
       "checkedAt": "2026-11-30T15:18:53.263984+00:00",
+      "qualityVersion": 4
+    },
+    "tv:339341": {
+      "title": "Rising Turbulence",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:18:53.496489+00:00",
+      "qualityVersion": 4
+    },
+    "tv:117488": {
+      "title": "Yellowjackets",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 99,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 13,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 29,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:01.455432+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1709391": {
+      "title": "Hanuman Ansh",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:04.568072+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1483525": {
+      "title": "Possible Love",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 42,
+          "checked": 23,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 9,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:15.113300+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1421903": {
+      "title": "Werwulf",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 39,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:51.910193+00:00",
+      "qualityVersion": 4
+    },
+    "tv:273247": {
+      "title": "The Lowdown",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:52.312197+00:00",
+      "qualityVersion": 4
+    },
+    "tv:307478": {
+      "title": "The Perfect Lie",
+      "best": {
+        "path": "/rYRlpL4vgCqk6pmNNqGkMtTxI4y.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7063,
+        "detail": 1373.27
+      },
+      "native": {
+        "path": "/rYRlpL4vgCqk6pmNNqGkMtTxI4y.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.64
+        ],
+        "qualityVersion": 4,
+        "score": 25.7063,
+        "detail": 1373.27
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 11,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:19:53.378333+00:00",
+      "qualityVersion": 4
+    },
+    "tv:307853": {
+      "title": "Sunshine through the Rain",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:20:23.116529+00:00",
       "qualityVersion": 4
     }
   }
