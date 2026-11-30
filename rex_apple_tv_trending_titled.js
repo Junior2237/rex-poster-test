@@ -58,12 +58,12 @@ var TRAKT_PARAM = {
 
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
-  title: "Apple TV — Trending (4K Landscape)",
-  description: "Same combined Trending Movies + TV Shows chart; rotates eight landscape titles on fresh requests at least 60 seconds apart. Original-resolution artwork from TMDB, TheTVDB, Fanart.tv and TVmaze.",
+  title: "Apple TV — Trending HQ Strict",
+  description: "High-quality-only combined trending chart; eight-title rotation, verified original 16:9 titled artwork, 1080p minimum, 4K preferred, next-ranked backfill. All four artwork providers.",
   author: "Junior",
-  version: "1.2.0",
+  version: "1.3.0",
   requiredVersion: "0.0.1",
-  modules: [{id:"apple-tv-trending-titled",title:"Trending Movies + TV Shows — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
+  modules: [{id:"apple-tv-trending-titled",title:"Trending HQ Strict — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
 
 function unwrap(response) {
@@ -1415,8 +1415,12 @@ function appleTitledCandidate(records){
   });
   return rows.length?{path:rows[0].file_path,width:Number(rows[0].width),height:Number(rows[0].height),provider:"tmdb",titleCheck:"english-metadata"}:null;
 }
+/* Strict eligibility: measured resolution and detail, OCR-confirmed safe-area title.
+ * A compatible native fallback must itself pass the same rules. No weak fallback. */
+var APPLE_MIN_WIDTH=1920,APPLE_MIN_HEIGHT=1080,APPLE_MIN_DETAIL=250;
+var APPLE_SCAN_PAGES=10;
 function appleValidRecord(r){
-  return !!(r&&r.titleCheck==="ocr-title"&&approvedPosterRef(r.path)&&Number(r.width)>=1280&&Number(r.height)>=720&&Math.abs(r.width/r.height-16/9)<.08);
+  return !!(r&&r.titleCheck==="ocr-title"&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL);
 }
 async function appleTitledRegistry(){
   var key="landscape-registry-v2";
@@ -1428,17 +1432,22 @@ async function appleTitledRegistry(){
   }catch(e){}
   return startupCacheRead(key,Infinity)||{posters:{}};
 }
+function appleNativeRecord(r){
+  return appleValidRecord(r)&&r.provider==="tmdb"&&/^[\/][A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(r.path);
+}
+function appleStrictSelection(record){
+  if(!record)return null;
+  var best=appleValidRecord(record.best)?record.best:null;
+  var native=appleNativeRecord(record.native)?record.native:null;
+  if(appleNativeRecord(best))native=best;
+  if(!native)return null;
+  return {best:best||native,native:native};
+}
 function appleTitledItem(item,registry){
-  var key=item.mediaType+":"+item.tmdbId,record=registry&&registry.posters&&registry.posters[key];
-  var native=item._appleNativeTitle;
-  var chosen=appleValidRecord(record&&record.best)?record.best:native;
-  var nativeVerified=appleValidRecord(record&&record.native)&&String(record.native.path).charAt(0)==="/"?record.native:null;
-  var nativePath=nativeVerified?nativeVerified.path:(native&&native.path)||item._appleLandscapeFallback||"";
-  if(chosen&&String(chosen.path).charAt(0)==="/")nativePath=chosen.path;
-  if(!/^\/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(nativePath))nativePath="";
-  var display=chosen&&approvedPosterRef(chosen.path)?chosen.path:nativePath;
-  // Never send a portrait to the full-screen carousel. Retain the title even without artwork.
-  var url=tmdbUrl(display);
+  var key=item.mediaType+":"+item.tmdbId;
+  var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
+  if(!choice)return null;
+  var chosen=choice.best,nativePath=choice.native.path,url=tmdbUrl(chosen.path);
   var out=Object.assign({},item);
   out.posterPath=nativePath;
   out.detailPoster=nativePath;
@@ -1447,14 +1456,59 @@ function appleTitledItem(item,registry){
   out.faceSafePosterPath=url;
   out.lockedPosterPath=url;
   out.backdropPath=nativePath;
-  out.backdropPaths=nativePath?[nativePath]:[];
+  out.backdropPaths=[nativePath];
   out.nativePosterOnly=true;
-  out.posterTitleCheck=chosen&&chosen.titleCheck||"untitled-landscape-fallback";
-  out.posterProvider=chosen&&chosen.provider||"tmdb";
-  out.posterWidth=chosen&&chosen.width||null;
-  out.posterHeight=chosen&&chosen.height||null;
-  if(chosen)["titleLogoPath","titleLogoUrl","logoUrl","logoPath","titleLogoRawPath","titleLogoAlternates","titleLogoPinned"].forEach(function(k){delete out[k];});
-  ["rexPosterOverride","cleanPosterAlternates","_appleNativeTitle","_appleLandscapeFallback"].forEach(function(k){delete out[k];});
+  out.posterTitleCheck="ocr-title";
+  out.posterProvider=chosen.provider;
+  out.posterWidth=chosen.width;
+  out.posterHeight=chosen.height;
+  out.posterDetail=chosen.detail;
+  ["titleLogoPath","titleLogoUrl","logoUrl","logoPath","titleLogoRawPath","titleLogoAlternates","titleLogoPinned","rexPosterOverride","cleanPosterAlternates","_appleNativeTitle","_appleLandscapeFallback"].forEach(function(k){delete out[k];});
+  return out;
+}
+/* Read the raw ranked feed, not the textless-eligible result. This lets lower
+ * ranked entries replace weak artwork and avoids extra per-title network calls. */
+async function appleRawTrending(){
+  var key="hq-raw-trending-v1";
+  var cached=startupCacheRead(key,CACHE_SECONDS);
+  if(Array.isArray(cached)&&cached.length)return cached;
+  var rows=[],seen=Object.create(null),rank=0;
+  try{
+    for(var page=1;page<=APPLE_SCAN_PAGES;page++){
+      var data=unwrap(await Widget.tmdb.get("trending/all/day",{params:{language:"en-US",page:page}}));
+      var list=Array.isArray(data)?data:data&&data.results;
+      if(!Array.isArray(list))throw Error("Invalid trending chart");
+      if(!list.length)break;
+      list.forEach(function(row){
+        rank++;
+        if(!row||(row.media_type!=="movie"&&row.media_type!=="tv"))return;
+        var id=positiveId(row.id);
+        if(!id)return;
+        var key=row.media_type+":"+id;
+        if(seen[key])return;
+        seen[key]=true;
+        rows.push({id:id,tmdbId:id,type:"tmdb",mediaType:row.media_type,title:row.title||row.name||"Untitled",rank:rank,position:rank,releaseDate:nativeReleaseDate(row.release_date||row.first_air_date)});
+      });
+      if(data&&Number(data.total_pages)>0&&page>=Number(data.total_pages))break;
+    }
+    if(rows.length)startupCacheWrite(key,rows);
+  }catch(error){
+    var prior=startupCacheRead(key,Infinity);
+    if(Array.isArray(prior)&&prior.length)return prior;
+    if(!rows.length)throw error;
+  }
+  return rows;
+}
+function appleHQBackfill(rows,registry){
+  var out=[],tv=0,tvCap=Math.floor(CHART_TARGET/2);
+  for(var i=0;i<rows.length&&out.length<CHART_TARGET;i++){
+    var row=rows[i];
+    if(row.mediaType==="tv"&&tv>=tvCap)continue;
+    var item=appleTitledItem(row,registry);
+    if(!item)continue;
+    if(row.mediaType==="tv")tv++;
+    out.push(item);
+  }
   return out;
 }
 /* Top Shelf rotation is request-driven. Do not invalidate the 30-minute
@@ -1487,9 +1541,10 @@ function appleRotationPage(rows,now,previous){
 
 async function loadAppleTVTrending(params){
   var registryPromise=appleTitledRegistry();
-  var rows=await loadCombinedTrending(params||{});
+  var raw=await appleRawTrending();
   var registry=await registryPromise;
-  var key="top-shelf-rotation-v1";
+  var rows=appleHQBackfill(raw,registry);
+  var key="top-shelf-rotation-hq-v1";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
@@ -1497,5 +1552,5 @@ async function loadAppleTVTrending(params){
     appleRotationMemory=next.state;
     startupCacheWrite(key,next.state);
   }
-  return next.items.map(function(item){return appleTitledItem(item,registry);});
+  return next.items;
 }
