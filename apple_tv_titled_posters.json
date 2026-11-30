@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:12:25.863641+00:00",
+  "generatedAt": "2026-11-30T19:48:40.111119+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -75,8 +75,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:02:43.747875+00:00"
+      "checkedAt": "2026-11-30T19:31:53.869150+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -183,7 +183,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 25,
+          "discovered": 26,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:03:14.950894+00:00"
+      "checkedAt": "2026-11-30T19:33:42.790664+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:04:22.395509+00:00"
+      "checkedAt": "2026-11-30T19:33:48.782330+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -639,7 +639,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:04:40.267128+00:00"
+      "checkedAt": "2026-11-30T19:35:16.859667+00:00"
     },
     "tv:84773": {
       "title": "The Lord of the Rings: The Rings of Power",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:05:44.921960+00:00"
+      "checkedAt": "2026-11-30T19:34:39.657080+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1087,7 +1087,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:06:05.128602+00:00"
+      "checkedAt": "2026-11-30T19:43:25.996666+00:00"
     },
     "movie:1400336": {
       "title": "Focker In-Law",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:06:07.519530+00:00"
+      "checkedAt": "2026-11-30T19:37:57.606804+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1199,7 +1199,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:06:41.541173+00:00"
+      "checkedAt": "2026-11-30T19:35:51.603665+00:00"
     },
     "tv:207484": {
       "title": "Outlander: Blood of My Blood",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:07:07.944160+00:00"
+      "checkedAt": "2026-11-30T19:38:42.575653+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:07:24.651859+00:00"
+      "checkedAt": "2026-11-30T19:31:24.569095+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 44,
+          "discovered": 45,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:07:52.554903+00:00"
+      "checkedAt": "2026-11-30T19:42:33.288103+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:08:20.806434+00:00"
+      "checkedAt": "2026-11-30T19:45:44.852788+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -1895,7 +1895,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:09:17.116373+00:00"
+      "checkedAt": "2026-11-30T19:46:46.751650+00:00"
     },
     "tv:153312": {
       "title": "Tulsa King",
@@ -2023,7 +2023,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:09:48.665799+00:00"
+      "checkedAt": "2026-11-30T19:48:35.700558+00:00"
     },
     "movie:1084244": {
       "title": "Toy Story 5",
@@ -2704,6 +2704,190 @@
         }
       },
       "checkedAt": "2026-11-30T03:12:25.863178+00:00"
+    },
+    "movie:1263337": {
+      "title": "Heart of the Beast",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 32,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T19:39:52.220671+00:00"
+    },
+    "tv:290856": {
+      "title": "Marshals",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/616/1540004.jpg",
+        "provider": "tvmaze",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1332,
+        "detail": 475.64
+      },
+      "native": {
+        "path": "/dTOo7oUDqVZUVzSFoPJIGa82UQe.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1279,
+        "detail": 451.2
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T19:43:56.816675+00:00"
+    },
+    "tv:290826": {
+      "title": "DIG",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T19:47:42.067654+00:00"
+    },
+    "movie:950028": {
+      "title": "The Invite",
+      "best": {
+        "path": "https://assets.fanart.tv/fanart/the-invite-6a8363edccb57.jpg",
+        "provider": "fanart",
+        "width": 1000,
+        "height": 1426,
+        "titleCheck": "ocr-title",
+        "score": 21.0974,
+        "detail": 690.59
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 82,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T19:48:35.134765+00:00"
+    },
+    "movie:1101383": {
+      "title": "The End of Oak Street",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 57,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 20,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T19:48:40.109249+00:00"
     }
   }
 }
