@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T14:59:55.163414+00:00",
+  "generatedAt": "2026-11-30T15:00:58.446006+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1658,6 +1658,270 @@
         }
       },
       "checkedAt": "2026-11-30T14:59:55.163185+00:00",
+      "qualityVersion": 4
+    },
+    "tv:312359": {
+      "title": "Dragon Ball Super: Beerus",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 25,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:01.687968+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1269325": {
+      "title": "Drishyam: The Conclusion",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:02.359411+00:00",
+      "qualityVersion": 4
+    },
+    "tv:224377": {
+      "title": "Harry Potter",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 17,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:03.878042+00:00",
+      "qualityVersion": 4
+    },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 24,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:11.016566+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1458300": {
+      "title": "The Mosquito Bowl",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 46,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:15.778864+00:00",
+      "qualityVersion": 4
+    },
+    "tv:337600": {
+      "title": "The Boy Who Stole Billions",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:33.282265+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1381071": {
+      "title": "Godzilla Minus Zero",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 77,
+          "checked": 24,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:56.559688+00:00",
+      "qualityVersion": 4
+    },
+    "movie:1567605": {
+      "title": "Ebenezer",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 37,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-11-30T15:00:58.442267+00:00",
       "qualityVersion": 4
     }
   }
