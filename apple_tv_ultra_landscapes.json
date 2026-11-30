@@ -11,7 +11,7 @@
   "minimumHeight": 1440,
   "minimumDetail": 400,
   "scanPages": 15,
-  "generatedAt": "2026-11-30T15:17:36.265112+00:00",
+  "generatedAt": "2026-11-30T15:17:47.231701+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1003,45 +1003,13 @@
     },
     "movie:1400940": {
       "title": "Clayface",
-      "best": {
-        "path": "/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg",
-        "provider": "tmdb",
-        "width": 3840,
-        "height": 2160,
-        "titleCheck": "ocr-title",
-        "menuSafe": true,
-        "safeZone": [
-          0.06,
-          0.08,
-          0.94,
-          0.64
-        ],
-        "qualityVersion": 4,
-        "score": 25.6078,
-        "detail": 512.5
-      },
-      "native": {
-        "path": "/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg",
-        "provider": "tmdb",
-        "width": 3840,
-        "height": 2160,
-        "titleCheck": "ocr-title",
-        "menuSafe": true,
-        "safeZone": [
-          0.06,
-          0.08,
-          0.94,
-          0.64
-        ],
-        "qualityVersion": 4,
-        "score": 25.6078,
-        "detail": 512.5
-      },
+      "best": null,
+      "native": null,
       "providers": {
         "tmdb": {
           "discovered": 65,
-          "checked": 24,
-          "verified": 1,
+          "checked": 30,
+          "verified": 0,
           "status": "ok"
         },
         "tvmaze": {
@@ -1063,7 +1031,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T14:57:18.100577+00:00",
+      "checkedAt": "2026-11-30T15:17:47.228850+00:00",
       "qualityVersion": 4
     },
     "movie:1480665": {
