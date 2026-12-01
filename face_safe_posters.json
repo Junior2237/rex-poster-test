@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-01T03:16:20.368310+00:00",
+  "generatedAt": "2026-12-01T23:26:15.112914+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -6749,11 +6749,374 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1318413": {
+      "title": "Pressure",
+      "layouts": {
+        "top20": {
+          "baseline": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+          "posterPath": "/yM4cI2kvgHmaUZkDrOqRpx52zgm.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+          "posterPath": "/yM4cI2kvgHmaUZkDrOqRpx52zgm.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:335984": {
+      "title": "Blade Runner 2049",
+      "layouts": {
+        "top20": {
+          "baseline": "/qWD9E0Wgn8w6nMMutCNFAUiSHrX.jpg",
+          "posterPath": "/fNVa05Jn1w26us4qnVcIybI1c4s.jpg",
+          "before": 0.032,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qWD9E0Wgn8w6nMMutCNFAUiSHrX.jpg",
+          "posterPath": "/fNVa05Jn1w26us4qnVcIybI1c4s.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:126116": {
+      "title": "Time",
+      "layouts": {
+        "top20": {
+          "baseline": "/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
+          "posterPath": "/wLIr202b5OHLFITRPjIU0JBINYf.jpg",
+          "before": 0.061,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
+          "posterPath": "/wLIr202b5OHLFITRPjIU0JBINYf.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:294607": {
+      "title": "Trinity",
+      "layouts": {
+        "top20": {
+          "baseline": "/zP5PIW6Ko6VzJQGDhWKIK4Oaxyt.jpg",
+          "posterPath": "/yuuddF8vUyEJqN6l8TubrMedUlI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zP5PIW6Ko6VzJQGDhWKIK4Oaxyt.jpg",
+          "posterPath": "/yuuddF8vUyEJqN6l8TubrMedUlI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1417668": {
+      "title": "Star Wars: Starfighter",
+      "layouts": {
+        "top20": {
+          "baseline": "/woEbzczAbNwPwd24YDB0FrWr1v3.jpg",
+          "posterPath": "/oEsMwclCA0khD4HsdZhtAe8qTWG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/woEbzczAbNwPwd24YDB0FrWr1v3.jpg",
+          "posterPath": "/oEsMwclCA0khD4HsdZhtAe8qTWG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:224377": {
+      "title": "Harry Potter",
+      "layouts": {
+        "top20": {
+          "baseline": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+          "posterPath": "/1YDCjy7pAzHY9uCOOmP8L4Co6kW.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+          "posterPath": "/1YDCjy7pAzHY9uCOOmP8L4Co6kW.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:940009": {
+      "title": "Ray Gunn",
+      "layouts": {
+        "top20": {
+          "baseline": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+          "posterPath": "/sUZpC2Qdq0Ur97SckoYlMBnVQus.jpg",
+          "before": 0.078,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+          "posterPath": "/sUZpC2Qdq0Ur97SckoYlMBnVQus.jpg",
+          "before": 0.034,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1547905": {
+      "title": "The Night Driver",
+      "layouts": {
+        "top20": {
+          "baseline": "/wVnSiYL4MqN7utunt8ZdAcegje8.jpg",
+          "posterPath": "/runaCtENnmiizhsV6nn8K34bAHG.jpg",
+          "before": 0.086,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wVnSiYL4MqN7utunt8ZdAcegje8.jpg",
+          "posterPath": "/runaCtENnmiizhsV6nn8K34bAHG.jpg",
+          "before": 0.014,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1452168": {
+      "title": "Behemoth!",
+      "layouts": {
+        "trending": {
+          "baseline": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+          "posterPath": "/t9qRCtmn2e3cCw91KvswIEHlF7F.jpg",
+          "before": 0.157,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+          "posterPath": "/6344dBKVwNZaKattWjneBl2nIqK.jpg",
+          "before": 0.489,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:80748": {
+      "title": "FBI",
+      "layouts": {
+        "top20": {
+          "baseline": "/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg",
+          "posterPath": "/dmxgrFZWLEjpRgGT7KfNV1ow5iC.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg",
+          "posterPath": "/dmxgrFZWLEjpRgGT7KfNV1ow5iC.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:289560": {
+      "title": "CIA",
+      "layouts": {
+        "top20": {
+          "baseline": "/pFECsIttBIcbWOrqXlpz8zEV0s3.jpg",
+          "posterPath": "/tALCiL1mBK6E7sofX6et5kpOtFa.jpg",
+          "before": 0.06,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pFECsIttBIcbWOrqXlpz8zEV0s3.jpg",
+          "posterPath": "/tALCiL1mBK6E7sofX6et5kpOtFa.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 736,
+    "clear": 18,
+    "text": 806,
     "unknown": 0
   },
   "unresolved": {
@@ -6767,23 +7130,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1594516": {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
+    "movie:13479": {
+      "title": "A Charlie Brown Thanksgiving",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:351339": {
       "title": "Anthropoid",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:13479": {
-      "title": "A Charlie Brown Thanksgiving",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -6807,6 +7160,11 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:337600": {
+      "title": "¿El chico que robó miles de millones?",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
@@ -6817,19 +7175,29 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1417668": {
-      "title": "Star Wars: Starfighter",
+    "movie:1594516": {
+      "title": "Holiday Ever After: A Disney World Wish Come True",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:50042": {
+      "title": "Below Deck",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
