@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-11-30T09:03:40.695735+00:00",
+  "generatedAt": "2026-12-01T03:16:20.368310+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -6650,11 +6650,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1255833": {
+      "title": "Whalefall",
+      "layouts": {
+        "top20": {
+          "baseline": "/yWHIxYJII7fRpbgZZVEUk7uxDZs.jpg",
+          "posterPath": "/gNtXmMSqsVx096dnbIyg1rfC6rQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yWHIxYJII7fRpbgZZVEUk7uxDZs.jpg",
+          "posterPath": "/gNtXmMSqsVx096dnbIyg1rfC6rQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:1434": {
+      "title": "Family Guy",
+      "layouts": {
+        "top20": {
+          "baseline": "/jC9ssYJyhmv9gUzWGNQZ6ZRYPLD.jpg",
+          "posterPath": "/woXlNGitaiF5d7jRIwccmdum6fz.jpg",
+          "before": 0.585,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/jC9ssYJyhmv9gUzWGNQZ6ZRYPLD.jpg",
+          "posterPath": "/woXlNGitaiF5d7jRIwccmdum6fz.jpg",
+          "before": 0.427,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:214162": {
+      "title": "Animal Control",
+      "layouts": {
+        "top20": {
+          "baseline": "/el5G53QWQwjxYoThm7aQqPpQ4u0.jpg",
+          "posterPath": "/ydmLA0GGZcrkgQl77Oq4HpQXdlk.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/el5G53QWQwjxYoThm7aQqPpQ4u0.jpg",
+          "posterPath": "/ydmLA0GGZcrkgQl77Oq4HpQXdlk.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 6,
-    "text": 658,
+    "clear": 8,
+    "text": 736,
     "unknown": 0
   },
   "unresolved": {
@@ -6666,6 +6765,16 @@
     "tv:225171": {
       "title": "Pluribus",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1581": {
+      "title": "The Holiday",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1594516": {
+      "title": "Holiday Ever After: A Disney World Wish Come True",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:351339": {
@@ -6688,13 +6797,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:291507": {
-      "title": "The Body",
+    "tv:45571": {
+      "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:45571": {
-      "title": "The Story of Film: An Odyssey",
+    "tv:291507": {
+      "title": "The Body",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -6708,23 +6817,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1594516": {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1817736": {
-      "title": "Dasher",
+    "movie:1417668": {
+      "title": "Star Wars: Starfighter",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1457866": {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1269325": {
-      "title": "Drishyam: The Conclusion",
       "status": "unresolved",
       "mode": "excluded"
     },
