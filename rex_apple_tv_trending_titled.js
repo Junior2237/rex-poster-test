@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.3",
+  version: "1.6.4",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1573,11 +1573,8 @@ function appleHQBackfill(rows,registry){
     var item=appleTitledItem(row,registry);
     if(item)out.push(item);
   }
-  // Keep every complete group. Hold the remaining 0–7 ranked candidates
-  // in reserve until enough eligible artwork exists to fill another group.
-  // If fewer than eight qualify, preserve the available titles.
-  var fullSize=Math.floor(out.length/APPLE_ROTATION_SIZE)*APPLE_ROTATION_SIZE;
-  return fullSize?out.slice(0,fullSize):out;
+  // Every verified title is eligible immediately, even in a partial last page.
+  return out;
 }
 /* Top Shelf rotation is request-driven. Do not invalidate the 30-minute
  * underlying chart cache or any per-title artwork cache. */
@@ -1588,7 +1585,7 @@ var appleRotationMemory=null;
 function appleRotationPage(rows,now,previous){
   var count=Array.isArray(rows)?rows.length:0;
   if(!count)return {items:[],state:previous};
-  var pageCount=Math.max(1,Math.floor(count/APPLE_ROTATION_SIZE));
+  var pageCount=Math.max(1,Math.ceil(count/APPLE_ROTATION_SIZE));
   var valid=previous&&Number.isInteger(previous.page)&&previous.page>=0&&
     Number.isFinite(previous.at)&&previous.at<=now;
   var page=valid?previous.page%pageCount:0;
@@ -1601,6 +1598,11 @@ function appleRotationPage(rows,now,previous){
   }
   var start=page*APPLE_ROTATION_SIZE;
   var items=rows.slice(start,start+APPLE_ROTATION_SIZE);
+  // Fill only the final incomplete page with already verified leading titles.
+  // Never duplicate within a page or invent unqualified artwork.
+  if(count>=APPLE_ROTATION_SIZE&&items.length<APPLE_ROTATION_SIZE){
+    items=items.concat(rows.slice(0,APPLE_ROTATION_SIZE-items.length));
+  }
   return {items:items,state:{page:page,at:at}};
 }
 
@@ -1690,7 +1692,7 @@ async function loadAppleTVTrending(params){
   var raw=rankings.length?rankings:(safe.chartRows.length?safe.chartRows:await appleRawTrending());
   var rows=appleHQBackfill(raw,safe);
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v5-dynamic";
+  var key="top-shelf-ultra-combined-v5-all-qualified";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
