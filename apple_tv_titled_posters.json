@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:48:40.111119+00:00",
+  "generatedAt": "2026-12-01T16:35:15.832101+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:31:53.869150+00:00"
+      "checkedAt": "2026-12-01T16:21:22.198644+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -183,7 +183,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 26,
+          "discovered": 27,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:33:42.790664+00:00"
+      "checkedAt": "2026-12-01T16:23:42.989351+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 91,
+          "discovered": 94,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:33:48.782330+00:00"
+      "checkedAt": "2026-12-01T16:22:28.863748+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -639,7 +639,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:35:16.859667+00:00"
+      "checkedAt": "2026-12-01T16:26:33.279314+00:00"
     },
     "tv:84773": {
       "title": "The Lord of the Rings: The Rings of Power",
@@ -935,7 +935,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 39,
+          "discovered": 38,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:34:39.657080+00:00"
+      "checkedAt": "2026-12-01T16:24:58.558627+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1087,7 +1087,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:43:25.996666+00:00"
+      "checkedAt": "2026-12-01T16:30:59.457671+00:00"
     },
     "movie:1400336": {
       "title": "Focker In-Law",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:37:57.606804+00:00"
+      "checkedAt": "2026-12-01T16:28:03.657340+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1175,8 +1175,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 4,
-          "checked": 4,
+          "discovered": 5,
+          "checked": 5,
           "verified": 0,
           "status": "ok"
         },
@@ -1199,7 +1199,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:35:51.603665+00:00"
+      "checkedAt": "2026-12-01T16:30:27.560976+00:00"
     },
     "tv:207484": {
       "title": "Outlander: Blood of My Blood",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:31:24.569095+00:00"
+      "checkedAt": "2026-12-01T16:23:43.033482+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:42:33.288103+00:00"
+      "checkedAt": "2026-12-01T16:26:54.697718+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:45:44.852788+00:00"
+      "checkedAt": "2026-12-01T16:35:14.554946+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2023,7 +2023,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:48:35.700558+00:00"
+      "checkedAt": "2026-12-01T16:32:47.266555+00:00"
     },
     "movie:1084244": {
       "title": "Toy Story 5",
@@ -2503,8 +2503,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 4,
-          "checked": 4,
+          "discovered": 5,
+          "checked": 5,
           "verified": 0,
           "status": "ok"
         },
@@ -2527,7 +2527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T03:11:53.185912+00:00"
+      "checkedAt": "2026-12-01T16:34:33.457836+00:00"
     },
     "movie:1131943": {
       "title": "Madden",
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:39:52.220671+00:00"
+      "checkedAt": "2026-12-01T16:32:25.831386+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -2888,6 +2888,150 @@
         }
       },
       "checkedAt": "2026-11-30T19:48:40.109249+00:00"
+    },
+    "movie:1255833": {
+      "title": "Whalefall",
+      "best": {
+        "path": "/wy3Y8ravWOHMHX9kzIX7OaGead6.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1965,
+        "detail": 896.96
+      },
+      "native": {
+        "path": "/wy3Y8ravWOHMHX9kzIX7OaGead6.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1965,
+        "detail": 896.96
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 23,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-01T16:19:11.299332+00:00"
+    },
+    "tv:1434": {
+      "title": "Family Guy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 72,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 22,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 45,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-01T16:34:19.795299+00:00"
+    },
+    "movie:1715686": {
+      "title": "Mickey's Home Alone",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-01T16:35:01.558339+00:00"
+    },
+    "tv:203483": {
+      "title": "River of No Return",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-01T16:35:15.831655+00:00"
     }
   }
 }
