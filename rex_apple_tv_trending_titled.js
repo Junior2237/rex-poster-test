@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.5",
+  version: "1.6.6",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1422,7 +1422,8 @@ var APPLE_MIN_FINE_DETAIL=.95,APPLE_MIN_DETAIL_COVERAGE=.25;
 var APPLE_REJECTED_ARTWORK={"/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg":true};
 var APPLE_SCAN_PAGES=15;
 function appleValidRecord(r){
-  return !!(r&&r.titleCheck==="ocr-title"&&!APPLE_REJECTED_ARTWORK[r.path]&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL&&Number(r.fineDetail)>=APPLE_MIN_FINE_DETAIL&&Number(r.detailCoverage)>=APPLE_MIN_DETAIL_COVERAGE);
+  var e=r&&r.titleEvidence;
+  return !!(r&&r.titlePolicy===2&&r.dateCheck===1&&e&&Number(e.confidence)>=65&&Number(e.width)>=.025&&Number(e.letterHeight)>=.032&&Number(e.passes)>=1&&r.titleCheck==="ocr-title"&&!APPLE_REJECTED_ARTWORK[r.path]&&approvedPosterRef(r.path)&&Number(r.width)>=APPLE_MIN_WIDTH&&Number(r.height)>=APPLE_MIN_HEIGHT&&Math.abs(r.width/r.height-16/9)<.08&&Number(r.detail)>=APPLE_MIN_DETAIL&&Number(r.fineDetail)>=APPLE_MIN_FINE_DETAIL&&Number(r.detailCoverage)>=APPLE_MIN_DETAIL_COVERAGE);
 }
 async function appleTitledRegistry(){
   var key="landscape-registry-v2";
@@ -1439,7 +1440,7 @@ function appleMenuSafeRecord(record){
 }
 function appleMenuSafeCatalog(data){
   var filtered={schemaVersion:1,posters:{},chartRows:[]};
-  if(!data||data.schemaVersion!==1||data.qualityVersion!==5||!data.posters)return filtered;
+  if(!data||data.schemaVersion!==1||data.qualityVersion!==5||data.titlePolicy!==2||!data.posters)return filtered;
   Object.keys(data.posters).forEach(function(key){
     var r=data.posters[key];
     if(!r)return;
@@ -1485,12 +1486,12 @@ async function appleFetchRankings(){
   return Array.isArray(old)?old:[];
 }
 async function appleFetchMenuSafe(){
-  var key="ultra-combined-registry-v5";
+  var key="ultra-combined-registry-v5-title-policy2";
   var cached=startupCacheRead(key,300);
-  if(cached&&cached.qualityVersion===5&&cached.posters)return appleMenuSafeCatalog(cached);
+  if(cached&&cached.qualityVersion===5&&cached.titlePolicy===2&&cached.posters)return appleMenuSafeCatalog(cached);
   try{
     var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_ultra_landscapes.json",{headers:{Accept:"application/json"}}));
-    if(data&&data.schemaVersion===1&&data.qualityVersion===5&&data.posters){
+    if(data&&data.schemaVersion===1&&data.qualityVersion===5&&data.titlePolicy===2&&data.posters){
       startupCacheWrite(key,data);
       return appleMenuSafeCatalog(data);
     }
@@ -1524,6 +1525,7 @@ function appleTitledItem(item,registry){
   out.backdropPaths=[nativePath];
   out.nativePosterOnly=true;
   out.posterTitleCheck="ocr-title";
+  out.posterTitlePolicy=2;
   out.posterProvider=chosen.provider;
   out.posterWidth=chosen.width;
   out.posterHeight=chosen.height;
@@ -1692,7 +1694,7 @@ async function loadAppleTVTrending(params){
   var raw=rankings.length?rankings:(safe.chartRows.length?safe.chartRows:await appleRawTrending());
   var rows=appleHQBackfill(raw,safe);
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v5-all-qualified";
+  var key="top-shelf-ultra-combined-v5-title-policy2";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
