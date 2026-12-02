@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.6",
+  version: "1.6.7",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1509,6 +1509,8 @@ function appleStrictSelection(record){
   if(!native)return null;
   return {best:best||native,native:native};
 }
+// Exact, user-approved external artwork; limited to one TMDB title.
+var APPLE_MANUAL_ARTWORK={"movie:238":{url:"https://wallpapercg.com/download/the-godfather-5120x2880-19068.jpg",provider:"wallpapercg",width:5120,height:2880}};
 function appleTitledItem(item,registry){
   var key=item.mediaType+":"+item.tmdbId;
   var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
@@ -1531,6 +1533,27 @@ function appleTitledItem(item,registry){
   out.posterHeight=chosen.height;
   out.posterDetail=chosen.detail;
   ["titleLogoPath","titleLogoUrl","logoUrl","logoPath","titleLogoRawPath","titleLogoAlternates","titleLogoPinned","rexPosterOverride","cleanPosterAlternates","_appleNativeTitle","_appleLandscapeFallback"].forEach(function(k){delete out[k];});
+  var manual=APPLE_MANUAL_ARTWORK[key];
+  if(manual){
+    // Use the selected URL in every artwork slot so no old native artwork is
+    // deliberately supplied to Top Shelf. Keep numeric TMDB identity intact.
+    out.posterPath=manual.url;
+    out.detailPoster=manual.url;
+    out.coverUrl=manual.url;
+    out.cleanPosterPath=manual.url;
+    out.faceSafePosterPath=manual.url;
+    out.lockedPosterPath=manual.url;
+    out.backdropPath=manual.url;
+    out.backdropPaths=[manual.url];
+    out.nativePosterOnly=false;
+    out.rexPosterOverride=manual.url;
+    out.posterProvider=manual.provider;
+    out.posterWidth=manual.width;
+    out.posterHeight=manual.height;
+    out.posterTitleCheck="manual-visual";
+    out.posterTitlePolicy=2;
+    delete out.posterDetail;
+  }
   return out;
 }
 /* Read the raw ranked feed, not the textless-eligible result. This lets lower
