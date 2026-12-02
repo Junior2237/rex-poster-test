@@ -59,9 +59,9 @@ var TRAKT_PARAM = {
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
   title: "Apple TV — Trending + Popular Ultra HQ",
-  description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
+  description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.11",
+  version: "1.6.12",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1442,6 +1442,9 @@ function appleMenuSafeRecord(record){
 function appleMenuSafeCatalog(data){
   var filtered={schemaVersion:1,posters:{},chartRows:[],retainedRows:[]};
   if(!data||data.schemaVersion!==1||data.qualityVersion!==5||data.titlePolicy!==2||!data.posters)return filtered;
+  filtered.chartRows=appleParseRankings(data);
+  var dates=Object.create(null);
+  filtered.chartRows.forEach(function(row){dates[row.mediaType+":"+row.tmdbId]=row.releaseDate;});
   Object.keys(data.posters).forEach(function(key){
     var r=data.posters[key];
     if(!r)return;
@@ -1454,11 +1457,10 @@ function appleMenuSafeCatalog(data){
       var parts=key.split(":"),kind=parts[0],id=positiveId(parts[1]);
       if(id&&(kind==="movie"||kind==="tv")&&appleStrictSelection(filtered.posters[key])){
         filtered.retainedRows.push({id:id,tmdbId:id,type:"tmdb",mediaType:kind,
-          title:r.title||"Untitled",sourceChart:"previously-trending-popular",retained:true});
+          title:r.title||"Untitled",releaseDate:dates[key]||nativeReleaseDate(r.releaseDate||r.release_date),sourceChart:"previously-trending-popular",retained:true});
       }
     }
   });
-  filtered.chartRows=appleParseRankings(data);
   return filtered;
 }
 function appleParseRankings(data){
@@ -1601,11 +1603,13 @@ async function appleRawTrending(){
   }
   return rows;
 }
+// User excluded the original permanently from this feed, not from the catalog.
+var APPLE_EXCLUDED_TITLES={"tv:4556":true};
 function appleHQBackfill(rows,registry){
   var out=[],seen=Object.create(null);
   for(var i=0;i<rows.length;i++){
     var row=rows[i],key=row.mediaType+":"+row.tmdbId;
-    if(seen[key])continue;
+    if(seen[key]||APPLE_EXCLUDED_TITLES[key])continue;
     seen[key]=true;
     var item=appleTitledItem(row,registry);
     if(item)out.push(item);
@@ -1721,15 +1725,45 @@ async function appleEnrichGroup(items){
   }
   return results;
 }
+function appleDisplayTitleKey(title){
+  return String(title||"").normalize("NFKC").replace(/[‘’]/g,"'")
+    .replace(/[“”]/g,'"').trim().replace(/\s+/g," ").toLowerCase();
+}
+async function appleNewestTitles(rows){
+  var groups=Object.create(null),keep=new Set();
+  rows.forEach(function(item){
+    var key=appleDisplayTitleKey(item.title);
+    if(!key||key==="untitled"){keep.add(item);return;}
+    (groups[key]||(groups[key]=[])).push(item);
+  });
+  await Promise.all(Object.keys(groups).map(async function(key){
+    var group=groups[key];
+    if(group.length===1){keep.add(group[0]);return;}
+    // Retained rows can be absent from today's charts. Resolve missing
+    // release dates only for collisions to keep the normal carousel fast.
+    var dates=await Promise.all(group.map(async function(item){
+      var date=nativeReleaseDate(item.releaseDate);
+      if(date)return date;
+      try{return nativeReleaseDate((await appleEnrichDetails(item)).releaseDate);}
+      catch(e){return "";}
+    }));
+    var winner=0;
+    for(var i=1;i<group.length;i++)if(dates[i]>dates[winner])winner=i;
+    if(dates[winner]&&!group[winner].releaseDate)group[winner].releaseDate=dates[winner];
+    keep.add(group[winner]);
+  }));
+  // Keep the winner's existing position; a tie keeps the higher-ranked entry.
+  return rows.filter(function(item){return keep.has(item);});
+}
 async function loadAppleTVTrending(params){
   var sources=await Promise.all([appleFetchMenuSafe(),appleFetchRankings()]);
   var safe=sources[0],rankings=sources[1];
   // Refresh membership independently; only the verified artwork catalog
   // decides whether any ranked title is eligible for the carousel.
   var raw=rankings.length?rankings:(safe.chartRows.length?safe.chartRows:await appleRawTrending());
-  var rows=appleHQBackfill(raw.concat(safe.retainedRows||[]),safe);
+  var rows=await appleNewestTitles(appleHQBackfill(raw.concat(safe.retainedRows||[]),safe));
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v5-title-policy2-growing";
+  var key="top-shelf-ultra-combined-v5-title-policy2-newest";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(rows,Date.now(),previous);
