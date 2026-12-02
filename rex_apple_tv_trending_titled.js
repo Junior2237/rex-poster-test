@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.8",
+  version: "1.6.9",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1510,7 +1510,7 @@ function appleStrictSelection(record){
   return {best:best||native,native:native};
 }
 // Exact, user-approved external artwork; limited to one TMDB title.
-var APPLE_MANUAL_ARTWORK={"movie:238":{url:"https://wallpapers.com/images/hd/marlon-brando-the-godfather-poster-v288n2h2t3u85apc.jpg",provider:"wallpapers.com",width:1920,height:1080,source:"https://wallpapers.com/wallpapers/marlon-brando-the-godfather-poster-v288n2h2t3u85apc.html",credit:"stephe1982 / Wallpapers.com"}};
+var APPLE_MANUAL_ARTWORK={"movie:238":{url:"https://wallpapers.com/images/hd/the-godfather-marlon-brando-inpfsuan4nvq56xz.jpg",provider:"wallpapers.com",width:1680,height:1050,source:"https://wallpapers.com/wallpapers/the-godfather-marlon-brando-inpfsuan4nvq56xz.html",credit:"trollpox29 / Wallpapers.com"}};
 function appleTitledItem(item,registry){
   var key=item.mediaType+":"+item.tmdbId;
   var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
