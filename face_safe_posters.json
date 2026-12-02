@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-01T23:26:15.112914+00:00",
+  "generatedAt": "2026-12-02T22:10:55.189436+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -7112,11 +7112,440 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:10437": {
+      "title": "The Muppet Christmas Carol",
+      "layouts": {
+        "top20": {
+          "baseline": "/by3MSAOvy6O80SJU6BnbSSyv4v.jpg",
+          "posterPath": "/SesBRr3R9D7Zjup5yEeM4ZRg23.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/by3MSAOvy6O80SJU6BnbSSyv4v.jpg",
+          "posterPath": "/SesBRr3R9D7Zjup5yEeM4ZRg23.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:10141": {
+      "title": "Dirty Rotten Scoundrels",
+      "layouts": {
+        "top20": {
+          "baseline": "/rSQWCQPyfvdSuq8WgPDdYAQ6fPE.jpg",
+          "posterPath": "/5eMXJKijzi0sARNyqo51P6ZFHSd.jpg",
+          "before": 0.485,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/rSQWCQPyfvdSuq8WgPDdYAQ6fPE.jpg",
+          "posterPath": "/5eMXJKijzi0sARNyqo51P6ZFHSd.jpg",
+          "before": 0.324,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:5143": {
+      "title": "Hannah and Her Sisters",
+      "layouts": {
+        "top20": {
+          "baseline": "/yi3JsAyQi89yl3Cle77YOADyqOU.jpg",
+          "posterPath": "/1sJg0KUpsSq7KMMO33V3QUZIiHs.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yi3JsAyQi89yl3Cle77YOADyqOU.jpg",
+          "posterPath": "/1sJg0KUpsSq7KMMO33V3QUZIiHs.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:8198": {
+      "title": "The Quiet American",
+      "layouts": {
+        "top20": {
+          "baseline": "/jW6fe2a9LqJTvTysmLD7TVrz7Rq.jpg",
+          "posterPath": "/gMQCWTWHupjBgC6mLA5fx179v1k.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 932,
+          "height": 1398,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/jW6fe2a9LqJTvTysmLD7TVrz7Rq.jpg",
+          "posterPath": "/gMQCWTWHupjBgC6mLA5fx179v1k.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 932,
+          "height": 1398,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:130853": {
+      "title": "Bad Monkey",
+      "layouts": {
+        "top20": {
+          "baseline": "/ywEExMq9i7CfZBZXW0ANX9gAAD2.jpg",
+          "posterPath": "/9NJmxzPwKLviBqPxbc4xBlSRhTX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ywEExMq9i7CfZBZXW0ANX9gAAD2.jpg",
+          "posterPath": "/9NJmxzPwKLviBqPxbc4xBlSRhTX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1588626": {
+      "title": "In a Holidaze",
+      "layouts": {
+        "top20": {
+          "baseline": "/z77pIwEhJhIUiSO8pByMUwvYWOR.jpg",
+          "posterPath": "/4kDsH71VgJfSf0k280uZFpyvMFX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 667,
+          "height": 1000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/z77pIwEhJhIUiSO8pByMUwvYWOR.jpg",
+          "posterPath": "/4kDsH71VgJfSf0k280uZFpyvMFX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 667,
+          "height": 1000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1422041": {
+      "title": "LA BOLA NEGRA",
+      "layouts": {
+        "top20": {
+          "baseline": "/zdscSSSjPqpj1Nkc1hKqoxQVb6u.jpg",
+          "posterPath": "/vtDdRN5isnnuAdiWPCpiJwSt8Jh.jpg",
+          "before": 0.297,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zdscSSSjPqpj1Nkc1hKqoxQVb6u.jpg",
+          "posterPath": "/vtDdRN5isnnuAdiWPCpiJwSt8Jh.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:37854": {
+      "title": "One Piece",
+      "layouts": {
+        "top20": {
+          "baseline": "/sl7dCJ4VriRhullk8zPGf2JdOkB.jpg",
+          "posterPath": "/hiKjfJgXuuUI21qiaH5y8pCGRrF.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/sl7dCJ4VriRhullk8zPGf2JdOkB.jpg",
+          "posterPath": "/hiKjfJgXuuUI21qiaH5y8pCGRrF.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:953295": {
+      "title": "Voltron",
+      "layouts": {
+        "top20": {
+          "baseline": "/ztspwo94Jpza0Kc54GTGH8vWjjK.jpg",
+          "posterPath": "/cypnIBqKSU7uKOvGXilAhWJv40x.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ztspwo94Jpza0Kc54GTGH8vWjjK.jpg",
+          "posterPath": "/cypnIBqKSU7uKOvGXilAhWJv40x.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:4614": {
+      "title": "NCIS",
+      "layouts": {
+        "top20": {
+          "baseline": "/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
+          "posterPath": "/6kEleBF5RxzeGR3DnZYQEyO0elo.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
+          "posterPath": "/6kEleBF5RxzeGR3DnZYQEyO0elo.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:291084": {
+      "title": "Best Medicine",
+      "layouts": {
+        "top20": {
+          "baseline": "/hs8AO3hiHbGoO5FNkrFr7v5REu8.jpg",
+          "posterPath": "/q6wcrtRO1Jlddo0LfUvfcw8UBUj.jpg",
+          "before": 0.022,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/hs8AO3hiHbGoO5FNkrFr7v5REu8.jpg",
+          "posterPath": "/q6wcrtRO1Jlddo0LfUvfcw8UBUj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:243006": {
+      "title": "NCIS: Origins",
+      "layouts": {
+        "top20": {
+          "baseline": "/vi4wd9Y4FJIgvIk78eWam5IBvbJ.jpg",
+          "posterPath": "/6lBeCL99mLtOhs97maefT6u9S52.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vi4wd9Y4FJIgvIk78eWam5IBvbJ.jpg",
+          "posterPath": "/6lBeCL99mLtOhs97maefT6u9S52.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:255055": {
+      "title": "Doc",
+      "layouts": {
+        "top20": {
+          "baseline": "/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
+          "posterPath": "/gQnMiuhM1tsBMosXdlFHHBgsJW8.jpg",
+          "before": 0.002,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
+          "posterPath": "/gQnMiuhM1tsBMosXdlFHHBgsJW8.jpg",
+          "before": 0.002,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 18,
-    "text": 806,
+    "clear": 17,
+    "text": 1024,
     "unknown": 0
   },
   "unresolved": {
@@ -7128,6 +7557,21 @@
     "tv:225171": {
       "title": "Pluribus",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:10536": {
+      "title": "The Italian Job",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:14433": {
+      "title": "Zulu",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:17590": {
+      "title": "Deathtrap",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:13479": {
@@ -7143,6 +7587,11 @@
     "movie:1290418": {
       "title": "The Cycle",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1329471": {
+      "title": "Carolina Caroline",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:171802": {
@@ -7161,7 +7610,7 @@
       "mode": "excluded"
     },
     "tv:337600": {
-      "title": "¿El chico que robó miles de millones?",
+      "title": "The Boy Who Stole Billions",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7170,13 +7619,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:308007": {
-      "title": "The Altruists",
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1594516": {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
+    "tv:101352": {
+      "title": "Panchayat",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:343798": {
+      "title": "World War II: Behind Enemy Lines",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7185,14 +7639,24 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1594516": {
+      "title": "Holiday Ever After: A Disney World Wish Come True",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:319800": {
+      "title": "NCIS: New York",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:50042": {
