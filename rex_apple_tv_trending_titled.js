@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.4",
+  version: "1.6.5",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1579,7 +1579,7 @@ function appleHQBackfill(rows,registry){
 /* Top Shelf rotation is request-driven. Do not invalidate the 30-minute
  * underlying chart cache or any per-title artwork cache. */
 var APPLE_ROTATION_SIZE=8;
-var APPLE_ROTATION_MS=60000;
+var APPLE_ROTATION_MS=30000;
 var appleRotationMemory=null;
 
 function appleRotationPage(rows,now,previous){
