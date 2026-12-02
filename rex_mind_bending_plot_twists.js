@@ -7,13 +7,13 @@ var WidgetMetadata = {
   title: "Mind-Bending & Plot Twists",
   description: "A curated collection of 32 movies and 16 TV shows.",
   author: "Junior",
-  version: "1.0.0",
+  version: "1.0.1",
   requiredVersion: "0.0.1",
   modules: [{
     id: "mind-bending-plot-twists",
     title: "Mind-Bending & Plot Twists",
     functionName: "loadPlotTwists",
-    cacheDuration: 86400,
+    cacheDuration: 300,
     params: []
   }]
 };
@@ -285,7 +285,7 @@ function pick(data, entry) {
   var names=[norm(entry[1]),norm(entry[3])].filter(Boolean);
   var type=entry[0], year=entry[2];
   var list=(data && Array.isArray(data.results)?data.results:[]).filter(function(x){
-    if(!x||!Number(x.id))return false;
+    if(!x||!Number.isSafeInteger(Number(x.id))||Number(x.id)<=0)return false;
     var n=type==="movie"?[x.title,x.original_title]:[x.name,x.original_name];
     return n.some(function(v){return names.indexOf(norm(v))>=0;});
   });
@@ -308,7 +308,8 @@ async function lookup(entry) {
   var dict=type==="movie"?MOVIE_GENRES:TV_GENRES;
   var genres=(match.genre_ids||[]).filter(function(id){return dict[id];}).map(function(id){return {id:String(id),title:dict[id]};});
   return {
-    id:type+"."+match.id,
+    id:Number(match.id),
+    tmdbId:Number(match.id),
     type:"tmdb",
     mediaType:type,
     title:match.title||match.name||entry[1],
@@ -338,7 +339,7 @@ async function loadPlotTwists(params) {
     if(typeof console!=="undefined"&&console.warn)console.warn("Plot twists: "+errors.join("; "));
   }
   var seen={};
-  var result=rows.filter(function(x){if(!x||seen[x.id])return false;seen[x.id]=true;return true;});
+  var result=rows.filter(function(x){if(!x)return false;var key=x.mediaType+":"+x.id;if(seen[key])return false;seen[key]=true;return true;});
   if(!result.length)throw new Error("Unable to load the curated TMDB list.");
   return result;
 }
