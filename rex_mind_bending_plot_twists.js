@@ -5,9 +5,9 @@
 var WidgetMetadata = {
   id: "junior.mind.bending.plot.twists",
   title: "Mind-Bending & Plot Twists",
-  description: "A curated collection of 32 movies and 16 TV shows.",
+  description: "A curated collection of 120 movies and 60 TV shows.",
   author: "Junior",
-  version: "1.0.1",
+  version: "1.1.0",
   requiredVersion: "0.0.1",
   modules: [{
     id: "mind-bending-plot-twists",
@@ -267,6 +267,692 @@ var TITLES = [
     "tv",
     "Orphan Black",
     2013
+  ],
+  [
+    "movie",
+    "Inception",
+    2010
+  ],
+  [
+    "movie",
+    "Interstellar",
+    2014
+  ],
+  [
+    "tv",
+    "Fringe",
+    2008
+  ],
+  [
+    "movie",
+    "Tenet",
+    2020
+  ],
+  [
+    "movie",
+    "Donnie Darko",
+    2001
+  ],
+  [
+    "tv",
+    "The Leftovers",
+    2014
+  ],
+  [
+    "movie",
+    "Primer",
+    2004
+  ],
+  [
+    "movie",
+    "Timecrimes",
+    2007,
+    "Los cronocrímenes"
+  ],
+  [
+    "tv",
+    "Legion",
+    2017
+  ],
+  [
+    "movie",
+    "12 Monkeys",
+    1995,
+    "Twelve Monkeys"
+  ],
+  [
+    "movie",
+    "The Illusionist",
+    2006
+  ],
+  [
+    "tv",
+    "From",
+    2022
+  ],
+  [
+    "movie",
+    "Saw",
+    2004
+  ],
+  [
+    "movie",
+    "Psycho",
+    1960
+  ],
+  [
+    "tv",
+    "Silo",
+    2023
+  ],
+  [
+    "movie",
+    "Vertigo",
+    1958
+  ],
+  [
+    "movie",
+    "Witness for the Prosecution",
+    1957
+  ],
+  [
+    "tv",
+    "The Twilight Zone",
+    1959
+  ],
+  [
+    "movie",
+    "Diabolique",
+    1955,
+    "Les Diaboliques"
+  ],
+  [
+    "movie",
+    "Planet of the Apes",
+    1968
+  ],
+  [
+    "tv",
+    "Twin Peaks",
+    1990
+  ],
+  [
+    "movie",
+    "The Wicker Man",
+    1973
+  ],
+  [
+    "movie",
+    "Angel Heart",
+    1987
+  ],
+  [
+    "tv",
+    "The Prisoner",
+    1967
+  ],
+  [
+    "movie",
+    "Jacob's Ladder",
+    1990
+  ],
+  [
+    "movie",
+    "Total Recall",
+    1990
+  ],
+  [
+    "tv",
+    "Utopia",
+    2013
+  ],
+  [
+    "movie",
+    "Dark City",
+    1998
+  ],
+  [
+    "movie",
+    "The Thirteenth Floor",
+    1999
+  ],
+  [
+    "tv",
+    "Homecoming",
+    2018
+  ],
+  [
+    "movie",
+    "eXistenZ",
+    1999
+  ],
+  [
+    "movie",
+    "Vanilla Sky",
+    2001
+  ],
+  [
+    "tv",
+    "Tabula Rasa",
+    2017
+  ],
+  [
+    "movie",
+    "Open Your Eyes",
+    1997,
+    "Abre los ojos"
+  ],
+  [
+    "movie",
+    "Unbreakable",
+    2000
+  ],
+  [
+    "tv",
+    "Constellation",
+    2024
+  ],
+  [
+    "movie",
+    "Split",
+    2016
+  ],
+  [
+    "movie",
+    "The Village",
+    2004
+  ],
+  [
+    "tv",
+    "Shining Girls",
+    2022
+  ],
+  [
+    "movie",
+    "Signs",
+    2002
+  ],
+  [
+    "movie",
+    "The Visit",
+    2015
+  ],
+  [
+    "tv",
+    "The Devil's Hour",
+    2022
+  ],
+  [
+    "movie",
+    "The Mist",
+    2007
+  ],
+  [
+    "movie",
+    "Moon",
+    2009
+  ],
+  [
+    "tv",
+    "Bodies",
+    2023
+  ],
+  [
+    "movie",
+    "The Man from Earth",
+    2007
+  ],
+  [
+    "movie",
+    "Mr. Nobody",
+    2009
+  ],
+  [
+    "tv",
+    "3 Body Problem",
+    2024
+  ],
+  [
+    "movie",
+    "Eternal Sunshine of the Spotless Mind",
+    2004
+  ],
+  [
+    "movie",
+    "The Fountain",
+    2006
+  ],
+  [
+    "tv",
+    "Counterpart",
+    2017
+  ],
+  [
+    "movie",
+    "The Double",
+    2013
+  ],
+  [
+    "movie",
+    "Black Swan",
+    2010
+  ],
+  [
+    "tv",
+    "Maniac",
+    2018
+  ],
+  [
+    "movie",
+    "Perfect Blue",
+    1997,
+    "パーフェクトブルー"
+  ],
+  [
+    "movie",
+    "Paprika",
+    2006,
+    "パプリカ"
+  ],
+  [
+    "tv",
+    "Russian Doll",
+    2019
+  ],
+  [
+    "movie",
+    "The Skin I Live In",
+    2011,
+    "La piel que habito"
+  ],
+  [
+    "movie",
+    "Secret Window",
+    2004
+  ],
+  [
+    "tv",
+    "Undone",
+    2019
+  ],
+  [
+    "movie",
+    "Side Effects",
+    2013
+  ],
+  [
+    "movie",
+    "Fracture",
+    2007
+  ],
+  [
+    "tv",
+    "Sense8",
+    2015
+  ],
+  [
+    "movie",
+    "Lucky Number Slevin",
+    2006
+  ],
+  [
+    "movie",
+    "The Departed",
+    2006
+  ],
+  [
+    "tv",
+    "Awake",
+    2012
+  ],
+  [
+    "movie",
+    "The Shawshank Redemption",
+    1994
+  ],
+  [
+    "movie",
+    "The Life of David Gale",
+    2003
+  ],
+  [
+    "tv",
+    "Life on Mars",
+    2006
+  ],
+  [
+    "movie",
+    "Arlington Road",
+    1999
+  ],
+  [
+    "movie",
+    "The Crying Game",
+    1992
+  ],
+  [
+    "tv",
+    "Dirk Gently's Holistic Detective Agency",
+    2016
+  ],
+  [
+    "movie",
+    "The Skeleton Key",
+    2005
+  ],
+  [
+    "movie",
+    "The Orphanage",
+    2007,
+    "El orfanato"
+  ],
+  [
+    "tv",
+    "Inside No. 9",
+    2014
+  ],
+  [
+    "movie",
+    "Orphan",
+    2009
+  ],
+  [
+    "movie",
+    "Get Out",
+    2017
+  ],
+  [
+    "tv",
+    "Room 104",
+    2017
+  ],
+  [
+    "movie",
+    "Us",
+    2019
+  ],
+  [
+    "movie",
+    "Malignant",
+    2021
+  ],
+  [
+    "tv",
+    "The Haunting of Hill House",
+    2018
+  ],
+  [
+    "movie",
+    "The Cabin in the Woods",
+    2012
+  ],
+  [
+    "movie",
+    "The Invitation",
+    2015
+  ],
+  [
+    "tv",
+    "The Haunting of Bly Manor",
+    2020
+  ],
+  [
+    "movie",
+    "The Gift",
+    2015
+  ],
+  [
+    "movie",
+    "The Uninvited",
+    2009
+  ],
+  [
+    "tv",
+    "Midnight Mass",
+    2021
+  ],
+  [
+    "movie",
+    "The Night House",
+    2020
+  ],
+  [
+    "movie",
+    "The Empty Man",
+    2020
+  ],
+  [
+    "tv",
+    "The Fall of the House of Usher",
+    2023
+  ],
+  [
+    "movie",
+    "Oculus",
+    2013
+  ],
+  [
+    "movie",
+    "The Autopsy of Jane Doe",
+    2016
+  ],
+  [
+    "tv",
+    "Archive 81",
+    2022
+  ],
+  [
+    "movie",
+    "10 Cloverfield Lane",
+    2016
+  ],
+  [
+    "movie",
+    "Barbarian",
+    2022
+  ],
+  [
+    "tv",
+    "The Sinner",
+    2017
+  ],
+  [
+    "movie",
+    "The Menu",
+    2022
+  ],
+  [
+    "movie",
+    "Searching",
+    2018
+  ],
+  [
+    "tv",
+    "The Night Of",
+    2016
+  ],
+  [
+    "movie",
+    "Missing",
+    2023
+  ],
+  [
+    "movie",
+    "Prisoners",
+    2013
+  ],
+  [
+    "tv",
+    "Mare of Easttown",
+    2021
+  ],
+  [
+    "movie",
+    "Wind River",
+    2017
+  ],
+  [
+    "movie",
+    "A Simple Favor",
+    2018
+  ],
+  [
+    "tv",
+    "Broadchurch",
+    2013
+  ],
+  [
+    "movie",
+    "Knives Out",
+    2019
+  ],
+  [
+    "movie",
+    "Glass Onion: A Knives Out Mystery",
+    2022,
+    "Glass Onion"
+  ],
+  [
+    "tv",
+    "The Undoing",
+    2020
+  ],
+  [
+    "movie",
+    "The Outfit",
+    2022
+  ],
+  [
+    "movie",
+    "The Guilty",
+    2018,
+    "Den skyldige"
+  ],
+  [
+    "tv",
+    "The Afterparty",
+    2022
+  ],
+  [
+    "movie",
+    "The Call",
+    2020,
+    "콜"
+  ],
+  [
+    "movie",
+    "The Chaser",
+    2008,
+    "추격자"
+  ],
+  [
+    "tv",
+    "The Resort",
+    2022
+  ],
+  [
+    "movie",
+    "Mother",
+    2009,
+    "마더"
+  ],
+  [
+    "movie",
+    "Burning",
+    2018,
+    "버닝"
+  ],
+  [
+    "tv",
+    "The Tourist",
+    2022
+  ],
+  [
+    "movie",
+    "Memoir of a Murderer",
+    2017,
+    "살인자의 기억법"
+  ],
+  [
+    "movie",
+    "The Wailing",
+    2016,
+    "곡성"
+  ],
+  [
+    "tv",
+    "The Innocent",
+    2021,
+    "El inocente"
+  ],
+  [
+    "movie",
+    "Decision to Leave",
+    2022,
+    "헤어질 결심"
+  ],
+  [
+    "movie",
+    "Mirage",
+    2018,
+    "Durante la tormenta"
+  ],
+  [
+    "tv",
+    "The Chestnut Man",
+    2021,
+    "Kastanjemanden"
+  ],
+  [
+    "movie",
+    "Sleep Tight",
+    2011,
+    "Mientras duermes"
+  ],
+  [
+    "movie",
+    "The Hidden Face",
+    2011,
+    "La cara oculta"
+  ],
+  [
+    "tv",
+    "Mouse",
+    2021,
+    "마우스"
+  ],
+  [
+    "movie",
+    "The Best Offer",
+    2013,
+    "La migliore offerta"
+  ],
+  [
+    "movie",
+    "The Pale Blue Eye",
+    2022
+  ],
+  [
+    "tv",
+    "Beyond Evil",
+    2021,
+    "괴물"
+  ],
+  [
+    "movie",
+    "The Kid Detective",
+    2020
+  ],
+  [
+    "movie",
+    "The One I Love",
+    2014
+  ],
+  [
+    "tv",
+    "Signal",
+    2016,
+    "시그널"
   ]
 ];
 function unwrap(response) {
@@ -322,14 +1008,48 @@ async function lookup(entry) {
     genreItems:genres
   };
 }
+// Cache only successful native metadata; failed searches can retry next refresh.
+var PLOT_CACHE_TTL = 7 * 86400000;
+function plotCacheKey(entry) {return "plot-twist-native-v1:"+entry[0]+":"+entry[2]+":"+entry[1];}
+function readPlotCache(entry,allowStale) {
+  try {
+    if(!Widget.storage||typeof Widget.storage.get!=="function")return null;
+    var raw=Widget.storage.get(plotCacheKey(entry));
+    var data=typeof raw==="string"?JSON.parse(raw):raw;
+    var item=data&&data.item, age=data?Date.now()-data.at:Infinity;
+    if(!item||item.mediaType!==entry[0]||item.type!=="tmdb"||
+      !Number.isSafeInteger(item.id)||item.id<=0||item.id!==item.tmdbId||
+      !Number.isFinite(age)||age<0||(!allowStale&&age>=PLOT_CACHE_TTL))return null;
+    return item;
+  } catch(e){return null;}
+}
+function savePlotCache(entry,item) {
+  try {
+    if(Widget.storage&&typeof Widget.storage.set==="function")
+      Widget.storage.set(plotCacheKey(entry),JSON.stringify({at:Date.now(),item:item}));
+  }catch(e){}
+}
+async function cachedPlotLookup(entry) {
+  var cached=readPlotCache(entry,false);
+  if(cached)return cached;
+  try {
+    var item=await lookup(entry);
+    savePlotCache(entry,item);
+    return item;
+  }catch(e){
+    var stale=readPlotCache(entry,true);
+    if(stale)return stale;
+    throw e;
+  }
+}
 async function loadPlotTwists(params) {
   var rows=new Array(TITLES.length), next=0, errors=[];
   async function worker(){
     while(next<TITLES.length){
       var i=next++;
-      try { rows[i]=await lookup(TITLES[i]); }
+      try { rows[i]=await cachedPlotLookup(TITLES[i]); }
       catch(e){
-        try {rows[i]=await lookup(TITLES[i]);}
+        try {rows[i]=await cachedPlotLookup(TITLES[i]);}
         catch(err){errors.push(TITLES[i][1]+": "+String(err.message||err));}
       }
     }
