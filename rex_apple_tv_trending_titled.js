@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.12",
+  version: "1.6.13",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1417,7 +1417,7 @@ function appleTitledCandidate(records){
 }
 /* Strict eligibility: measured resolution and detail, OCR-confirmed safe-area title.
  * A compatible native fallback must itself pass the same rules. No weak fallback. */
-var APPLE_MIN_WIDTH=3840,APPLE_MIN_HEIGHT=2160,APPLE_MIN_DETAIL=800;
+var APPLE_MIN_WIDTH=3840,APPLE_MIN_HEIGHT=2160,APPLE_MIN_DETAIL=750;
 var APPLE_MIN_FINE_DETAIL=.95,APPLE_MIN_DETAIL_COVERAGE=.25;
 var APPLE_REJECTED_ARTWORK={"/tPWnJ7aKux8Jw13xTq9cRA2by4o.jpg":true,"/hmYRtv9Wgy0bjTS1cQuqUG448kt.jpg":true,"/jZWGMehUzE3JdEBt9aWMP5GXh7A.jpg":true};
 var APPLE_USER_TITLE_REVIEW={"/ryiMqjkrwNyMZ05KxQvOhk9q1rW.jpg":"Resident Evil","/2y6lz7YoGVHa2ZEQkvm47kCIfVZ.jpg":"The Chosen","/c6GuaxqjObdqISSXwTdHAj80Etv.jpg":"South Park","/ietwycQ8e6TVqU854HXPkgbAPeI.jpg":"Family Guy","/xSbCHliGcks410LZuy24BeWcLh6.jpg":"The Simpsons","/koIKSpNpGId6eKSFSeoIcbHdZ32.jpg":"Bleach","/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg":"Signal","/2tXjk3lEu8eOBuiFTFQqnbSVAJH.jpg":"Stranger Things","/7n8JTVyb6Azo07eFlLbNhuX9tX2.jpg":"The Mentalist","https://static.tvmaze.com/uploads/images/original_untouched/423/1058258.jpg":"The Rookie","/2FEIbHSL9NIDXtDnPzmj2yzCAwO.jpg":"The Rookie","/h761VoXACaHfON8WxZ1D4SASzz7.jpg":"The Office","https://static.tvmaze.com/uploads/images/original_untouched/407/1017810.jpg":"Community","/RB3XlvvYrwRtMfcFVWrVEvpbDe.jpg":"Community","/csmmCptKjARYnGV0bEVcIYYXxBi.jpg":"Supernatural","https://static.tvmaze.com/uploads/images/original_untouched/413/1034786.jpg":"The Bear","/8uS7Gpc7tQjtlK5sQCyl2SPzNos.jpg":"Law & Order: Special Victims Unit","/gf1cTS5rYIgGDMvqjPZaTbD3Ycy.jpg":"Parasite","/8Rb7nzfUuEKgc4yF35aB7NUOBuP.jpg":"Titanic","/2qZCr4aePuDnbA4pBbCMDwbJDsP.jpg":"Bones","/jLKOIo0SXgn6F9WiKmzRMLzlGve.jpg":"Ghosts","/c0Svf0ok0JnyHce3hxpFeYyHXgB.jpg":"FBI","/ogE9h8PzZvpPVNYeCSXHlEZRm8X.jpg":"Rosebush Pruning","/d2dzvrP4H9CzedYTPbpJhkev66A.jpg":"Coco","/fuald0DcDeoL90kvLLuRK7Hb2mV.jpg":"Sinners","/6LdXgqxkzPglVu0fHvcpLompw92.jpg":"Survivor","/vXDOuY7Opnb3h0qKnCN1bTZ2Bfb.jpg":"Get Out","/evMpW6a4CP0ZVV1MXJP5hTmVzOC.jpg":"Joker","/s1VcwpTGeu5p6USUTYtaSCTKISF.jpg":"The West Wing","https://static.tvmaze.com/uploads/images/original_untouched/384/960581.jpg":"Severance","/gXfxRePv8TNlbiioneAzL9QXaW0.jpg":"Emmerdale","/lsJ7Pg49OqX5mGtyIR4OezLYuAr.jpg":"Iron Man 2","/65u00kwFndN5XROJPfd48A9YAWJ.jpg":"Shelter","/bcxwpA9eT6rExkUD8dJWpf7trC3.jpg":"Frozen","/k5DePJL0c8cWwmuUIFXHmqwIgFK.jpg":"Chicago Med","/ppF6t3eKHL0e6ggk3P8LhGav4fC.jpg":"GoodFellas","/ecCdWf2AKIXACu0PgG4KaXEVg0e.jpg":"Young Sheldon","/8BAjrNXtzXlznedNcWODDf3U4bU.jpg":"Send Help","/6HTP8xan3HdBCdUi15SDqjWKAOB.jpg":"Shrinking","/rCtrWOY576kEPLYVcPHXXjL0i0t.jpg":"2001: A Space Odyssey","/btgJvRUzdPtPgqVXwU2rlsDGlTl.jpg":"The Prestige","/z7D92Edbp3hHYd9YrWQqUBxY7eO.jpg":"Is God Is","/2ehYIUJbQMOKXojAcy7wga7vKjw.jpg":"How to Make a Killing","/ltefqrqK6L6un0gy5jyWz7dtxuf.jpg":"Francesca Next Door","/b1TssUuZZ9WwgIxBvY8XUimQ4dB.jpg":"Masterplan","/sNsGvt7xILxjuzIc2vHsrWwvi9V.jpg":"Law & Order Toronto: Criminal Intent","/fKwpqW5DFl9BUCKItodU5ck4pj5.jpg":"Scrubs","/17P1vwKOtR7sPP2W9eDImCl4WPJ.jpg":"Gotham","/6peYEDo1KGiGIVhRle79afp5O21.jpg":"Tangled","/ojmIpLtJOoRlGLpcsLeFdoHbyiH.jpg":"M*A*S*H","/ot2imy34uDkUzAvm3VzCSE9XKjz.jpg":"Lucifer","https://static.tvmaze.com/uploads/images/original_untouched/436/1090002.jpg":"1923","/j4UReAKou3KO0i7wmXVAVgubqtf.jpg":"St. Denis Medical","/5LDTitLE8qTLcyqnjiBMLcvqc1F.jpg":"Yellowstone","/tdhf2onm709zZmiDANSTYVybMON.jpg":"Star Trek","/76qjwzIKVXBTqhkE6gmxWUYTvBp.jpg":"Elf","/fMpyTEVdalxaGItSxQd1ECEzO65.jpg":"MacGyver","/jzbFHvQkuqRLFCXvhgpNpJlWXvr.jpg":"QI","/hRdMCVdj2gvI7OBqoRcakNtM5PG.jpg":"2 Broke Girls","/kuMhUcoFQaTm0bMJrogkRY5nsNZ.jpg":"Exit 8","/cOOYuvwRMnaHSdQOmldnkjLJ0Jq.jpg":"The Marvels","/jKNdT94rJbRjUyYhddGGfypSI73.jpg":"One Flew Over the Cuckoo's Nest","/vObOyIYCWdR1WhvuwxzbnGNWMUX.jpg":"Riverdale","/wjQ6jH6YUijR2Y7OFMTSbZGUUhq.jpg":"Skyfall","/3FuNUcxHzX0bqLrSg3fkCKPAsXK.jpg":"Challengers","/27fB3R2S3obIfjFgoWjcAo2NS8y.jpg":"Sicario","/8G4bHoujP0wHGaMxqPg1m7dJrZu.jpg":"Cinderella","/5Bzmhobfe4OiF0beUOnqhDSll4r.jpg":"The Waltons","/jYuLKepFfuqwnYf1nRRq1sOkYI7.jpg":"The Shield"};
@@ -1498,7 +1498,7 @@ async function appleFetchRankings(){
   return Array.isArray(old)?old:[];
 }
 async function appleFetchMenuSafe(){
-  var key="ultra-combined-registry-v5-title-policy2-reviewed";
+  var key="ultra-combined-registry-v5-title-policy2-detail750-reviewed";
   var cached=startupCacheRead(key,300);
   if(cached&&cached.qualityVersion===5&&cached.titlePolicy===2&&cached.posters)return appleMenuSafeCatalog(cached);
   try{
