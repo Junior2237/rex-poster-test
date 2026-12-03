@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.45",
+  version: "1.6.46",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1452,7 +1452,7 @@ function appleMenuSafeCatalog(data){
     var best=appleMenuSafeRecord(r.best)?r.best:null;
     var native=appleMenuSafeRecord(r.native)?r.native:null;
     if(best||native){
-      filtered.posters[key]={best:best,native:native};
+      filtered.posters[key]={best:best,native:native,checkedAt:r.checkedAt};
       // These records were discovered exclusively from trending/popular charts.
       // Retain previously qualified titles even when current rank membership shifts.
       var parts=key.split(":"),kind=parts[0],id=positiveId(parts[1]);
@@ -1522,8 +1522,6 @@ function appleStrictSelection(record){
   if(!native)return null;
   return {best:best||native,native:native};
 }
-// Exact, user-approved external artwork; limited to one TMDB title.
-var APPLE_MANUAL_ARTWORK={"movie:238":{url:"https://wallpapers.com/images/hd/the-godfather-marlon-brando-inpfsuan4nvq56xz.jpg",provider:"wallpapers.com",width:1680,height:1050,source:"https://wallpapers.com/wallpapers/the-godfather-marlon-brando-inpfsuan4nvq56xz.html",credit:"trollpox29 / Wallpapers.com"}};
 function appleTitledItem(item,registry){
   var key=item.mediaType+":"+item.tmdbId;
   var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
@@ -1546,29 +1544,6 @@ function appleTitledItem(item,registry){
   out.posterHeight=chosen.height;
   out.posterDetail=chosen.detail;
   ["titleLogoPath","titleLogoUrl","logoUrl","logoPath","titleLogoRawPath","titleLogoAlternates","titleLogoPinned","rexPosterOverride","cleanPosterAlternates","_appleNativeTitle","_appleLandscapeFallback"].forEach(function(k){delete out[k];});
-  var manual=APPLE_MANUAL_ARTWORK[key];
-  if(manual){
-    // Use the selected URL in every artwork slot so no old native artwork is
-    // deliberately supplied to Top Shelf. Keep numeric TMDB identity intact.
-    out.posterPath=manual.url;
-    out.detailPoster=manual.url;
-    out.coverUrl=manual.url;
-    out.cleanPosterPath=manual.url;
-    out.faceSafePosterPath=manual.url;
-    out.lockedPosterPath=manual.url;
-    out.backdropPath=manual.url;
-    out.backdropPaths=[manual.url];
-    out.nativePosterOnly=false;
-    out.rexPosterOverride=manual.url;
-    out.posterProvider=manual.provider;
-    out.posterWidth=manual.width;
-    out.posterHeight=manual.height;
-    out.posterTitleCheck="manual-visual";
-    out.posterSourceUrl=manual.source;
-    out.posterCredit=manual.credit;
-    out.posterTitlePolicy=2;
-    delete out.posterDetail;
-  }
   return out;
 }
 /* Read the raw ranked feed, not the textless-eligible result. This lets lower
@@ -1623,6 +1598,65 @@ function appleHQBackfill(rows,registry){
 var APPLE_ROTATION_SIZE=8;
 var APPLE_ROTATION_MS=30000;
 var appleRotationMemory=null;
+
+// Fixed seed keeps the carousel stable across refreshes, not ranked by popularity.
+var APPLE_ROTATION_SEED="rex-balanced-1";
+var APPLE_INITIAL_SPOTLIGHT={
+  "tv:218344":true,"tv:130103":true,"movie:1715":true,"tv:77493":true,
+  "movie:10358":true,"movie:974931":true,"movie:1773195":true,"movie:1562777":true,
+  "movie:87421":true,"tv:139541":true,"movie:2039":true,"movie:11850":true,
+  "movie:6466":true,"movie:639721":true,"movie:293767":true,"movie:504172":true
+};
+// Older staged reviews can predate publication: seed the launch cohort above.
+var APPLE_SPOTLIGHT_BASELINE=Date.parse("2026-12-03T17:52:30.892Z");
+function appleRotationHash(s){
+  var h=2166136261;
+  for(var i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);
+  h^=h>>>16;h=Math.imul(h,0x85ebca6b);
+  h^=h>>>13;h=Math.imul(h,0xc2b2ae35);
+  return (h^(h>>>16))>>>0;
+}
+function appleBalancedOrder(rows,registry){
+  if(rows.length<2)return rows;
+  var entries=rows.map(function(row){
+    var key=row.mediaType+":"+row.tmdbId;
+    var record=registry.posters[key];
+    var at=Date.parse(record&&record.checkedAt||"")||0;
+    return {row:row,key:key,at:at,hash:appleRotationHash(APPLE_ROTATION_SEED+":"+key)};
+  });
+  function byHash(a,b){
+    return a.hash-b.hash||(a.key<b.key?-1:a.key>b.key?1:0);
+  }
+  var focus=entries.filter(function(e){
+    return e.at>APPLE_SPOTLIGHT_BASELINE||APPLE_INITIAL_SPOTLIGHT[e.key];
+  }).sort(function(a,b){return b.at-a.at||byHash(a,b);})
+    .slice(0,Math.min(16,Math.max(1,Math.floor(rows.length/4))));
+  // Put one newer poster in the first group, then one in each remaining band.
+  // Shuffle the other recent posters within those bands so they aren't in date order.
+  focus=focus.slice(0,1).concat(focus.slice(1).sort(byHash));
+  var out=new Array(rows.length),reserved=Object.create(null);
+  focus.forEach(function(e,i){
+    var pages=Math.ceil(rows.length/APPLE_ROTATION_SIZE);
+    var begin=Math.floor(i*pages/focus.length)*APPLE_ROTATION_SIZE;
+    var end=Math.min(rows.length,Math.floor((i+1)*pages/focus.length)*APPLE_ROTATION_SIZE);
+    var window=i===0?Math.min(end-begin,APPLE_ROTATION_SIZE):end-begin;
+    out[begin+appleRotationHash(APPLE_ROTATION_SEED+":slot:"+e.key)%window]=e.row;
+    reserved[e.key]=true;
+  });
+  // Mix the remaining movies and TV shows in their overall proportions.
+  var movies=[],tv=[];
+  entries.filter(function(e){return !reserved[e.key];}).sort(byHash).forEach(function(e){
+    (e.row.mediaType==="tv"?tv:movies).push(e.row);
+  });
+  var total=movies.length+tv.length,m=0,t=0,filled=0;
+  for(var j=0;j<out.length;j++){
+    if(out[j])continue;
+    filled++;
+    if(t<tv.length&&(m===movies.length||t<Math.round(filled*tv.length/total)))out[j]=tv[t++];
+    else out[j]=movies[m++];
+  }
+  return out;
+}
 
 function appleRotationPage(rows,now,previous){
   var count=Array.isArray(rows)?rows.length:0;
@@ -1764,10 +1798,10 @@ async function loadAppleTVTrending(params){
   var raw=rankings.length?rankings:(safe.chartRows.length?safe.chartRows:await appleRawTrending());
   var rows=await appleNewestTitles(appleHQBackfill(raw.concat(safe.retainedRows||[]),safe));
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v5-title-policy2-newest";
+  var key="top-shelf-ultra-combined-v6-balanced";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
-  var next=appleRotationPage(rows,Date.now(),previous);
+  var next=appleRotationPage(appleBalancedOrder(rows,safe),Date.now(),previous);
   if(next.state){
     appleRotationMemory=next.state;
     startupCacheWrite(key,next.state);
