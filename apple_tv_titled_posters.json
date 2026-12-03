@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:38:30.999197+00:00",
+  "generatedAt": "2026-12-03T20:02:33.534414+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:16:40.586685+00:00"
+      "checkedAt": "2026-12-03T19:46:10.579943+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:19:16.293458+00:00"
+      "checkedAt": "2026-12-03T19:52:52.907414+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 85,
+          "discovered": 88,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:18:33.029345+00:00"
+      "checkedAt": "2026-12-03T19:45:00.550285+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -935,7 +935,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 38,
+          "discovered": 41,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -947,8 +947,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 4,
+          "checked": 4,
           "verified": 0,
           "status": "ok"
         },
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:25:15.717105+00:00"
+      "checkedAt": "2026-12-03T19:51:12.179134+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1087,7 +1087,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:29:15.102455+00:00"
+      "checkedAt": "2026-12-03T19:59:36.071441+00:00"
     },
     "movie:1400336": {
       "title": "Focker In-Law",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:38:42.575653+00:00"
+      "checkedAt": "2026-12-03T19:56:19.083440+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1375,7 +1375,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 11,
+          "discovered": 12,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:19:10.319897+00:00"
+      "checkedAt": "2026-12-03T19:42:34.437893+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-01T16:35:14.554946+00:00"
+      "checkedAt": "2026-12-03T19:56:32.884905+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2527,7 +2527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:34:51.863487+00:00"
+      "checkedAt": "2026-12-03T19:53:13.217460+00:00"
     },
     "movie:1131943": {
       "title": "Madden",
@@ -2711,7 +2711,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 32,
+          "discovered": 33,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:37:34.023445+00:00"
+      "checkedAt": "2026-12-03T20:02:14.870997+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -3127,8 +3127,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 7,
-          "checked": 7,
+          "discovered": 8,
+          "checked": 8,
           "verified": 0,
           "status": "ok"
         },
@@ -3151,7 +3151,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:20:33.026678+00:00"
+      "checkedAt": "2026-12-03T19:57:00.121553+00:00"
     },
     "movie:1452168": {
       "title": "Behemoth!",
@@ -3335,7 +3335,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:34:39.616456+00:00"
+      "checkedAt": "2026-12-03T19:51:04.580492+00:00"
     },
     "tv:211288": {
       "title": "Tracker",
@@ -3376,6 +3376,214 @@
         }
       },
       "checkedAt": "2026-12-02T15:38:20.033237+00:00"
+    },
+    "movie:1588626": {
+      "title": "In a Holidaze",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T19:40:33.703125+00:00"
+    },
+    "tv:130853": {
+      "title": "Bad Monkey",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/649/1623869.jpg",
+        "provider": "tvmaze",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1747,
+        "detail": 720.52
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 17,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T19:45:23.732461+00:00"
+    },
+    "movie:1422041": {
+      "title": "LA BOLA NEGRA",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T19:46:00.027808+00:00"
+    },
+    "tv:37854": {
+      "title": "One Piece",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 94,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 111,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T19:54:55.016428+00:00"
+    },
+    "movie:1377237": {
+      "title": "Runner",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T20:02:23.799406+00:00"
+    },
+    "tv:4614": {
+      "title": "NCIS",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/616/1540699.jpg",
+        "provider": "tvmaze",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1826,
+        "detail": 780.36
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 39,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 19,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 16,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 42,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-03T20:02:33.533839+00:00"
     }
   }
 }
