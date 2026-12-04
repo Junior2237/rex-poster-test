@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-04T14:06:52.508845+00:00",
+  "generatedAt": "2026-12-04T23:41:19.351949+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -7904,11 +7904,209 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1519780": {
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "layouts": {
+        "top20": {
+          "baseline": "/wAzZr9LL9nTAbgQ5yPMnaF9KkPW.jpg",
+          "posterPath": "/9YdNDDpNo93MudrsHU4SVqUIXd8.jpg",
+          "before": 0.817,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wAzZr9LL9nTAbgQ5yPMnaF9KkPW.jpg",
+          "posterPath": "/9YdNDDpNo93MudrsHU4SVqUIXd8.jpg",
+          "before": 0.574,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1058424": {
+      "title": "Hope",
+      "layouts": {
+        "top20": {
+          "baseline": "/1n37BJchWHLiSYQkuFxe5KjB951.jpg",
+          "posterPath": "/2BN96qgj3N12fC5pzGJGFWjatWK.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1n37BJchWHLiSYQkuFxe5KjB951.jpg",
+          "posterPath": "/2BN96qgj3N12fC5pzGJGFWjatWK.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1125627": {
+      "title": "DreamQuil",
+      "layouts": {
+        "top20": {
+          "baseline": "/sl4Prqdq9A8DvW9l7yUfv9vU1Kh.jpg",
+          "posterPath": "/sl4Prqdq9A8DvW9l7yUfv9vU1Kh.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/sl4Prqdq9A8DvW9l7yUfv9vU1Kh.jpg",
+          "posterPath": "/sl4Prqdq9A8DvW9l7yUfv9vU1Kh.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:693134": {
+      "title": "Dune: Part Two",
+      "layouts": {
+        "top20": {
+          "baseline": "/2fEI30mXAYUcimE9aU6R6xL5n2y.jpg",
+          "posterPath": "/76upJ0fnQ3osESX8mkTyfuXK5Ju.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/2fEI30mXAYUcimE9aU6R6xL5n2y.jpg",
+          "posterPath": "/76upJ0fnQ3osESX8mkTyfuXK5Ju.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:2734": {
+      "title": "Law & Order: Special Victims Unit",
+      "layouts": {
+        "trending": {
+          "baseline": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+          "posterPath": "/olGc6tGpGmh4sTT2efBx8z1KPSL.jpg",
+          "before": 0.074,
+          "after": 0.027,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+          "posterPath": "/jJZ0tvXUE5VfUwBjIZy6yit7EqE.jpg",
+          "before": 0.131,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:313630": {
+      "title": "Eternally Yours",
+      "layouts": {
+        "top20": {
+          "baseline": "/nhImIzpSXJOzQ1pIYUJxUw7NM7l.jpg",
+          "posterPath": "/t79yhIdWGjOMAbfKXOIIhxKHWeQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/nhImIzpSXJOzQ1pIYUJxUw7NM7l.jpg",
+          "posterPath": "/t79yhIdWGjOMAbfKXOIIhxKHWeQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 733,
+    "clear": 10,
+    "text": 763,
     "unknown": 0
   },
   "unresolved": {
@@ -7962,8 +8160,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:334379": {
-      "title": "Empress of Flames",
+    "movie:1801852": {
+      "title": "Fraggle Rock: A Holiday Gift",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:340516": {
+      "title": "The December Breeze",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7972,19 +8175,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1801852": {
-      "title": "Fraggle Rock: A Holiday Gift",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:343798": {
-      "title": "World War II: Behind Enemy Lines",
+    "tv:334379": {
+      "title": "Empress of Flames",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:226285": {
+      "title": "Elsbeth",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
