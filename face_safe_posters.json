@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-02T22:10:55.189436+00:00",
+  "generatedAt": "2026-12-04T01:39:33.661944+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -7541,11 +7541,308 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:975335": {
+      "title": "Magellan",
+      "layouts": {
+        "top20": {
+          "baseline": "/pmFeUueU7BWLVnHrYI1FD7VnxtH.jpg",
+          "posterPath": "/4VEPXV3LOkUTfoHn9C6Xtq2ZMY3.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pmFeUueU7BWLVnHrYI1FD7VnxtH.jpg",
+          "posterPath": "/4VEPXV3LOkUTfoHn9C6Xtq2ZMY3.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1380417": {
+      "title": "By Any Means",
+      "layouts": {
+        "top20": {
+          "baseline": "/uiMfhSn7Bu6GYoIuOUj1qb9Q9Pb.jpg",
+          "posterPath": "/rGakPEW6f1AgsLFdGDX595KlMps.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/uiMfhSn7Bu6GYoIuOUj1qb9Q9Pb.jpg",
+          "posterPath": "/rGakPEW6f1AgsLFdGDX595KlMps.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:288672": {
+      "title": "Pride and Prejudice",
+      "layouts": {
+        "top20": {
+          "baseline": "/zlQq4gCOmU8aPabPDvc9Pf2ni75.jpg",
+          "posterPath": "/gSPatiq286rCcabdG1JpYvCVf6m.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zlQq4gCOmU8aPabPDvc9Pf2ni75.jpg",
+          "posterPath": "/gSPatiq286rCcabdG1JpYvCVf6m.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1591961": {
+      "title": "My Crazy Feminist Girlfriend",
+      "layouts": {
+        "top20": {
+          "baseline": "/xGtAGm3P8VK1g2COOkhVStpvHqP.jpg",
+          "posterPath": "/x1ucdJrMoc0DenSkMFeJ9iW7B90.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/xGtAGm3P8VK1g2COOkhVStpvHqP.jpg",
+          "posterPath": "/x1ucdJrMoc0DenSkMFeJ9iW7B90.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:101352": {
+      "title": "Panchayat",
+      "layouts": {
+        "top20": {
+          "baseline": "/xHpwPrkbkTChk3whuDq3wNM8E9Q.jpg",
+          "posterPath": "/xHpwPrkbkTChk3whuDq3wNM8E9Q.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 11,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/xHpwPrkbkTChk3whuDq3wNM8E9Q.jpg",
+          "posterPath": "/xHpwPrkbkTChk3whuDq3wNM8E9Q.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 11,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "tv:341091": {
+      "title": "The Good Boss",
+      "layouts": {
+        "top20": {
+          "baseline": "/mp4tuEyL5roXPY5QvU0UTsmufS8.jpg",
+          "posterPath": "/t7i2GK5JiKaTzspMLI2hptdqaBk.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/mp4tuEyL5roXPY5QvU0UTsmufS8.jpg",
+          "posterPath": "/t7i2GK5JiKaTzspMLI2hptdqaBk.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1585239": {
+      "title": "Club Kid",
+      "layouts": {
+        "top20": {
+          "baseline": "/zCKLY97yX4ioQhUVNpsGTeKxOnu.jpg",
+          "posterPath": "/caTy24FKCa7vwE6wgCvNKBezQVt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1684,
+          "height": 2528,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zCKLY97yX4ioQhUVNpsGTeKxOnu.jpg",
+          "posterPath": "/caTy24FKCa7vwE6wgCvNKBezQVt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1684,
+          "height": 2528,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1379537": {
+      "title": "The Gallerist",
+      "layouts": {
+        "top20": {
+          "baseline": "/m8FPml4HbEHFrPOnQhiDf1C6yTd.jpg",
+          "posterPath": "/yi80ldqgq2rjUqVZnVZQEO4qsKR.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1775,
+          "height": 2662,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/m8FPml4HbEHFrPOnQhiDf1C6yTd.jpg",
+          "posterPath": "/yi80ldqgq2rjUqVZnVZQEO4qsKR.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1775,
+          "height": 2662,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:125935": {
+      "title": "Abbott Elementary",
+      "layouts": {
+        "top20": {
+          "baseline": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
+          "posterPath": "/gpfN756bdDfHe3rQVcq1iM0ffM2.jpg",
+          "before": 0.4,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
+          "posterPath": "/gpfN756bdDfHe3rQVcq1iM0ffM2.jpg",
+          "before": 0.149,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 17,
-    "text": 1024,
+    "clear": 13,
+    "text": 789,
     "unknown": 0
   },
   "unresolved": {
@@ -7559,18 +7856,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:10536": {
-      "title": "The Italian Job",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:14433": {
-      "title": "Zulu",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:17590": {
-      "title": "Deathtrap",
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7582,11 +7869,6 @@
     "movie:351339": {
       "title": "Anthropoid",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1290418": {
-      "title": "The Cycle",
-      "status": "partial",
       "mode": "excluded"
     },
     "movie:1329471": {
@@ -7609,43 +7891,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:337600": {
-      "title": "The Boy Who Stole Billions",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:101352": {
-      "title": "Panchayat",
+    "tv:334379": {
+      "title": "Empress of Flames",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:343798": {
       "title": "World War II: Behind Enemy Lines",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1300926": {
-      "title": "The Angry Birds Movie 3",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1594516": {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7656,11 +7913,6 @@
     },
     "tv:319800": {
       "title": "NCIS: New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:50042": {
-      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
