@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.47",
+  version: "1.6.48",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1664,27 +1664,34 @@ function appleBalancedOrder(rows,registry){
 }
 
 function appleRotationPage(rows,now,previous){
-  var count=Array.isArray(rows)?rows.length:0;
-  if(!count)return {items:[],state:previous};
-  var pageCount=Math.max(1,Math.ceil(count/APPLE_ROTATION_SIZE));
-  var valid=previous&&Number.isInteger(previous.page)&&previous.page>=0&&
-    Number.isFinite(previous.at)&&previous.at<=now;
-  var page=valid?previous.page%pageCount:0;
-  var at=valid?previous.at:now;
-  // Advance one group, even if tvOS does not request a refresh for hours.
-  // Do not skip unseen groups based on elapsed wall-clock minutes.
-  if(valid&&now-at>=APPLE_ROTATION_MS){
-    page=(page+1)%pageCount;
-    at=now;
+  var byKey=new Map();
+  (Array.isArray(rows)?rows:[]).forEach(function(row){
+    var key=row.mediaType+":"+row.tmdbId;
+    if(!byKey.has(key))byKey.set(key,row);
+  });
+  if(!byKey.size)return {items:[],state:previous};
+  var valid=previous&&Array.isArray(previous.current)&&Array.isArray(previous.shown)&&
+    Number.isFinite(previous.at);
+  var at=valid?Math.min(previous.at,now):now;
+  var current=valid?previous.current.filter(function(key){return byKey.has(key);}):[];
+  if(current.length&&now-at<APPLE_ROTATION_MS){
+    // A refresh before the next slot keeps the current group, not a new one.
+    return {items:current.map(function(key){return byKey.get(key);}),
+      state:at===previous.at?previous:{current:previous.current,shown:previous.shown,at:at}};
   }
-  var start=page*APPLE_ROTATION_SIZE;
-  var items=rows.slice(start,start+APPLE_ROTATION_SIZE);
-  // Fill only the final incomplete page with already verified leading titles.
-  // Never duplicate within a page or invent unqualified artwork.
-  if(count>=APPLE_ROTATION_SIZE&&items.length<APPLE_ROTATION_SIZE){
-    items=items.concat(rows.slice(0,APPLE_ROTATION_SIZE-items.length));
+  var shown=new Set(valid?previous.shown:[]);
+  var ordered=Array.from(byKey.keys());
+  var unseen=ordered.filter(function(key){return !shown.has(key);});
+  // Do not fill a partial group from the start. Start a new cycle only on
+  // the next advance, after there are no currently eligible unseen titles.
+  if(!unseen.length){
+    shown.clear();
+    unseen=ordered;
   }
-  return {items:items,state:{page:page,at:at}};
+  current=unseen.slice(0,APPLE_ROTATION_SIZE);
+  current.forEach(function(key){shown.add(key);});
+  return {items:current.map(function(key){return byKey.get(key);}),
+    state:{current:current,shown:Array.from(shown),at:now}};
 }
 
 /* Metadata enrichment is independent of the locked artwork and rank. */
@@ -1803,7 +1810,7 @@ async function loadAppleTVTrending(params){
   var raw=rankings.length?rankings:(safe.chartRows.length?safe.chartRows:await appleRawTrending());
   var rows=await appleNewestTitles(appleHQBackfill(raw.concat(safe.retainedRows||[]),safe));
   // Fail closed: only current Ultra HQ records, never older catalogs.
-  var key="top-shelf-ultra-combined-v6-balanced";
+  var key="top-shelf-ultra-combined-v7-no-repeat";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
   var next=appleRotationPage(appleBalancedOrder(rows,safe),Date.now(),previous);
