@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-04T01:39:33.661944+00:00",
+  "generatedAt": "2026-12-04T14:06:52.508845+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -7838,11 +7838,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1402181": {
+      "title": "Scene",
+      "layouts": {
+        "top20": {
+          "baseline": "/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
+          "posterPath": "/6uaDhzznumiT3Y7DydM49dtCl.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
+          "posterPath": "/6uaDhzznumiT3Y7DydM49dtCl.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:157061": {
+      "title": "The Devil's Hour",
+      "layouts": {
+        "top20": {
+          "baseline": "/5lDc04PP3W76N5aqHt2VM2sRFoS.jpg",
+          "posterPath": "/gANNb6WnoSzlZ2uJmbDNSQqGCHV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/5lDc04PP3W76N5aqHt2VM2sRFoS.jpg",
+          "posterPath": "/gANNb6WnoSzlZ2uJmbDNSQqGCHV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 13,
-    "text": 789,
+    "clear": 7,
+    "text": 733,
     "unknown": 0
   },
   "unresolved": {
@@ -7861,8 +7927,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13479": {
-      "title": "A Charlie Brown Thanksgiving",
+    "movie:26670": {
+      "title": "Noises Off...",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -7901,6 +7967,16 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1616675": {
+      "title": "Secrets",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1801852": {
+      "title": "Fraggle Rock: A Holiday Gift",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:343798": {
       "title": "World War II: Behind Enemy Lines",
       "status": "unresolved",
@@ -7909,11 +7985,6 @@
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:319800": {
-      "title": "NCIS: New York",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
