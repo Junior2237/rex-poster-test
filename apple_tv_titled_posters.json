@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:02:33.534414+00:00",
+  "generatedAt": "2026-12-04T13:51:24.753552+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -63,7 +63,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 69,
+          "discovered": 68,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:46:10.579943+00:00"
+      "checkedAt": "2026-12-04T13:38:20.540840+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:52:52.907414+00:00"
+      "checkedAt": "2026-12-04T13:42:56.941538+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:45:00.550285+00:00"
+      "checkedAt": "2026-12-04T13:34:43.127208+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -947,8 +947,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 4,
-          "checked": 4,
+          "discovered": 5,
+          "checked": 5,
           "verified": 0,
           "status": "ok"
         },
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:51:12.179134+00:00"
+      "checkedAt": "2026-12-04T13:43:14.464918+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:56:19.083440+00:00"
+      "checkedAt": "2026-12-04T13:51:19.772363+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1375,7 +1375,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 12,
+          "discovered": 14,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:42:34.437893+00:00"
+      "checkedAt": "2026-12-04T13:35:56.913507+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:56:32.884905+00:00"
+      "checkedAt": "2026-12-04T13:44:00.968621+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:02:14.870997+00:00"
+      "checkedAt": "2026-12-04T13:51:24.753113+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -3095,8 +3095,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 4,
-          "checked": 4,
+          "discovered": 6,
+          "checked": 6,
           "verified": 0,
           "status": "ok"
         },
@@ -3119,7 +3119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:20:15.766440+00:00"
+      "checkedAt": "2026-12-04T13:46:26.078192+00:00"
     },
     "movie:1417668": {
       "title": "Star Wars: Starfighter",
@@ -3307,13 +3307,29 @@
     },
     "tv:310209": {
       "title": "Nine to Six",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/aVwaW168zfz7uMiUIVPLgwnNgtu.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.187,
+        "detail": 814.97
+      },
+      "native": {
+        "path": "/aVwaW168zfz7uMiUIVPLgwnNgtu.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.187,
+        "detail": 814.97
+      },
       "providers": {
         "tmdb": {
           "discovered": 11,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -3335,7 +3351,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:51:04.580492+00:00"
+      "checkedAt": "2026-12-04T13:48:05.292200+00:00"
     },
     "tv:211288": {
       "title": "Tracker",
@@ -3383,8 +3399,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 5,
-          "checked": 5,
+          "discovered": 8,
+          "checked": 8,
           "verified": 0,
           "status": "ok"
         },
@@ -3407,7 +3423,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:40:33.703125+00:00"
+      "checkedAt": "2026-12-04T13:32:42.969211+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3479,7 +3495,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:46:00.027808+00:00"
+      "checkedAt": "2026-12-04T13:37:59.838192+00:00"
     },
     "tv:37854": {
       "title": "One Piece",
@@ -3584,6 +3600,326 @@
         }
       },
       "checkedAt": "2026-12-03T20:02:33.533839+00:00"
+    },
+    "movie:1591961": {
+      "title": "My Crazy Feminist Girlfriend",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:28:46.992182+00:00"
+    },
+    "movie:1379537": {
+      "title": "The Gallerist",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/361295/posters/699a7aa583b67.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 19.9342,
+        "detail": 266.76
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:31:30.146174+00:00"
+    },
+    "tv:288672": {
+      "title": "Pride and Prejudice",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 11,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:34:35.029521+00:00"
+    },
+    "tv:101352": {
+      "title": "Panchayat",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/379446/posters/6679bc35535c4.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.0319,
+        "detail": 710.13
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 9,
+          "checked": 6,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:41:21.681203+00:00"
+    },
+    "tv:341091": {
+      "title": "The Good Boss",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:43:56.348768+00:00"
+    },
+    "movie:1585239": {
+      "title": "Club Kid",
+      "best": {
+        "path": "/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.063,
+        "detail": 235.31
+      },
+      "native": {
+        "path": "/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.063,
+        "detail": 235.31
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 25,
+          "checked": 8,
+          "verified": 3,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:46:54.923826+00:00"
+    },
+    "tv:292741": {
+      "title": "Nocturne",
+      "best": {
+        "path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1641,
+        "detail": 648.17
+      },
+      "native": {
+        "path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1641,
+        "detail": 648.17
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:48:29.904230+00:00"
+    },
+    "tv:303630": {
+      "title": "Cupertino",
+      "best": {
+        "path": "/bM7o8miTcXmKHXimZkQGXDfAAaD.jpg",
+        "provider": "tmdb",
+        "width": 1080,
+        "height": 1620,
+        "titleCheck": "ocr-title",
+        "score": 21.3435,
+        "detail": 422.9
+      },
+      "native": {
+        "path": "/bM7o8miTcXmKHXimZkQGXDfAAaD.jpg",
+        "provider": "tmdb",
+        "width": 1080,
+        "height": 1620,
+        "titleCheck": "ocr-title",
+        "score": 21.3435,
+        "detail": 422.9
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 10,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-04T13:51:24.051638+00:00"
     }
   }
 }
