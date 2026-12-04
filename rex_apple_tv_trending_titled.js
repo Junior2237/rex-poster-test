@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.50",
+  version: "1.6.51",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1585,7 +1585,7 @@ async function appleRawTrending(){
   return rows;
 }
 // User excluded the original permanently from this feed, not from the catalog.
-var APPLE_EXCLUDED_TITLES={"tv:4556":true, "movie:16871":true, "movie:8413":true, "movie:713704":true, "movie:1461254":true, "movie:11906":true, "movie:764":true, "movie:807172":true};
+var APPLE_EXCLUDED_TITLES={"tv:4556":true, "tv:63174":true, "movie:16871":true, "movie:8413":true, "movie:713704":true, "movie:1461254":true, "movie:11906":true, "movie:764":true, "movie:807172":true};
 function appleHQBackfill(rows,registry){
   var out=[],seen=Object.create(null);
   for(var i=0;i<rows.length;i++){
