@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.nature.documentaries",
   title: "Nature Documentaries",
-  description: "25 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
+  description: "28 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
   author: "Junior",
-  version: "1.1.2",
+  version: "1.1.3",
   requiredVersion: "0.0.1",
   modules: [{
     id: "nature-documentaries",
@@ -16,16 +16,19 @@ var WidgetMetadata = {
 };
 var NATURE_TITLES = [
   ["Our Planet",2019],
+  ["Planet Earth",2006],
+  ["Planet Earth II",2016],
+  ["Planet Earth III",2023],
+  ["The Blue Planet",2001,"Blue Planet"],
+  ["Blue Planet II",2017],
+  ["Blue Planet III",2026],
+  ["Frozen Planet",2011],
+  ["Frozen Planet II",2022],
   ["Earthstorm",2022],
   ["In the Eye of the Storm",2024],
   ["Storm Chasers",2007],
   ["Megastorm",2026],
-  ["Planet Earth",2006],
-  ["Planet Earth II",2016],
-  ["Planet Earth III",2023],
-  ["Blue Planet II",2017],
   ["Seven Worlds, One Planet",2019],
-  ["Frozen Planet II",2022],
   ["The Green Planet",2022],
   ["A Perfect Planet",2021],
   ["Our Living World",2024],
@@ -41,6 +44,12 @@ var NATURE_TITLES = [
   ["Chimp Empire",2023],
   ["Penguin Town",2021]
 ];
+// These verified IDs prevent ambiguous search results or missing title matches.
+var NATURE_FIXED = {
+  "The Blue Planet:2001":{id:13579,date:"2001-09-12",description:"David Attenborough explores the natural history of the oceans."},
+  "Blue Planet III:2026":{id:208929,date:"2026-11-01",backdrop:"/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",description:"A new expedition into the oceans and the lives of their inhabitants."},
+  "Frozen Planet:2011":{id:8724,date:"2011-10-26",poster:"/sFAssIrNY2ileQPeUf99Dna3yzN.jpg",backdrop:"/xIt4DDYipMPNu2HDBrhUS4ndSYb.jpg",description:"Wildlife and life at the extremes in the Arctic and Antarctic."}
+};
 var NATURE_TTL = 7 * 86400000;
 function natureUnwrap(value) {
   for (var i=0;i<3 && value && typeof value==="object" && value.data!==undefined;i++) value=value.data;
@@ -79,6 +88,24 @@ async function natureLookup(entry) {
   var key="nature-documentaries-v1:"+entry[1]+":"+entry[0];
   var saved=natureGet(key,false);
   if(saved)return saved;
+  var fixed=NATURE_FIXED[entry[0]+":"+entry[1]];
+  if(fixed){
+    var details=null;
+    try {
+      var candidate=natureUnwrap(await Widget.tmdb.get("tv/"+fixed.id,{params:{language:"en-US"}}));
+      if(candidate&&Number(candidate.id)===fixed.id)details=candidate;
+    } catch(e){}
+    if(!details){var stale=natureGet(key,true);if(stale&&stale.id===fixed.id)return stale;}
+    var d=details||{};
+    var pinned={id:fixed.id,tmdbId:fixed.id,type:"tmdb",mediaType:"tv",title:entry[0],
+      posterPath:d.poster_path||fixed.poster||"",backdropPath:d.backdrop_path||fixed.backdrop||"",
+      releaseDate:fixed.date,description:d.overview||fixed.description,rating:Number(d.vote_average)||0,
+      genreTitle:"Documentary",genreItems:[{id:"99",title:"Documentary"}]};
+    if(details){
+      try {if(Widget.storage&&typeof Widget.storage.set==="function")Widget.storage.set(key,JSON.stringify({at:Date.now(),item:pinned}));}catch(e){}
+    }
+    return pinned;
+  }
   var names=[entry[0],entry[2]].filter(Boolean), row=null;
   for(var attempt=0;attempt<2&&!row;attempt++){
     for(var i=0;i<names.length&&!row;i++){
