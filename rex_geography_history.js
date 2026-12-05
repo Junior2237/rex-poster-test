@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.geography.history",
   title: "Geography & History",
-  description: "19 documentaries about landscapes, trade routes, archaeology, and civilizations.",
+  description: "23 documentaries about landscapes, trade routes, archaeology, and civilizations.",
   author: "Junior",
-  version: "1.1.0",
+  version: "1.2.0",
   requiredVersion: "0.0.1",
   modules: [{id:"geography-history", title:"Geography & History", functionName:"loadGeographyHistory", cacheDuration:300, params:[]}]
 };
@@ -16,6 +16,22 @@ var GEO_TITLES = [
   ],
   [
     "Rise of the Continents",
+    2013
+  ],
+  [
+    "Lost Cities of the Bible",
+    2022
+  ],
+  [
+    "Bible's Buried Secrets",
+    2011
+  ],
+  [
+    "Finding Jesus: Faith, Fact, Forgery",
+    2015
+  ],
+  [
+    "The Story of the Jews",
     2013
   ],
   [
@@ -185,6 +201,26 @@ var GEO_FIXED = {
     "id": 46434,
     "date": "2017-09-17",
     "description": "Ken Burns and Lynn Novick trace the war through interviews, archival footage, and perspectives from multiple sides."
+  },
+  "Lost Cities of the Bible:2022": {
+    "id": 213517,
+    "date": "2022-04-17",
+    "description": "Archaeologists investigate ancient Mesopotamia, including Nineveh and Babylon, and explore links to biblical accounts."
+  },
+  "Bible's Buried Secrets:2011": {
+    "id": 31765,
+    "date": "2011-03-15",
+    "description": "Biblical scholar Francesca Stavrakopoulou visits excavation sites and examines debated interpretations of the Hebrew Bible."
+  },
+  "Finding Jesus: Faith, Fact, Forgery:2015": {
+    "id": 62752,
+    "date": "2015-03-01",
+    "description": "Experts assess the origins and authenticity of artifacts and texts associated with Jesus and early Christianity, alongside dramatized scenes."
+  },
+  "The Story of the Jews:2013": {
+    "id": 63267,
+    "date": "2013-09-01",
+    "description": "Simon Schama traces Jewish history from antiquity onward, including the Hebrew Bible and the Dead Sea Scrolls."
   }
 };
 var GEO_TTL = 7 * 86400000;
