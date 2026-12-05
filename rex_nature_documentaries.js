@@ -4,7 +4,7 @@ var WidgetMetadata = {
   title: "Nature Documentaries",
   description: "25 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
   author: "Junior",
-  version: "1.1.1",
+  version: "1.1.2",
   requiredVersion: "0.0.1",
   modules: [{
     id: "nature-documentaries",
@@ -69,6 +69,13 @@ function natureGet(key,stale) {
   } catch(e){return null;}
 }
 async function natureLookup(entry) {
+  // Pin the original BBC series; never depend on a title-search result for it.
+  if(entry[0]==="Planet Earth"&&entry[1]===2006)return {
+    id:1044,tmdbId:1044,type:"tmdb",mediaType:"tv",title:"Planet Earth",
+    posterPath:"/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",backdropPath:"/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
+    releaseDate:"2006-03-05",description:"David Attenborough narrates this BBC series exploring Earth’s habitats and wildlife.",
+    rating:8.6,genreTitle:"Documentary",genreItems:[{id:"99",title:"Documentary"}]
+  };
   var key="nature-documentaries-v1:"+entry[1]+":"+entry[0];
   var saved=natureGet(key,false);
   if(saved)return saved;
