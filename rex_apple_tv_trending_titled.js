@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Combined TMDB daily trending movies/TV and popular movies/TV, with previously qualified ranked titles retained. Same-name entries keep the newest qualifying release. Unlimited qualified titles in complete groups of eight, 4K minimum, high-resolution detail coverage required, menu-safe titles, native metadata. No weak fallback.",
   author: "Junior",
-  version: "1.6.52",
+  version: "1.6.53",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1604,8 +1604,10 @@ var APPLE_ROTATION_SIZE=8;
 var APPLE_ROTATION_MS=30000;
 var appleRotationMemory=null;
 
-// Fixed seed keeps the carousel stable across refreshes, not ranked by popularity.
-var APPLE_ROTATION_SEED="rex-balanced-1";
+// Keep one seed for the whole cycle, then draw a new one to regroup the titles.
+function appleNewCycleSeed(now){
+  return "rex-balanced-2:"+now.toString(36)+":"+Math.floor(Math.random()*4294967296).toString(36);
+}
 var APPLE_INITIAL_SPOTLIGHT={
   "tv:218344":true,"tv:130103":true,"movie:1715":true,"tv:77493":true,
   "movie:10358":true,"movie:974931":true,"movie:1773195":true,"movie:1562777":true,
@@ -1621,13 +1623,14 @@ function appleRotationHash(s){
   h^=h>>>13;h=Math.imul(h,0xc2b2ae35);
   return (h^(h>>>16))>>>0;
 }
-function appleBalancedOrder(rows,registry){
+function appleBalancedOrder(rows,registry,seed){
   if(rows.length<2)return rows;
+  var pages=Math.ceil(rows.length/APPLE_ROTATION_SIZE);
   var entries=rows.map(function(row){
     var key=row.mediaType+":"+row.tmdbId;
     var record=registry.posters[key];
     var at=Date.parse(record&&record.checkedAt||"")||0;
-    return {row:row,key:key,at:at,hash:appleRotationHash(APPLE_ROTATION_SEED+":"+key)};
+    return {row:row,key:key,at:at,hash:appleRotationHash(seed+":"+key)};
   });
   function byHash(a,b){
     return a.hash-b.hash||(a.key<b.key?-1:a.key>b.key?1:0);
@@ -1635,17 +1638,16 @@ function appleBalancedOrder(rows,registry){
   var focus=entries.filter(function(e){
     return e.at>APPLE_SPOTLIGHT_BASELINE||APPLE_INITIAL_SPOTLIGHT[e.key];
   }).sort(function(a,b){return b.at-a.at||byHash(a,b);})
-    .slice(0,Math.min(16,Math.max(1,Math.floor(rows.length/4))));
+    .slice(0,Math.min(pages,16,Math.max(1,Math.floor(rows.length/4))));
   // Put one newer poster in the first group, then one in each remaining band.
   // Shuffle the other recent posters within those bands so they aren't in date order.
   focus=focus.slice(0,1).concat(focus.slice(1).sort(byHash));
   var out=new Array(rows.length),reserved=Object.create(null);
   focus.forEach(function(e,i){
-    var pages=Math.ceil(rows.length/APPLE_ROTATION_SIZE);
     var begin=Math.floor(i*pages/focus.length)*APPLE_ROTATION_SIZE;
     var end=Math.min(rows.length,Math.floor((i+1)*pages/focus.length)*APPLE_ROTATION_SIZE);
     var window=i===0?Math.min(end-begin,APPLE_ROTATION_SIZE):end-begin;
-    out[begin+appleRotationHash(APPLE_ROTATION_SEED+":slot:"+e.key)%window]=e.row;
+    out[begin+appleRotationHash(seed+":slot:"+e.key)%window]=e.row;
     reserved[e.key]=true;
   });
   // Mix the remaining movies and TV shows in their overall proportions.
@@ -1674,6 +1676,8 @@ function appleRotationPage(rows,now,previous,safe){
   var valid=previous&&Array.isArray(previous.current)&&Array.isArray(previous.shown)&&
     Number.isFinite(previous.at);
   var at=valid?Math.min(previous.at,now):now;
+  // Migrate old cached state without losing any posters already shown.
+  var cycleSeed=valid&&typeof previous.cycleSeed==="string"&&previous.cycleSeed?previous.cycleSeed:appleNewCycleSeed(now);
   var current=valid?previous.current.filter(function(key){return byKey.has(key);}):[];
   var roster=Array.from(byKey.keys());
   var priorRoster=valid&&Array.isArray(previous.roster)?new Set(previous.roster):null;
@@ -1702,22 +1706,34 @@ function appleRotationPage(rows,now,previous,safe){
   if(current.length&&now-at<APPLE_ROTATION_MS){
     // Record arrivals now but leave the currently visible group alone.
     return {items:current.map(function(key){return byKey.get(key);}),
-      state:{current:previous.current,shown:previous.shown,at:at,roster:roster,priority:priority}};
+      state:{current:previous.current,shown:previous.shown,at:at,roster:roster,priority:priority,cycleSeed:cycleSeed}};
   }
   var shown=new Set(valid?previous.shown:[]);
-  var chosen=new Set(priority);
-  var ordered=priority.concat(roster.filter(function(key){return !chosen.has(key);}));
-  var unseen=ordered.filter(function(key){return !shown.has(key);});
-  // Do not fill a partial group from the start. Start a new cycle only on
-  // the next advance, after there are no currently eligible unseen titles.
-  if(!unseen.length){
+  // Do not pad the last group, or reshuffle while the current group is on screen.
+  // Start a new cycle only after every currently eligible title was served.
+  var rollover=roster.every(function(key){return shown.has(key);});
+  if(rollover){
     shown.clear();
-    unseen=ordered;
+    cycleSeed=appleNewCycleSeed(now);
+    // Earlier admissions were already served in the cycle that just ended.
+    priority=[];
+  }
+  var chosen=new Set(priority);
+  var balanced=appleBalancedOrder(Array.from(byKey.values()),safe||{posters:{}},cycleSeed).map(function(row){
+    return row.mediaType+":"+row.tmdbId;
+  });
+  var unseen=priority.concat(balanced.filter(function(key){return !chosen.has(key);}))
+    .filter(function(key){return !shown.has(key);});
+  if(rollover&&unseen.length>=APPLE_ROTATION_SIZE+current.length){
+    // Keep the previous cycle's final group out of the next opening group.
+    var lastGroup=new Set(current);
+    unseen=unseen.filter(function(key){return !lastGroup.has(key);})
+      .concat(unseen.filter(function(key){return lastGroup.has(key);}));
   }
   current=unseen.slice(0,APPLE_ROTATION_SIZE);
   current.forEach(function(key){shown.add(key);});
   return {items:current.map(function(key){return byKey.get(key);}),
-    state:{current:current,shown:Array.from(shown),at:now,roster:roster,priority:priority}};
+    state:{current:current,shown:Array.from(shown),at:now,roster:roster,priority:priority,cycleSeed:cycleSeed}};
 }
 
 /* Metadata enrichment is independent of the locked artwork and rank. */
@@ -1845,7 +1861,7 @@ async function loadAppleTVTrending(params){
   var key="top-shelf-ultra-combined-v7-no-repeat";
   var stored=startupCacheRead(key,Infinity);
   var previous=stored||appleRotationMemory;
-  var next=appleRotationPage(appleBalancedOrder(rows,safe),Date.now(),previous,safe);
+  var next=appleRotationPage(rows,Date.now(),previous,safe);
   if(next.state){
     appleRotationMemory=next.state;
     startupCacheWrite(key,next.state);
