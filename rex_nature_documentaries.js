@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.nature.documentaries",
   title: "Nature Documentaries",
-  description: "20 curated wildlife and natural history series, starting with Our Planet.",
+  description: "24 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
   author: "Junior",
-  version: "1.0.0",
+  version: "1.1.0",
   requiredVersion: "0.0.1",
   modules: [{
     id: "nature-documentaries",
@@ -16,6 +16,10 @@ var WidgetMetadata = {
 };
 var NATURE_TITLES = [
   ["Our Planet",2019],
+  ["Earthstorm",2022],
+  ["In the Eye of the Storm",2024],
+  ["Storm Chasers",2007],
+  ["Megastorm",2026],
   ["Planet Earth III",2023],
   ["Planet Earth II",2016],
   ["Blue Planet II",2017],
@@ -50,7 +54,8 @@ function natureMatch(data, entry) {
     return row && Number.isSafeInteger(Number(row.id)) && Number(row.id)>0 &&
       Number(String(row.first_air_date||"").slice(0,4))===entry[1] &&
       [row.name,row.original_name].some(function(n){return names.indexOf(natureNormalize(n))>=0;}) &&
-      (!Array.isArray(row.genre_ids)||!row.genre_ids.length||row.genre_ids.indexOf(99)>=0);
+      (!Array.isArray(row.genre_ids)||!row.genre_ids.length||row.genre_ids.indexOf(99)>=0||
+        (entry[0]==="Storm Chasers"&&entry[1]===2007&&row.genre_ids.indexOf(10764)>=0));
   }).sort(function(a,b){return (Number(b.vote_count)||0)-(Number(a.vote_count)||0);})[0];
 }
 function natureGet(key,stale) {
@@ -78,10 +83,11 @@ async function natureLookup(entry) {
   }
   if(!row)return natureGet(key,true);
   var id=Number(row.id);
+  var genre=row.genre_ids&&row.genre_ids.indexOf(99)<0&&row.genre_ids.indexOf(10764)>=0?{id:"10764",title:"Reality"}:{id:"99",title:"Documentary"};
   var item={id:id,tmdbId:id,type:"tmdb",mediaType:"tv",title:entry[0],
     posterPath:row.poster_path||"",backdropPath:row.backdrop_path||"",releaseDate:row.first_air_date,
     description:row.overview||"",rating:Number(row.vote_average)||0,
-    genreTitle:"Documentary",genreItems:[{id:"99",title:"Documentary"}]};
+    genreTitle:genre.title,genreItems:[genre]};
   try {
     if(Widget.storage&&typeof Widget.storage.set==="function")
       Widget.storage.set(key,JSON.stringify({at:Date.now(),item:item}));
