@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:51:24.753552+00:00",
+  "generatedAt": "2026-12-05T01:25:20.995744+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:38:20.540840+00:00"
+      "checkedAt": "2026-12-05T01:19:52.030405+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 88,
+          "discovered": 89,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:34:43.127208+00:00"
+      "checkedAt": "2026-12-05T01:10:17.130870+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:43:14.464918+00:00"
+      "checkedAt": "2026-12-05T01:19:39.542756+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1095,7 +1095,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 21,
+          "discovered": 23,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:24:51.024084+00:00"
+      "checkedAt": "2026-12-05T01:24:10.441335+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:35:56.913507+00:00"
+      "checkedAt": "2026-12-05T01:09:04.775428+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:44:00.968621+00:00"
+      "checkedAt": "2026-12-05T01:15:39.409807+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3279,7 +3279,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 62,
+          "discovered": 63,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -3303,7 +3303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:32:48.070457+00:00"
+      "checkedAt": "2026-12-05T01:25:19.987051+00:00"
     },
     "tv:310209": {
       "title": "Nine to Six",
@@ -3423,7 +3423,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:32:42.969211+00:00"
+      "checkedAt": "2026-12-05T01:13:54.961294+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3495,7 +3495,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:37:59.838192+00:00"
+      "checkedAt": "2026-12-05T01:14:15.188347+00:00"
     },
     "tv:37854": {
       "title": "One Piece",
@@ -3527,7 +3527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:54:55.016428+00:00"
+      "checkedAt": "2026-12-05T01:25:20.995204+00:00"
     },
     "movie:1377237": {
       "title": "Runner",
@@ -3607,8 +3607,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -3631,7 +3631,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:28:46.992182+00:00"
+      "checkedAt": "2026-12-05T01:04:18.601348+00:00"
     },
     "movie:1379537": {
       "title": "The Gallerist",
@@ -3703,7 +3703,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:34:35.029521+00:00"
+      "checkedAt": "2026-12-05T01:10:39.113350+00:00"
     },
     "tv:101352": {
       "title": "Panchayat",
@@ -3920,6 +3920,238 @@
         }
       },
       "checkedAt": "2026-12-04T13:51:24.051638+00:00"
+    },
+    "movie:1519780": {
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-05T01:10:49.481479+00:00"
+    },
+    "tv:157061": {
+      "title": "The Devil's Hour",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/423/1057765.jpg",
+        "provider": "tvmaze",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 19.9826,
+        "detail": 433.63
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:11:38.478380+00:00"
+    },
+    "movie:1402181": {
+      "title": "Scene",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-05T01:13:55.567889+00:00"
+    },
+    "movie:1058424": {
+      "title": "Hope",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 51,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:15:59.497395+00:00"
+    },
+    "movie:1125627": {
+      "title": "DreamQuil",
+      "best": {
+        "path": "/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1625,
+        "detail": 638.02
+      },
+      "native": {
+        "path": "/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1625,
+        "detail": 638.02
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:18:17.311351+00:00"
+    },
+    "movie:1318413": {
+      "title": "Pressure",
+      "best": {
+        "path": "/wLqGuqc011goft3nEDAXAMu8sWF.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1082,
+        "detail": 370.33
+      },
+      "native": {
+        "path": "/wLqGuqc011goft3nEDAXAMu8sWF.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1082,
+        "detail": 370.33
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 32,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:24:53.224786+00:00"
     }
   }
 }
