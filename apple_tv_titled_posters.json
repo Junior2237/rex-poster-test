@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:25:20.995744+00:00",
+  "generatedAt": "2026-12-05T16:05:55.871342+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:19:52.030405+00:00"
+      "checkedAt": "2026-12-05T15:57:45.602792+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-04T13:42:56.941538+00:00"
+      "checkedAt": "2026-12-05T16:01:22.457818+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 89,
+          "discovered": 90,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:10:17.130870+00:00"
+      "checkedAt": "2026-12-05T15:52:08.866343+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:19:39.542756+00:00"
+      "checkedAt": "2026-12-05T15:59:40.047563+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1087,7 +1087,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:59:36.071441+00:00"
+      "checkedAt": "2026-12-05T16:05:00.353299+00:00"
     },
     "movie:1400336": {
       "title": "Focker In-Law",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:09:04.775428+00:00"
+      "checkedAt": "2026-12-05T15:50:08.742677+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:15:39.409807+00:00"
+      "checkedAt": "2026-12-05T15:59:57.861411+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3275,13 +3275,29 @@
     },
     "movie:1204680": {
       "title": "Coyote vs. Acme",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/bZ2u5dOgx6Ku38mbHf1mtr8C9mT.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2513,
+        "detail": 1552.19
+      },
+      "native": {
+        "path": "/bZ2u5dOgx6Ku38mbHf1mtr8C9mT.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2513,
+        "detail": 1552.19
+      },
       "providers": {
         "tmdb": {
           "discovered": 63,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -3299,11 +3315,11 @@
         "tvdb": {
           "discovered": 7,
           "checked": 6,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:25:19.987051+00:00"
+      "checkedAt": "2026-12-05T16:05:55.870994+00:00"
     },
     "tv:310209": {
       "title": "Nine to Six",
@@ -3423,7 +3439,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:13:54.961294+00:00"
+      "checkedAt": "2026-12-05T15:53:32.515349+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3495,7 +3511,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:14:15.188347+00:00"
+      "checkedAt": "2026-12-05T15:54:40.066354+00:00"
     },
     "tv:37854": {
       "title": "One Piece",
@@ -3527,7 +3543,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:25:20.995204+00:00"
+      "checkedAt": "2026-12-05T16:05:44.870827+00:00"
     },
     "movie:1377237": {
       "title": "Runner",
@@ -3631,7 +3647,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:04:18.601348+00:00"
+      "checkedAt": "2026-12-05T15:51:23.339346+00:00"
     },
     "movie:1379537": {
       "title": "The Gallerist",
@@ -3703,7 +3719,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:10:39.113350+00:00"
+      "checkedAt": "2026-12-05T15:54:36.721365+00:00"
     },
     "tv:101352": {
       "title": "Panchayat",
@@ -3951,7 +3967,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-05T01:10:49.481479+00:00"
+      "checkedAt": "2026-12-05T15:47:26.691143+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4023,7 +4039,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-05T01:13:55.567889+00:00"
+      "checkedAt": "2026-12-05T15:45:39.770488+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4055,7 +4071,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:15:59.497395+00:00"
+      "checkedAt": "2026-12-05T15:50:06.126349+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4152,6 +4168,78 @@
         }
       },
       "checkedAt": "2026-12-05T01:24:53.224786+00:00"
+    },
+    "movie:940009": {
+      "title": "Ray Gunn",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T16:04:08.097265+00:00"
+    },
+    "movie:1483525": {
+      "title": "Possible Love",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/368664/posters/6a9a5ef2b37d8.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 19.9923,
+        "detail": 477.69
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T16:05:13.653318+00:00"
     }
   }
 }
