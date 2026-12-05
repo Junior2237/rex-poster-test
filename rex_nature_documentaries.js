@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.nature.documentaries",
   title: "Nature Documentaries",
-  description: "24 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
+  description: "25 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
   author: "Junior",
-  version: "1.1.0",
+  version: "1.1.1",
   requiredVersion: "0.0.1",
   modules: [{
     id: "nature-documentaries",
@@ -20,8 +20,9 @@ var NATURE_TITLES = [
   ["In the Eye of the Storm",2024],
   ["Storm Chasers",2007],
   ["Megastorm",2026],
-  ["Planet Earth III",2023],
+  ["Planet Earth",2006],
   ["Planet Earth II",2016],
+  ["Planet Earth III",2023],
   ["Blue Planet II",2017],
   ["Seven Worlds, One Planet",2019],
   ["Frozen Planet II",2022],
