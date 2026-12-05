@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.geography.history",
   title: "Geography & History",
-  description: "10 documentaries about landscapes, trade routes, archaeology, and civilizations.",
+  description: "19 documentaries about landscapes, trade routes, archaeology, and civilizations.",
   author: "Junior",
-  version: "1.0.0",
+  version: "1.1.0",
   requiredVersion: "0.0.1",
   modules: [{id:"geography-history", title:"Geography & History", functionName:"loadGeographyHistory", cacheDuration:300, params:[]}]
 };
@@ -17,6 +17,42 @@ var GEO_TITLES = [
   [
     "Rise of the Continents",
     2013
+  ],
+  [
+    "Expedition Unknown",
+    2015
+  ],
+  [
+    "Unearthed",
+    2016
+  ],
+  [
+    "Mysteries of the Abandoned",
+    2017
+  ],
+  [
+    "Expedition Files",
+    2024
+  ],
+  [
+    "What on Earth?",
+    2015
+  ],
+  [
+    "How the Earth Works",
+    2013
+  ],
+  [
+    "Drain the Oceans",
+    2018
+  ],
+  [
+    "The Civil War",
+    1990
+  ],
+  [
+    "The Vietnam War",
+    2017
   ],
   [
     "The Story of China",
@@ -104,6 +140,51 @@ var GEO_FIXED = {
     "id": 88307,
     "date": "2019-04-17",
     "description": "Satellite views show patterns in landscapes and how human activity changes them."
+  },
+  "Expedition Unknown:2015": {
+    "id": 61833,
+    "date": "2015-01-08",
+    "description": "Josh Gates travels the world investigating lost cities, archaeological finds, and historical mysteries."
+  },
+  "Unearthed:2016": {
+    "id": 71845,
+    "date": "2016-07-05",
+    "description": "Archaeology and digital reconstructions reveal how ancient monuments were built."
+  },
+  "Mysteries of the Abandoned:2017": {
+    "id": 71356,
+    "date": "2017-04-20",
+    "description": "The history of abandoned settlements, infrastructure, and engineering projects."
+  },
+  "Expedition Files:2024": {
+    "id": 275106,
+    "date": "2024-10-30",
+    "description": "Josh Gates revisits historical mysteries and the evidence behind them."
+  },
+  "What on Earth?:2015": {
+    "id": 70189,
+    "date": "2015-02-10",
+    "description": "Satellite images reveal unusual landscapes, structures, and traces of the past."
+  },
+  "How the Earth Works:2013": {
+    "id": 66148,
+    "date": "2013-10-09",
+    "description": "Field investigations explain geological forces that shape landscapes."
+  },
+  "Drain the Oceans:2018": {
+    "id": 37158,
+    "date": "2018-05-28",
+    "description": "Seafloor mapping and digital models uncover shipwrecks and submerged sites."
+  },
+  "The Civil War:1990": {
+    "id": 9693,
+    "date": "1990-09-23",
+    "description": "Ken Burns chronicles the American Civil War through archival materials and personal accounts."
+  },
+  "The Vietnam War:2017": {
+    "id": 46434,
+    "date": "2017-09-17",
+    "description": "Ken Burns and Lynn Novick trace the war through interviews, archival footage, and perspectives from multiple sides."
   }
 };
 var GEO_TTL = 7 * 86400000;
