@@ -5,7 +5,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-04T14:36:35.703478+00:00",
+  "generatedAt": "2026-12-05T02:15:03.029219+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -52,7 +52,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:06:38.647796+00:00",
+      "checkedAt": "2026-12-05T01:21:35.221606+00:00",
       "qualityVersion": 2
     },
     "movie:1003596": {
@@ -61,7 +61,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 49,
+          "discovered": 53,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -85,7 +85,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:44:57.295441+00:00",
+      "checkedAt": "2026-12-05T01:09:47.172999+00:00",
       "qualityVersion": 2
     },
     "movie:1153576": {
@@ -118,7 +118,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:06:52.330434+00:00",
+      "checkedAt": "2026-12-05T01:34:05.902535+00:00",
       "qualityVersion": 2
     },
     "movie:1480665": {
@@ -151,7 +151,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-01T16:32:07.255484+00:00",
+      "checkedAt": "2026-12-05T01:48:06.770761+00:00",
       "qualityVersion": 2
     },
     "tv:171802": {
@@ -201,7 +201,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 82,
+          "discovered": 83,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -225,7 +225,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:48:27.139457+00:00",
+      "checkedAt": "2026-12-05T01:13:20.161037+00:00",
       "qualityVersion": 2
     },
     "movie:1368337": {
@@ -402,7 +402,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:52:29.722845+00:00",
+      "checkedAt": "2026-12-05T01:35:26.371708+00:00",
       "qualityVersion": 2
     },
     "movie:1170608": {
@@ -411,7 +411,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 135,
+          "discovered": 150,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -435,7 +435,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:47:23.715446+00:00",
+      "checkedAt": "2026-12-05T01:09:15.850059+00:00",
       "qualityVersion": 2
     },
     "tv:293607": {
@@ -742,7 +742,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:33:18.848441+00:00",
+      "checkedAt": "2026-12-05T02:09:50.170051+00:00",
       "qualityVersion": 2
     },
     "movie:1458300": {
@@ -889,7 +889,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:17:01.692401+00:00",
+      "checkedAt": "2026-12-05T01:34:04.554071+00:00",
       "qualityVersion": 2
     },
     "movie:1195803": {
@@ -964,7 +964,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 24,
+          "discovered": 26,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -988,7 +988,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-01T16:46:57.792837+00:00",
+      "checkedAt": "2026-12-05T01:54:17.838036+00:00",
       "qualityVersion": 2
     },
     "tv:244447": {
@@ -1240,7 +1240,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 20,
+          "discovered": 19,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -1264,7 +1264,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:58:51.785455+00:00",
+      "checkedAt": "2026-12-05T01:19:44.204013+00:00",
       "qualityVersion": 2
     },
     "movie:1611767": {
@@ -1330,7 +1330,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-01T17:21:35.804020+00:00",
+      "checkedAt": "2026-12-05T01:39:33.062592+00:00",
       "qualityVersion": 2
     },
     "movie:1375441": {
@@ -1525,7 +1525,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:44:38.391457+00:00",
+      "checkedAt": "2026-12-05T01:28:27.405051+00:00",
       "qualityVersion": 2
     },
     "tv:247718": {
@@ -1979,7 +1979,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:53:57.280120+00:00",
+      "checkedAt": "2026-12-05T01:39:51.370907+00:00",
       "qualityVersion": 2
     },
     "movie:1083381": {
@@ -2060,7 +2060,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T20:22:02.908866+00:00",
+      "checkedAt": "2026-12-05T01:46:41.161022+00:00",
       "qualityVersion": 2
     },
     "tv:279246": {
@@ -3139,7 +3139,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 278,
+          "discovered": 280,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -3163,7 +3163,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:09:29.824408+00:00",
+      "checkedAt": "2026-12-05T01:29:48.500513+00:00",
       "qualityVersion": 2
     },
     "tv:37854": {
@@ -3196,7 +3196,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:21:27.966457+00:00",
+      "checkedAt": "2026-12-05T01:54:28.953050+00:00",
       "qualityVersion": 2
     },
     "movie:1255833": {
@@ -3229,7 +3229,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:50:32.361435+00:00",
+      "checkedAt": "2026-12-05T01:14:33.023024+00:00",
       "qualityVersion": 2
     },
     "tv:290856": {
@@ -3349,7 +3349,15 @@
     },
     "tv:314360": {
       "title": "YAGA",
-      "best": null,
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/464467/backgrounds/6aa91521b914d.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "score": 21.5538,
+        "detail": 298.13
+      },
       "native": null,
       "providers": {
         "tmdb": {
@@ -3373,11 +3381,11 @@
         "tvdb": {
           "discovered": 10,
           "checked": 10,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T19:44:50.266118+00:00",
+      "checkedAt": "2026-12-05T02:15:03.028705+00:00",
       "qualityVersion": 2
     },
     "movie:1260649": {
@@ -3410,7 +3418,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:32:19.143463+00:00",
+      "checkedAt": "2026-12-05T02:08:51.721695+00:00",
       "qualityVersion": 2
     },
     "tv:337600": {
@@ -3855,7 +3863,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-03T20:28:56.149868+00:00",
+      "checkedAt": "2026-12-05T01:40:13.979679+00:00",
       "qualityVersion": 2
     },
     "movie:1185344": {
@@ -4201,7 +4209,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:46:01.688505+00:00",
+      "checkedAt": "2026-12-05T02:03:56.144004+00:00",
       "qualityVersion": 2
     },
     "movie:83533": {
@@ -4292,7 +4300,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 59,
+          "discovered": 60,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -4316,7 +4324,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:36:13.965463+00:00",
+      "checkedAt": "2026-12-05T01:28:21.004211+00:00",
       "qualityVersion": 2
     },
     "tv:211288": {
@@ -4745,7 +4753,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:45:42.447404+00:00",
+      "checkedAt": "2026-12-05T01:10:54.833010+00:00",
       "qualityVersion": 2
     },
     "movie:1286656": {
@@ -4968,8 +4976,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 7,
-          "checked": 7,
+          "discovered": 18,
+          "checked": 16,
           "verified": 0,
           "status": "ok"
         },
@@ -4992,7 +5000,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:41:48.076471+00:00",
+      "checkedAt": "2026-12-05T01:22:03.556439+00:00",
       "qualityVersion": 2
     },
     "movie:1376400": {
@@ -5034,8 +5042,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -5058,7 +5066,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:06:53.875997+00:00",
+      "checkedAt": "2026-12-05T01:58:28.645975+00:00",
       "qualityVersion": 2
     },
     "movie:953295": {
@@ -5133,7 +5141,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 23,
+          "discovered": 27,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -5157,7 +5165,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:10:32.531460+00:00",
+      "checkedAt": "2026-12-05T01:57:04.747090+00:00",
       "qualityVersion": 2
     },
     "tv:340591": {
@@ -5256,7 +5264,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:23:15.967458+00:00",
+      "checkedAt": "2026-12-05T01:44:58.903649+00:00",
       "qualityVersion": 2
     },
     "movie:1437696": {
@@ -5470,7 +5478,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:22:56.845390+00:00",
+      "checkedAt": "2026-12-05T02:09:09.653630+00:00",
       "qualityVersion": 2
     },
     "movie:1408207": {
@@ -5651,7 +5659,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T16:10:07.420415+00:00",
+      "checkedAt": "2026-12-05T02:13:56.391323+00:00",
       "qualityVersion": 2
     },
     "tv:330613": {
@@ -5948,8 +5956,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 15,
-          "checked": 15,
+          "discovered": 22,
+          "checked": 16,
           "verified": 0,
           "status": "ok"
         },
@@ -5966,13 +5974,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 10,
-          "checked": 10,
+          "discovered": 19,
+          "checked": 16,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:54:45.134443+00:00",
+      "checkedAt": "2026-12-05T01:21:21.483040+00:00",
       "qualityVersion": 2
     },
     "movie:1591961": {
@@ -5981,8 +5989,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 12,
-          "checked": 12,
+          "discovered": 13,
+          "checked": 13,
           "verified": 0,
           "status": "ok"
         },
@@ -6005,7 +6013,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T19:58:31.479402+00:00",
+      "checkedAt": "2026-12-05T01:16:13.737072+00:00",
       "qualityVersion": 2
     },
     "tv:304083": {
@@ -6071,7 +6079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-03T20:01:26.308462+00:00",
+      "checkedAt": "2026-12-05T02:04:44.937015+00:00",
       "qualityVersion": 2
     },
     "tv:338938": {
@@ -6146,7 +6154,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 32,
+          "discovered": 51,
           "checked": 16,
           "verified": 0,
           "status": "ok"
@@ -6170,7 +6178,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-03T20:44:59.844030+00:00",
+      "checkedAt": "2026-12-05T01:29:49.454965+00:00",
       "qualityVersion": 2
     },
     "tv:334379": {
@@ -7086,6 +7094,468 @@
         }
       },
       "checkedAt": "2026-12-04T14:36:34.284256+00:00",
+      "qualityVersion": 2
+    },
+    "tv:340516": {
+      "title": "The December Breeze",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:24:17.560559+00:00",
+      "qualityVersion": 2
+    },
+    "tv:281722": {
+      "title": "O Saathi Re",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:34:05.850217+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1732479": {
+      "title": "14TH",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-05T01:34:26.718092+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1397972": {
+      "title": "Panic Carefully",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:37:09.202067+00:00",
+      "qualityVersion": 2
+    },
+    "movie:911916": {
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 23,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:44:00.973005+00:00",
+      "qualityVersion": 2
+    },
+    "tv:335339": {
+      "title": "Our Blues",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-05T01:48:42.535402+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1472287": {
+      "title": "Les Gendarmes",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 17,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:49:56.461647+00:00",
+      "qualityVersion": 2
+    },
+    "tv:336787": {
+      "title": "Quiz from God",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:58:07.099052+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1475768": {
+      "title": "Maatrubhumi:  May War Rest in Peace",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 14,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T01:59:09.007937+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1705729": {
+      "title": "Man of War",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T02:02:36.286002+00:00",
+      "qualityVersion": 2
+    },
+    "tv:105009": {
+      "title": "Tokyo Revengers",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T02:03:51.509060+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1052577": {
+      "title": "The Nation's Gambit",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-05T02:04:12.737174+00:00",
+      "qualityVersion": 2
+    },
+    "tv:300451": {
+      "title": "Clandestine Mission",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T02:09:32.632064+00:00",
+      "qualityVersion": 2
+    },
+    "movie:1318413": {
+      "title": "Pressure",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-05T02:14:59.905852+00:00",
       "qualityVersion": 2
     }
   }
