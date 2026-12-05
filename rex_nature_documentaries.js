@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   id: "junior.nature.documentaries",
   title: "Nature Documentaries",
-  description: "28 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
+  description: "35 curated wildlife, natural history and extreme-weather series, starting with Our Planet.",
   author: "Junior",
-  version: "1.1.3",
+  version: "1.1.4",
   requiredVersion: "0.0.1",
   modules: [{
     id: "nature-documentaries",
@@ -24,6 +24,13 @@ var NATURE_TITLES = [
   ["Blue Planet III",2026],
   ["Frozen Planet",2011],
   ["Frozen Planet II",2022],
+  ["The Hunt",2015],
+  ["Life",2009],
+  ["Africa",2013],
+  ["Life in the Undergrowth",2005],
+  ["Life in Cold Blood",2008],
+  ["The Life of Mammals",2002],
+  ["The Private Life of Plants",1995],
   ["Earthstorm",2022],
   ["In the Eye of the Storm",2024],
   ["Storm Chasers",2007],
@@ -46,6 +53,13 @@ var NATURE_TITLES = [
 ];
 // These verified IDs prevent ambiguous search results or missing title matches.
 var NATURE_FIXED = {
+  "The Hunt:2015":{"id":64313,"date":"2015-11-01","description":"David Attenborough follows predators and prey across different habitats."},
+  "Life:2009":{"id":16946,"date":"2009-10-12","description":"How animals and plants adapt, survive and reproduce."},
+  "Africa:2013":{"id":46664,"date":"2013-01-02","description":"A wildlife journey through Africa’s deserts, savannas and forests."},
+  "Life in the Undergrowth:2005":{"id":8650,"date":"2005-11-23","description":"A close look at the lives of invertebrates."},
+  "Life in Cold Blood:2008":{"id":1236,"date":"2008-02-04","description":"An exploration of reptiles and amphibians."},
+  "The Life of Mammals:2002":{"id":9555,"date":"2002-11-20","description":"The evolution, behavior and variety of mammals."},
+  "The Private Life of Plants:1995":{"id":9549,"date":"1995-01-11","description":"Time-lapse photography reveals how plants grow and compete."},
   "The Blue Planet:2001":{id:13579,date:"2001-09-12",description:"David Attenborough explores the natural history of the oceans."},
   "Blue Planet III:2026":{id:208929,date:"2026-11-01",backdrop:"/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",description:"A new expedition into the oceans and the lives of their inhabitants."},
   "Frozen Planet:2011":{id:8724,date:"2011-10-26",poster:"/sFAssIrNY2ileQPeUf99Dna3yzN.jpg",backdrop:"/xIt4DDYipMPNu2HDBrhUS4ndSYb.jpg",description:"Wildlife and life at the extremes in the Arctic and Antarctic."}
