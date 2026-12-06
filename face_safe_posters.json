@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-06T02:05:02.787966+00:00",
+  "generatedAt": "2026-12-06T14:08:01.296747+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8418,11 +8418,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:13377": {
+      "title": "How the Grinch Stole Christmas!",
+      "layouts": {
+        "top20": {
+          "baseline": "/s7vKGNadXVDbRW78PSvTDxhEfV7.jpg",
+          "posterPath": "/vUegxQp4NzoZf8hgvgkaiBTQ2U6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/s7vKGNadXVDbRW78PSvTDxhEfV7.jpg",
+          "posterPath": "/vUegxQp4NzoZf8hgvgkaiBTQ2U6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:1457": {
+      "title": "Pride and Prejudice",
+      "layouts": {
+        "top20": {
+          "baseline": "/wY5Ta1owzWTncjVray2b3kovxM4.jpg",
+          "posterPath": "/rtKolHdDqPXnyUB37vum539mm1r.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1997,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wY5Ta1owzWTncjVray2b3kovxM4.jpg",
+          "posterPath": "/rtKolHdDqPXnyUB37vum539mm1r.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1997,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:307478": {
+      "title": "The Perfect Lie",
+      "layouts": {
+        "top20": {
+          "baseline": "/uXorqPfTAt3HYLwmM5liJMVwrez.jpg",
+          "posterPath": "/uXorqPfTAt3HYLwmM5liJMVwrez.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/uXorqPfTAt3HYLwmM5liJMVwrez.jpg",
+          "posterPath": "/uXorqPfTAt3HYLwmM5liJMVwrez.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 767,
+    "clear": 6,
+    "text": 723,
     "unknown": 0
   },
   "unresolved": {
@@ -8441,18 +8540,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1732479": {
-      "title": "14TH",
+    "movie:1581": {
+      "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:351339": {
       "title": "Anthropoid",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1329471": {
-      "title": "Carolina Caroline",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8481,19 +8575,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1796104": {
+      "title": "Omega",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:261305": {
       "title": "Dao of the Bizarre Immortal",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1801852": {
-      "title": "Fraggle Rock: A Holiday Gift",
+    "tv:231620": {
+      "title": "Natural High",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1611767": {
-      "title": "Clashing Through the Snow",
-      "status": "partial",
       "mode": "excluded"
     },
     "movie:772": {
