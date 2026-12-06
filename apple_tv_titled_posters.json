@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:05:55.871342+00:00",
+  "generatedAt": "2026-12-06T00:34:49.423106+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:57:45.602792+00:00"
+      "checkedAt": "2026-12-06T00:21:05.899831+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T16:01:22.457818+00:00"
+      "checkedAt": "2026-12-06T00:23:56.422121+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 90,
+          "discovered": 94,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:52:08.866343+00:00"
+      "checkedAt": "2026-12-06T00:20:26.440610+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:59:40.047563+00:00"
+      "checkedAt": "2026-12-06T00:30:47.308365+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T01:24:10.441335+00:00"
+      "checkedAt": "2026-12-06T00:32:18.032588+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:50:08.742677+00:00"
+      "checkedAt": "2026-12-06T00:25:51.347321+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 45,
+          "discovered": 49,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-02T15:29:40.046431+00:00"
+      "checkedAt": "2026-12-06T00:34:48.195113+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:59:57.861411+00:00"
+      "checkedAt": "2026-12-06T00:30:30.148181+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3439,7 +3439,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:53:32.515349+00:00"
+      "checkedAt": "2026-12-06T00:21:42.360101+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3511,7 +3511,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:54:40.066354+00:00"
+      "checkedAt": "2026-12-06T00:25:35.766131+00:00"
     },
     "tv:37854": {
       "title": "One Piece",
@@ -3543,7 +3543,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T16:05:44.870827+00:00"
+      "checkedAt": "2026-12-06T00:34:49.422637+00:00"
     },
     "movie:1377237": {
       "title": "Runner",
@@ -3647,7 +3647,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:51:23.339346+00:00"
+      "checkedAt": "2026-12-06T00:24:58.109130+00:00"
     },
     "movie:1379537": {
       "title": "The Gallerist",
@@ -3719,7 +3719,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:54:36.721365+00:00"
+      "checkedAt": "2026-12-06T00:28:08.991158+00:00"
     },
     "tv:101352": {
       "title": "Panchayat",
@@ -3967,7 +3967,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-05T15:47:26.691143+00:00"
+      "checkedAt": "2026-12-06T00:15:13.409551+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4039,7 +4039,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-05T15:45:39.770488+00:00"
+      "checkedAt": "2026-12-06T00:15:14.021489+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4047,7 +4047,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 51,
+          "discovered": 52,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4071,7 +4071,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-05T15:50:06.126349+00:00"
+      "checkedAt": "2026-12-06T00:18:17.421124+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4240,6 +4240,118 @@
         }
       },
       "checkedAt": "2026-12-05T16:05:13.653318+00:00"
+    },
+    "tv:258862": {
+      "title": "Sacred Jewel",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-06T00:16:35.483107+00:00"
+    },
+    "tv:302987": {
+      "title": "Gift",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-06T00:21:22.003790+00:00"
+    },
+    "movie:1290418": {
+      "title": "The Cycle",
+      "best": {
+        "path": "/uaySW58WamGFqxJwq1OBVDRfyD.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 2980,
+        "titleCheck": "ocr-title",
+        "score": 23.095,
+        "detail": 357.08
+      },
+      "native": {
+        "path": "/uaySW58WamGFqxJwq1OBVDRfyD.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 2980,
+        "titleCheck": "ocr-title",
+        "score": 23.095,
+        "detail": 357.08
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-06T00:34:03.498706+00:00"
     }
   }
 }
