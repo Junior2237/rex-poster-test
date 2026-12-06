@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-05T17:39:52.032692+00:00",
+  "generatedAt": "2026-12-06T02:05:02.787966+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8300,11 +8300,129 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1033148": {
+      "title": "Die My Love",
+      "layouts": {
+        "top20": {
+          "baseline": "/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
+          "posterPath": "/4LAYbwUKM99MMOeA112tpuZkDYT.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
+          "posterPath": "/4LAYbwUKM99MMOeA112tpuZkDYT.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1503762": {
+      "title": "Sense and Sensibility",
+      "layouts": {
+        "top20": {
+          "baseline": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+          "posterPath": "/wzEwCgeaaxTguKAm5jcPKn6lEBc.jpg",
+          "before": 0.082,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+          "posterPath": "/wzEwCgeaaxTguKAm5jcPKn6lEBc.jpg",
+          "before": 0.082,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:911916": {
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "layouts": {
+        "top20": {
+          "baseline": "/kTP3onl7v3XjCzUqM2bppodTACS.jpg",
+          "posterPath": "/Hju18d4Y9VpUwiZbKkoH084Z1H.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1800,
+          "height": 2700,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/kTP3onl7v3XjCzUqM2bppodTACS.jpg",
+          "posterPath": "/Hju18d4Y9VpUwiZbKkoH084Z1H.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1800,
+          "height": 2700,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
+      "layouts": {
+        "trending": {
+          "baseline": "/9CAkQ9nfrDaIAyncWndwg0tfC8g.jpg",
+          "posterPath": "/xUoWyhTqhkVmla7OOgOXxg6KtgH.jpg",
+          "before": 0.141,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 814,
+    "clear": 7,
+    "text": 767,
     "unknown": 0
   },
   "unresolved": {
@@ -8328,11 +8446,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1433367": {
-      "title": "One Night Only",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:351339": {
       "title": "Anthropoid",
       "status": "unresolved",
@@ -8348,13 +8461,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:233732": {
-      "title": "All the Love Our Hearts Carry",
+    "tv:45571": {
+      "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:45571": {
-      "title": "The Story of Film: An Odyssey",
+    "tv:233732": {
+      "title": "All the Love Our Hearts Carry",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8368,33 +8481,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1801852": {
-      "title": "Fraggle Rock: A Holiday Gift",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:340516": {
-      "title": "The December Breeze",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:261305": {
       "title": "Dao of the Bizarre Immortal",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:281722": {
-      "title": "O Saathi Re",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1616675": {
-      "title": "Secrets",
+    "movie:1801852": {
+      "title": "Fraggle Rock: A Holiday Gift",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
       "status": "partial",
       "mode": "excluded"
     },
