@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-06T14:08:01.296747+00:00",
+  "generatedAt": "2026-12-06T23:00:37.885643+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8517,11 +8517,77 @@
           "selection": "confirmed"
         }
       }
+    },
+    "tv:72748": {
+      "title": "Strike",
+      "layouts": {
+        "top20": {
+          "baseline": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+          "posterPath": "/rMdIuSaJevc00Bn4O5rVgU8SdWZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+          "posterPath": "/rMdIuSaJevc00Bn4O5rVgU8SdWZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:1667": {
+      "title": "Saturday Night Live",
+      "layouts": {
+        "top20": {
+          "baseline": "/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+          "posterPath": "/ly4NFIIxkkxbJV2QDbxaEy1Ucam.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+          "posterPath": "/ly4NFIIxkkxbJV2QDbxaEy1Ucam.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 6,
-    "text": 723,
+    "clear": 5,
+    "text": 634,
     "unknown": 0
   },
   "unresolved": {
@@ -8580,24 +8646,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:261305": {
-      "title": "Dao of the Bizarre Immortal",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:231620": {
-      "title": "Natural High",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:226285": {
-      "title": "Elsbeth",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
