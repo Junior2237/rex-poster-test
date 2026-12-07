@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-06T23:00:37.885643+00:00",
+  "generatedAt": "2026-12-07T09:03:30.897540+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8583,11 +8583,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1050035": {
+      "title": "Monster",
+      "layouts": {
+        "top20": {
+          "baseline": "/xTbd2eBYQN517K0ovjKZEwGmI1C.jpg",
+          "posterPath": "/tUmUqVHUnmiaelGMntBimkEVde8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/xTbd2eBYQN517K0ovjKZEwGmI1C.jpg",
+          "posterPath": "/tUmUqVHUnmiaelGMntBimkEVde8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 5,
-    "text": 634,
+    "text": 667,
     "unknown": 0
   },
   "unresolved": {
@@ -8599,6 +8632,11 @@
     "tv:225171": {
       "title": "Pluribus",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1137888": {
@@ -8643,6 +8681,11 @@
     },
     "movie:1796104": {
       "title": "Omega",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:64840": {
+      "title": "Signal",
       "status": "unresolved",
       "mode": "excluded"
     },
