@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   "id": "junior.cooking.baking",
   "title": "Cooking & Baking",
-  "description": "Hands-on cooking, baking, and standout food competitions.",
+  "description": "Chef's Table, globally recognized cooking shows, and favorite baking competitions.",
   "author": "Junior",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "requiredVersion": "0.0.1",
   "modules": [
     {
@@ -17,27 +17,25 @@ var WidgetMetadata = {
   ]
 };
 var SERIES = [
-  [75817,"The Great Canadian Baking Show","2017","Canadian home bakers compete in signature, technical, and showstopper challenges."],
+  [62391,"Chef's Table","2015","Netflix profiles chefs around the world and the ideas behind their food. Includes the Pastry volume."],
   [87012,"The Great British Bake Off","2017","Amateur bakers face weekly challenges in the tent; the Channel 4 edition."],
-  [45135,"Bake with Anna Olson","2012","Anna Olson teaches baking techniques from simple to advanced."],
-  [4381,"Good Eats","1999","Alton Brown explains the science behind familiar dishes."],
-  [4591,"America's Test Kitchen From Cook's Illustrated","2001","Test cooks compare techniques, ingredients, and kitchen equipment."],
-  [4410,"Barefoot Contessa","2002","Ina Garten cooks approachable meals for entertaining."],
-  [110594,"Nadiya Bakes","2020","Nadiya Hussain shares sweet and savory bakes."],
-  [83039,"Salt Fat Acid Heat","2018","Samin Nosrat explores four elements that make food taste good."],
-  [18940,"Cook's Country","2008","Test cooks explore regional American recipes and cooking methods."],
-  [59442,"Gordon Ramsay's Ultimate Cookery Course","2012","Gordon Ramsay demonstrates practical techniques for home cooking."],
-  [35605,"Jamie's 30-Minute Meals","2010","Jamie Oliver shows how to put full meals together quickly."],
-  [4593,"The French Chef","1963","Julia Child teaches classic French cooking step by step."],
-  [43093,"Julia and Jacques Cooking at Home","1999","Julia Child and Jacques Pépin demonstrate their approaches to kitchen classics."],
-  [21023,"Baking with Julia","1996","Julia Child hosts guest bakers who demonstrate breads and pastries."],
-  [39459,"Martha Bakes","2011","Martha Stewart teaches foundational baking recipes and methods."],
-  [46847,"Paul Hollywood's Bread","2013","Paul Hollywood explores bread making, from flatbreads to sourdough."],
-  [89557,"The Chef Show","2019","Roy Choi and Jon Favreau cook with guest chefs and friends."],
-  [79207,"Bake Off: The Professionals","2018","Professional pastry teams compete in technically demanding challenges."],
-  [16395,"MasterChef Australia","2009","Home cooks tackle skills tests, team challenges, and eliminations."],
+  [40290,"MasterChef (U.S.)","2010","American home cooks compete through skills tests and elimination challenges."],
   [41822,"Top Chef","2006","Professional chefs compete in the original U.S. series."],
-  [68598,"Holiday Baking Championship","2014","Bakers compete with seasonal desserts and festive showpieces."]
+  [2370,"Hell's Kitchen (U.S.)","2005","Gordon Ramsay puts aspiring chefs through demanding restaurant-service challenges."],
+  [75817,"The Great Canadian Baking Show","2017","Canadian home bakers compete in signature, technical, and showstopper challenges."],
+  [208589,"Chef's Table: Pizza","2022","Pizza makers around the world share their craft and stories."],
+  [107671,"Chef's Table: BBQ","2020","Pitmasters explore the traditions, techniques, and cultures of cooking over fire."],
+  [273212,"Chef's Table: Legends","2025","A 10th-anniversary series profiles chefs whose influence changed how people cook and eat."],
+  [83039,"Salt Fat Acid Heat","2018","Samin Nosrat explores four elements that make food taste good."],
+  [115596,"Magnolia Table with Joanna Gaines","2021-01-03","Joanna Gaines makes family favorites, from everyday meals to baked treats."],
+  [17404,"Chopped","2009","Chefs create multiple courses from surprise ingredients."],
+  [158646,"Is It Cake?","2022","Decorators bake lifelike cakes that try to fool celebrity judges."],
+  [77791,"Nailed It!","2018","Amateur bakers attempt elaborate cakes and confections in a comedy competition."],
+  [18664,"Cake Boss","2009","Buddy Valastro and his family create elaborate cakes at Carlo’s Bakery."],
+  [64203,"MasterChef Brasil","2014","Brazilian home cooks compete in the Portuguese-language edition of MasterChef."],
+  [4381,"Good Eats","1999","Alton Brown explains the science behind familiar dishes."],
+  [45135,"Bake with Anna Olson","2012","Anna Olson teaches baking techniques from simple to advanced."],
+  [4410,"Barefoot Contessa","2002","Ina Garten cooks approachable meals for entertaining."]
 ];
 var SERIES_TTL = 7 * 86400000;
 function unwrapSeries(value) {
