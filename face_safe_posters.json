@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-07T09:03:30.897540+00:00",
+  "generatedAt": "2026-12-08T02:47:05.377417+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8616,11 +8616,143 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:64840": {
+      "title": "Signal",
+      "layouts": {
+        "top20": {
+          "baseline": "/wlb5xyjSqjMFdGG41bDhK9VQXAP.jpg",
+          "posterPath": "/qrXqiheRCznHtVkvxbehvOPPNoD.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wlb5xyjSqjMFdGG41bDhK9VQXAP.jpg",
+          "posterPath": "/qrXqiheRCznHtVkvxbehvOPPNoD.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:791523": {
+      "title": "Wildwood",
+      "layouts": {
+        "top20": {
+          "baseline": "/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg",
+          "posterPath": "/4VpzcpeB7hqiPKjDebq0ZJvnlVQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg",
+          "posterPath": "/4VpzcpeB7hqiPKjDebq0ZJvnlVQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:858035": {
+      "title": "Klara and the Sun",
+      "layouts": {
+        "top20": {
+          "baseline": "/ykoPEOZsr6W3ZhrphT4j4mASmqM.jpg",
+          "posterPath": "/xSc2z7pvvR47TXJ5f1vvFhOhpm8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ykoPEOZsr6W3ZhrphT4j4mASmqM.jpg",
+          "posterPath": "/xSc2z7pvvR47TXJ5f1vvFhOhpm8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1391239": {
+      "title": "The Debut",
+      "layouts": {
+        "top20": {
+          "baseline": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+          "posterPath": "/al4hUzAp5QQVCl1Us1iPjN4zKg5.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1400,
+          "height": 2100,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+          "posterPath": "/al4hUzAp5QQVCl1Us1iPjN4zKg5.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1400,
+          "height": 2100,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 667,
+    "clear": 7,
+    "text": 704,
     "unknown": 0
   },
   "unresolved": {
@@ -8664,13 +8796,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:233732": {
-      "title": "All the Love Our Hearts Carry",
+    "tv:291507": {
+      "title": "The Body",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:291507": {
-      "title": "The Body",
+    "tv:308762": {
+      "title": "Crime in Progress",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:61559": {
+      "title": "The Passing Bells",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8679,14 +8816,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1796104": {
-      "title": "Omega",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:64840": {
-      "title": "Signal",
-      "status": "unresolved",
+    "movie:1611767": {
+      "title": "Clashing Through the Snow",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:772": {
