@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-08T02:47:05.377417+00:00",
+  "generatedAt": "2026-12-08T16:34:29.822157+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8748,11 +8748,176 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:4348": {
+      "title": "Pride & Prejudice",
+      "layouts": {
+        "top20": {
+          "baseline": "/nKR25VdojoOYPfVTZ2MeR64nTXH.jpg",
+          "posterPath": "/z1juuBnNwE56AB2OK1edVmiKUbm.jpg",
+          "before": 0.137,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/nKR25VdojoOYPfVTZ2MeR64nTXH.jpg",
+          "posterPath": "/z1juuBnNwE56AB2OK1edVmiKUbm.jpg",
+          "before": 0.09,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:107113": {
+      "title": "Only Murders in the Building",
+      "layouts": {
+        "top20": {
+          "baseline": "/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+          "posterPath": "/q9leIPIZ8h1qhJZ7It3JACzJB2a.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+          "posterPath": "/q9leIPIZ8h1qhJZ7It3JACzJB2a.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:258165": {
+      "title": "East of Eden",
+      "layouts": {
+        "top20": {
+          "baseline": "/zfpWLBsD2XUQPxg9RuyvYGntK5p.jpg",
+          "posterPath": "/vqFCGyVGDgLUrSeJd4xMHr3p1uv.jpg",
+          "before": 0.264,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zfpWLBsD2XUQPxg9RuyvYGntK5p.jpg",
+          "posterPath": "/vqFCGyVGDgLUrSeJd4xMHr3p1uv.jpg",
+          "before": 0.238,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1437511": {
+      "title": "How to Rob a Bank",
+      "layouts": {
+        "top20": {
+          "baseline": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "posterPath": "/nCsgWE0oamF557CgCEbeqdBZVY9.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1680,
+          "height": 2522,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "posterPath": "/nCsgWE0oamF557CgCEbeqdBZVY9.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1680,
+          "height": 2522,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:891621": {
+      "title": "Wild Horse Nine",
+      "layouts": {
+        "top20": {
+          "baseline": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+          "posterPath": "/5ioXPM9F4k0NMktEImMVi9VSkjl.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+          "posterPath": "/5ioXPM9F4k0NMktEImMVi9VSkjl.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 704,
+    "clear": 8,
+    "text": 721,
     "unknown": 0
   },
   "unresolved": {
@@ -8766,13 +8931,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8806,23 +8971,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:61559": {
-      "title": "The Passing Bells",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1611767": {
-      "title": "Clashing Through the Snow",
-      "status": "partial",
+    "tv:231620": {
+      "title": "Natural High",
+      "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:772": {
-      "title": "Home Alone 2: Lost in New York",
+    "movie:1611767": {
+      "title": "Clashing Through the Snow",
       "status": "partial",
       "mode": "excluded"
     },
