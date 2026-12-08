@@ -2,9 +2,9 @@
 var WidgetMetadata = {
   "id": "junior.home.builds.renovation",
   "title": "Home Builds & Renovation",
-  "description": "New builds, home restoration, renovation, and residential design.",
+  "description": "Magnolia Network favorites, famous renovations, and landmark home builds.",
   "author": "Junior",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "requiredVersion": "0.0.1",
   "modules": [
     {
@@ -17,28 +17,25 @@ var WidgetMetadata = {
   ]
 };
 var SERIES = [
+  [60911,"Fixer Upper","2013","Chip and Joanna Gaines transform homes around Waco, Texas."],
+  [69898,"Maine Cabin Masters","2017-01-09","Chase Morrill and his crew restore old camps and cabins across Maine."],
+  [114661,"Fixer Upper: Welcome Home","2021-01-29","Chip and Joanna Gaines return to renovate homes for clients around Waco."],
+  [116899,"Restoration Road with Clint Harp","2021-01-03","Carpenter Clint Harp follows work to save historic buildings and give them new uses."],
+  [89371,"Restoring Galveston","2019-04-06","Ashley and Michael Cordray restore historic houses in Galveston, Texas."],
+  [225438,"Fixer Upper: The Lakehouse","2024-06-02","Chip and Joanna update a midcentury lake house while uncovering its original design."],
+  [307966,"Fixer Upper: Colorado Mountain House","2025-12-09","The Gaineses renovate a 1960s mountain property for their family in Colorado."],
+  [225358,"Fixer Upper: The Hotel","2023-11-08","Chip and Joanna turn a historic downtown Waco property into a hotel."],
+  [210662,"Fixer Upper: The Castle","2022-10-14","Chip and Joanna take on the restoration of Waco’s historic Cottonland Castle."],
+  [66766,"Barnwood Builders","2013","Craftspeople dismantle and rebuild historic timber structures."],
+  [197178,"The Established Home","2021-12-31","Designer Jean Stoffer and her family rework older homes in and around Grand Rapids."],
+  [102534,"Bargain Mansions","2016-06-15","Tamara Day revives aging houses in the Kansas City area."],
+  [273187,"Maine Cabin Masters: Building Italy","2024-06-17","The Morrill family takes on a renovation across the Atlantic."],
   [2394,"This Old House","1979","Tradespeople explain the work behind real home renovations."],
   [1831,"Grand Designs","1999","Kevin McCloud follows ambitious self-builds from plans to move-in."],
   [12261,"Holmes on Homes","2003","Mike Holmes investigates and repairs botched renovations."],
-  [82204,"Building Off the Grid","2014","Builders tackle remote homes without conventional utilities."],
-  [60911,"Fixer Upper","2013","Chip and Joanna Gaines transform homes around Waco, Texas."],
   [71359,"Home Town","2016","Ben and Erin Napier update older houses in Laurel, Mississippi."],
-  [23545,"Ask This Old House","2002","Experts walk homeowners through repairs and practical upgrades."],
-  [74908,"Building Alaska","2012","Remote crews build homes through Alaska’s demanding conditions."],
-  [66766,"Barnwood Builders","2013","Craftspeople dismantle and rebuild historic timber structures."],
-  [38245,"Grand Designs Australia","2010","Australian owner-builders take on unusual residential projects."],
-  [55549,"George Clarke's Amazing Spaces","2012","Small spaces become inventive places to live, work, or escape."],
-  [62415,"Tiny House Nation","2014","Tiny-home builds put space-saving design to the test."],
-  [38877,"Restoration Home","2011","Owners bring historic British buildings back into use."],
-  [64680,"The Restoration Man","2010","George Clarke follows conversions of neglected historic buildings."],
-  [76837,"Escape to the Chateau","2016","A couple renovates and adapts a French château."],
-  [88696,"Island of Bryan","2019","Bryan and Sarah Baeumler renovate a run-down Bahamas resort, also known as Renovation Island."],
-  [109611,"Help! I Wrecked My House","2020","Jasmine Roth rescues homes from stalled DIY renovations."],
-  [119332,"Farmhouse Fixer","2021","Jonathan Knight restores older New England farmhouses."],
   [35058,"Property Brothers","2011","Drew and Jonathan Scott help buyers find and remodel homes."],
-  [33927,"Love It or List It","2008","Homeowners choose between their renovated home and a new property."],
-  [71796,"The World's Most Extraordinary Homes","2017","An architecture-led tour of distinctive homes around the world."],
-  [29173,"House Hunters International","2006","House hunters weigh tradeoffs in housing markets abroad."]
+  [33927,"Love It or List It","2008","Homeowners choose between their renovated home and a new property."]
 ];
 var SERIES_TTL = 7 * 86400000;
 function unwrapSeries(value) {
