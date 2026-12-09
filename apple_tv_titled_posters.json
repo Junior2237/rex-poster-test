@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:06:47.184712+00:00",
+  "generatedAt": "2026-12-09T11:59:24.323158+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -63,7 +63,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 68,
+          "discovered": 69,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:58:05.556337+00:00"
+      "checkedAt": "2026-12-09T11:50:40.256204+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T19:04:28.097111+00:00"
+      "checkedAt": "2026-12-09T11:54:17.720857+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 81,
+          "discovered": 82,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:48:54.683162+00:00"
+      "checkedAt": "2026-12-09T11:44:53.395638+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T02:29:47.504240+00:00"
+      "checkedAt": "2026-12-09T11:50:03.152249+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:55:02.509517+00:00"
+      "checkedAt": "2026-12-09T11:46:04.010172+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-07T08:50:54.515324+00:00"
+      "checkedAt": "2026-12-09T11:59:15.001200+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2711,7 +2711,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 33,
+          "discovered": 34,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-07T08:52:08.123159+00:00"
+      "checkedAt": "2026-12-09T11:55:01.211784+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -3439,7 +3439,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:58:28.412135+00:00"
+      "checkedAt": "2026-12-09T11:53:29.752818+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3743,7 +3743,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T02:33:35.152869+00:00"
+      "checkedAt": "2026-12-09T11:59:22.914076+00:00"
     },
     "tv:101352": {
       "title": "Panchayat",
@@ -3991,7 +3991,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-08T02:25:12.710250+00:00"
+      "checkedAt": "2026-12-09T11:49:39.177811+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4063,7 +4063,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-08T18:48:40.623352+00:00"
+      "checkedAt": "2026-12-09T11:41:55.001969+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4095,7 +4095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T19:00:08.498085+00:00"
+      "checkedAt": "2026-12-09T11:47:13.279830+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4311,7 +4311,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:52:01.487121+00:00"
+      "checkedAt": "2026-12-09T11:45:00.753841+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4343,7 +4343,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T19:01:31.468134+00:00"
+      "checkedAt": "2026-12-09T11:53:39.051826+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4559,7 +4559,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 23,
+          "discovered": 24,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:45:45.937198+00:00"
+      "checkedAt": "2026-12-09T11:41:54.374824+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4711,7 +4711,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:50:11.684314+00:00"
+      "checkedAt": "2026-12-09T11:42:46.621598+00:00"
     },
     "movie:891621": {
       "title": "Wild Horse Nine",
@@ -4743,7 +4743,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T18:52:30.321102+00:00"
+      "checkedAt": "2026-12-09T11:56:28.172799+00:00"
     },
     "movie:1391239": {
       "title": "The Debut",
@@ -4904,6 +4904,70 @@
         }
       },
       "checkedAt": "2026-12-08T19:06:47.184250+00:00"
+    },
+    "movie:1697911": {
+      "title": "Drummer Boy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-09T11:41:31.964847+00:00"
+    },
+    "tv:248830": {
+      "title": "Stick",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-09T11:59:24.322592+00:00"
     }
   }
 }
