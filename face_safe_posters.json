@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-09T02:18:02.372037+00:00",
+  "generatedAt": "2026-12-09T18:31:44.556478+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8965,11 +8965,63 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:250670": {
+      "title": "Maxton Hall – The World Between Us",
+      "layouts": {
+        "top20": {
+          "baseline": "/zuptTf2SR1yQKfmGknY6uSm6oSX.jpg",
+          "posterPath": "/wrHEdaqohl8orrsNxCb3kngaNiH.jpg",
+          "before": 0.162,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zuptTf2SR1yQKfmGknY6uSm6oSX.jpg",
+          "posterPath": "/wrHEdaqohl8orrsNxCb3kngaNiH.jpg",
+          "before": 0.119,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:310818": {
+      "title": "Yunchu's Vengeance",
+      "layouts": {
+        "trending": {
+          "baseline": "/xy7Eu0GWt41a3kQ7vaMqmpFeles.jpg",
+          "posterPath": "/xy7Eu0GWt41a3kQ7vaMqmpFeles.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 7,
-    "text": 743,
+    "text": 740,
     "unknown": 0
   },
   "unresolved": {
@@ -8983,13 +9035,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "movie:1581": {
+      "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8998,8 +9045,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9008,14 +9060,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:291507": {
@@ -9033,19 +9085,29 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1288438": {
-      "title": "Godzilla x Kong: Supernova",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1697911": {
-      "title": "Drummer Boy",
+    "movie:1288438": {
+      "title": "Godzilla x Kong: Supernova",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:336108": {
+      "title": "Grifters",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:310818": {
+      "title": "Yunchu's Vengeance",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:338215": {
+      "title": "The Riot",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1755291": {
@@ -9060,6 +9122,11 @@
     },
     "tv:50042": {
       "title": "Below Deck",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:319800": {
+      "title": "NCIS: New York",
       "status": "unresolved",
       "mode": "excluded"
     },
