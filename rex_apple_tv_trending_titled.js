@@ -59,9 +59,9 @@ var TRAKT_PARAM = {
 var WidgetMetadata = {
   id: "junior.apple.tv.trending.titled",
   title: "Apple TV — Trending + Popular Ultra HQ",
-  description: "Stable 500-title rotation from TMDB Trending and Popular with newly approved artwork first. Daily ranking changes do not remove titles. Same-name entries keep the newest qualifying release. Native 4K, menu-safe titles, and no weak fallback.",
+  description: "Stable 500-title rotation with a small weekly Trending and Popular refresh. Weekly trending arrivals go first; hourly ranks do not change the roster. Same-name entries keep the newest qualifying release. Native 4K, menu-safe titles, and no weak fallback.",
   author: "Junior",
-  version: "1.6.54",
+  version: "1.6.55",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1686,11 +1686,13 @@ function appleRotationPage(rows,now,previous,safe){
     return Date.parse(record&&record.checkedAt||"")||0;
   }
   var admissions=roster.filter(function(key){
-    if(byKey.get(key).retained&&!byKey.get(key).stableAdmission)return false;
-    return priorRoster?!priorRoster.has(key):verifiedAt(key)>APPLE_PRIORITY_LAUNCH;
+    var row=byKey.get(key);
+    if(row.retained&&!row.stableAdmission&&!row.weeklyPriority)return false;
+    return priorRoster?!priorRoster.has(key):!!row.weeklyPriority||verifiedAt(key)>APPLE_PRIORITY_LAUNCH;
   });
   admissions.sort(function(a,b){
-    return (!priorRoster?verifiedAt(b)-verifiedAt(a):0)||
+    return (byKey.get(a).weeklyPriority||Infinity)-(byKey.get(b).weeklyPriority||Infinity)||
+      (!priorRoster?verifiedAt(b)-verifiedAt(a):0)||
       (Number(byKey.get(a).rank)||Infinity)-(Number(byKey.get(b).rank)||Infinity);
   });
   var keepPriority=valid&&Array.isArray(previous.priority)?previous.priority:[];
@@ -1701,11 +1703,19 @@ function appleRotationPage(rows,now,previous,safe){
   // Keep earlier admissions behind the latest arrivals so simultaneous waves
   // can fill following groups, rather than falling back into the shuffle.
   var priority=Array.from(new Set(admissions.concat(keepPriority))).filter(function(key){
-    return byKey.has(key)&&(!byKey.get(key).retained||byKey.get(key).stableAdmission);
+    return byKey.has(key)&&(!byKey.get(key).retained||byKey.get(key).stableAdmission||byKey.get(key).weeklyPriority);
   });
-  if(current.length&&now-at<APPLE_ROTATION_MS){
-    // Record arrivals now but leave the currently visible group alone.
-    return {items:current.map(function(key){return byKey.get(key);}),
+  if(valid&&previous.current.length&&now-at<APPLE_ROTATION_MS){
+    // A weekly promotion must not cut short a group already on screen.
+    // Only finish showing departing posters that still pass the live checks.
+    var finishing=Array.isArray(safe&&safe.retainedRows)?safe.retainedRows:[];
+    var visible=previous.current.map(function(key){
+      if(byKey.has(key))return byKey.get(key);
+      if(APPLE_EXCLUDED_TITLES[key])return null;
+      var row=finishing.find(function(r){return r.mediaType+":"+r.tmdbId===key;});
+      return row?appleTitledItem(row,safe):null;
+    }).filter(Boolean);
+    if(visible.length)return {items:visible,
       state:{current:previous.current,shown:previous.shown,at:at,roster:roster,priority:priority,cycleSeed:cycleSeed}};
   }
   var shown=new Set(valid?previous.shown:[]);
@@ -2386,11 +2396,10 @@ var APPLE_STABLE_ROSTER_SEED=[
   ["tv:6480","House Hunters",""],
   ["tv:133908","SkyMed","2022-07-10"]
 ];
-async function appleActiveTopShelfRows(rankedRows,safe){
+async function appleTopShelfEligible(safe){
   var seedKeys=new Set(APPLE_STABLE_ROSTER_SEED.map(function(entry){return entry[0];}));
-  var retained=new Map(),ranks=new Map();
+  var retained=new Map();
   (safe.retainedRows||[]).forEach(function(row){retained.set(row.mediaType+":"+row.tmdbId,row);});
-  (rankedRows||[]).forEach(function(row){ranks.set(row.mediaType+":"+row.tmdbId,row);});
   // Catalog keys are append-ordered by the publisher. Rescans update in place.
   // Newly approved artwork can earn a slot, but chart runs cannot evict a title.
   var incoming=Array.from(retained.entries()).filter(function(entry){return !seedKeys.has(entry[0]);})
@@ -2400,9 +2409,43 @@ async function appleActiveTopShelfRows(rankedRows,safe){
     if(!row)return null;
     return Object.assign({},row,{title:entry[1],releaseDate:entry[2]||row.releaseDate});
   }).filter(Boolean);
-  var eligible=await appleNewestTitles(appleHQBackfill(incoming.concat(baseline),safe));
-  return eligible.slice(0,APPLE_ACTIVE_TITLE_CAP).map(function(row){
-    var rank=ranks.get(row.mediaType+":"+row.tmdbId);
+  return appleNewestTitles(appleHQBackfill(baseline.concat(incoming),safe));
+}
+function appleWeeklyManifest(data){
+  if(!data||data.schemaVersion!==1||!/^\d{4}-\d{2}-\d{2}$/.test(data.weekOf||"")||
+      !Array.isArray(data.roster)||data.roster.length!==APPLE_ACTIVE_TITLE_CAP||
+      new Set(data.roster).size!==APPLE_ACTIVE_TITLE_CAP||
+      !data.roster.every(function(key){return /^(movie|tv):[1-9]\d*$/.test(key);})||
+      !Array.isArray(data.priority)||data.priority.length>12||
+      new Set(data.priority).size!==data.priority.length||
+      !data.priority.every(function(key){return data.roster.indexOf(key)!==-1;}))return null;
+  return data;
+}
+async function appleFetchWeeklyRoster(){
+  var key="apple-weekly-roster-v1",cached=appleWeeklyManifest(startupCacheRead(key,300));
+  if(cached)return cached;
+  var prior=appleWeeklyManifest(startupCacheRead(key,Infinity));
+  try{
+    var data=appleWeeklyManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_weekly_roster.json",{headers:{Accept:"application/json"}})));
+    if(data&&(!prior||data.weekOf>=prior.weekOf)){startupCacheWrite(key,data);return data;}
+  }catch(e){}
+  return prior;
+}
+async function appleActiveTopShelfRows(rankedRows,safe,weekly){
+  var eligible=await appleTopShelfEligible(safe), use=appleWeeklyManifest(weekly);
+  var byKey=new Map(),ranks=new Map(),priority=new Map(),chosen=new Set();
+  function key(row){return row.mediaType+":"+row.tmdbId;}
+  eligible.forEach(function(row){byKey.set(key(row),row);});
+  (rankedRows||[]).forEach(function(row){ranks.set(key(row),row);});
+  if(use)use.priority.forEach(function(k,i){priority.set(k,i+1);});
+  var selected=[];
+  (use?use.roster:[]).concat(eligible.map(key)).some(function(k){
+    if(byKey.has(k)&&!chosen.has(k)){chosen.add(k);selected.push(byKey.get(k));}
+    return selected.length===APPLE_ACTIVE_TITLE_CAP;
+  });
+  return selected.map(function(row){
+    var k=key(row),rank=ranks.get(k);
+    if(priority.has(k))row=Object.assign({},row,{weeklyPriority:priority.get(k)});
     if(!rank)return row;
     // Live charts are useful metadata and can prioritize an admission onscreen.
     return Object.assign({},row,{retained:false,rank:rank.rank,position:rank.position,
@@ -2410,11 +2453,11 @@ async function appleActiveTopShelfRows(rankedRows,safe){
   });
 }
 async function loadAppleTVTrending(params){
-  var sources=await Promise.all([appleFetchMenuSafe(),appleFetchRankings()]);
+  var sources=await Promise.all([appleFetchMenuSafe(),appleFetchRankings(),appleFetchWeeklyRoster()]);
   var safe=sources[0],rankings=sources[1];
   // Charts supply context; the stable roster and verified catalog decide membership.
   var raw=rankings.length?rankings:safe.chartRows;
-  var rows=await appleActiveTopShelfRows(raw,safe);
+  var rows=await appleActiveTopShelfRows(raw,safe,sources[2]);
   // Fail closed: only current Ultra HQ records, never older catalogs.
   var key="top-shelf-ultra-combined-v7-no-repeat";
   var stored=startupCacheRead(key,Infinity);
