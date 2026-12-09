@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-08T16:34:29.822157+00:00",
+  "generatedAt": "2026-12-09T02:18:02.372037+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8913,11 +8913,63 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1697911": {
+      "title": "Drummer Boy",
+      "layouts": {
+        "trending": {
+          "baseline": "/gKvAXupChkftLy5YJodD4z9b3NR.jpg",
+          "posterPath": "/nGzcnCtOq80QCWgHjz0ZuLkSuVT.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1684,
+          "height": 2528,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:251941": {
+      "title": "St. Denis Medical",
+      "layouts": {
+        "top20": {
+          "baseline": "/y4FrIADn5trAJ5pF9BXcTvfxFDz.jpg",
+          "posterPath": "/2yiR98xYlW7o52dIkGSGH3qeZN7.jpg",
+          "before": 0.0,
+          "after": 0.037,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/y4FrIADn5trAJ5pF9BXcTvfxFDz.jpg",
+          "posterPath": "/2yiR98xYlW7o52dIkGSGH3qeZN7.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 721,
+    "clear": 7,
+    "text": 743,
     "unknown": 0
   },
   "unresolved": {
@@ -8938,6 +8990,11 @@
     },
     "movie:13382": {
       "title": "Rudolph the Red-Nosed Reindeer",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:9563": {
+      "title": "Any Given Sunday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -8976,23 +9033,38 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:231620": {
-      "title": "Natural High",
+    "movie:1288438": {
+      "title": "Godzilla x Kong: Supernova",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1611767": {
-      "title": "Clashing Through the Snow",
+    "movie:1401586": {
+      "title": "Sonic the Hedgehog 4",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1697911": {
+      "title": "Drummer Boy",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1755291": {
+      "title": "NAZA",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:50042": {
+      "title": "Below Deck",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
       "title": "Mercy",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:1171145": {
-      "title": "Crime 101",
       "status": "partial",
       "mode": "excluded"
     },
