@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Stable 500-title rotation with a small weekly Trending and Popular refresh. Weekly trending arrivals go first; hourly ranks do not change the roster. Same-name entries keep the newest qualifying release. Native 4K, menu-safe titles, and no weak fallback.",
   author: "Junior",
-  version: "1.6.55",
+  version: "1.6.56",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -2452,6 +2452,29 @@ async function appleActiveTopShelfRows(rankedRows,safe,weekly){
       sourceChart:rank.sourceChart,sourceChartRank:rank.sourceChartRank});
   });
 }
+// Rex can run the widget in separate contexts. Keep a second copy of the
+// cursor so a stale or unavailable widget-local store does not replay groups.
+var APPLE_ROTATION_SHARED_NAMESPACE="junior.apple.tv.trending.titled.rotation";
+function appleRotationSharedRead(key){
+  try{
+    if(!Widget.sharedCache||typeof Widget.sharedCache.get!=="function")return null;
+    var raw=Widget.sharedCache.get(APPLE_ROTATION_SHARED_NAMESPACE,key);
+    return typeof raw==="string"?JSON.parse(raw):raw;
+  }catch(e){return null;}
+}
+function appleRotationSharedWrite(key,state){
+  try{
+    if(Widget.sharedCache&&typeof Widget.sharedCache.set==="function")
+      Widget.sharedCache.set(APPLE_ROTATION_SHARED_NAMESPACE,key,JSON.stringify(state));
+  }catch(e){}
+}
+function appleNewestRotationState(now,states){
+  return states.reduce(function(best,state){
+    if(!state||!Array.isArray(state.shown)||!Array.isArray(state.current)||
+      !Number.isFinite(state.at)||state.at>now)return best;
+    return !best||state.at>best.at?state:best;
+  },null);
+}
 async function loadAppleTVTrending(params){
   var sources=await Promise.all([appleFetchMenuSafe(),appleFetchRankings(),appleFetchWeeklyRoster()]);
   var safe=sources[0],rankings=sources[1];
@@ -2460,11 +2483,13 @@ async function loadAppleTVTrending(params){
   var rows=await appleActiveTopShelfRows(raw,safe,sources[2]);
   // Fail closed: only current Ultra HQ records, never older catalogs.
   var key="top-shelf-ultra-combined-v7-no-repeat";
-  var stored=startupCacheRead(key,Infinity);
-  var previous=stored||appleRotationMemory;
-  var next=appleRotationPage(rows,Date.now(),previous,safe);
+  var now=Date.now();
+  var previous=appleNewestRotationState(now,[appleRotationSharedRead(key),
+    appleRotationMemory,startupCacheRead(key,Infinity)]);
+  var next=appleRotationPage(rows,now,previous,safe);
   if(next.state){
     appleRotationMemory=next.state;
+    appleRotationSharedWrite(key,next.state);
     startupCacheWrite(key,next.state);
   }
   return appleEnrichGroup(next.items);
