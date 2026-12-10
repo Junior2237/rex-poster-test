@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:59:24.323158+00:00",
+  "generatedAt": "2026-12-10T03:39:46.850459+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:50:40.256204+00:00"
+      "checkedAt": "2026-12-10T03:29:45.435055+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:54:17.720857+00:00"
+      "checkedAt": "2026-12-10T03:36:07.908777+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 82,
+          "discovered": 85,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:44:53.395638+00:00"
+      "checkedAt": "2026-12-10T03:24:06.735717+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:50:03.152249+00:00"
+      "checkedAt": "2026-12-10T03:28:47.174560+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:46:04.010172+00:00"
+      "checkedAt": "2026-12-10T03:28:30.057970+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 42,
+          "discovered": 43,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T02:33:27.008888+00:00"
+      "checkedAt": "2026-12-10T03:32:58.780662+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:59:15.001200+00:00"
+      "checkedAt": "2026-12-10T03:35:01.201205+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:55:01.211784+00:00"
+      "checkedAt": "2026-12-10T03:39:46.670801+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -3439,7 +3439,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:53:29.752818+00:00"
+      "checkedAt": "2026-12-10T03:38:48.176783+00:00"
     },
     "tv:130853": {
       "title": "Bad Monkey",
@@ -3991,7 +3991,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-09T11:49:39.177811+00:00"
+      "checkedAt": "2026-12-10T03:35:22.807835+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4063,7 +4063,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-09T11:41:55.001969+00:00"
+      "checkedAt": "2026-12-10T03:28:43.800781+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4095,7 +4095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:47:13.279830+00:00"
+      "checkedAt": "2026-12-10T03:28:43.315781+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4311,7 +4311,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:45:00.753841+00:00"
+      "checkedAt": "2026-12-10T03:38:06.165784+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4343,7 +4343,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:53:39.051826+00:00"
+      "checkedAt": "2026-12-10T03:39:23.448911+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:41:54.374824+00:00"
+      "checkedAt": "2026-12-10T03:20:44.481790+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4711,17 +4711,33 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:42:46.621598+00:00"
+      "checkedAt": "2026-12-10T03:21:05.523780+00:00"
     },
     "movie:891621": {
       "title": "Wild Horse Nine",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/uZeExKw0PWC4rubLQabBEPP9i3F.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1788,
+        "detail": 750.93
+      },
+      "native": {
+        "path": "/uZeExKw0PWC4rubLQabBEPP9i3F.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1788,
+        "detail": 750.93
+      },
       "providers": {
         "tmdb": {
           "discovered": 41,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -4743,7 +4759,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:56:28.172799+00:00"
+      "checkedAt": "2026-12-10T03:39:46.850056+00:00"
     },
     "movie:1391239": {
       "title": "The Debut",
@@ -4911,7 +4927,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 13,
+          "discovered": 14,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4935,7 +4951,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:41:31.964847+00:00"
+      "checkedAt": "2026-12-10T03:24:12.615770+00:00"
     },
     "tv:248830": {
       "title": "Stick",
@@ -4967,7 +4983,71 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-09T11:59:24.322592+00:00"
+      "checkedAt": "2026-12-10T03:35:27.533762+00:00"
+    },
+    "tv:250670": {
+      "title": "Maxton Hall – The World Between Us",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 27,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-10T03:23:23.919794+00:00"
+    },
+    "tv:310818": {
+      "title": "Yunchu's Vengeance",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-10T03:23:42.354778+00:00"
     }
   }
 }
