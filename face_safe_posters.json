@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-09T18:31:44.556478+00:00",
+  "generatedAt": "2026-12-10T09:13:40.184894+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -8930,6 +8930,20 @@
           "width": 1684,
           "height": 2528,
           "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/cAB3NXuUNvp9CGu3RUHoqHfQ4XE.jpg",
+          "posterPath": "/bjBZkrdC9JllXFosowpBXPFhNK1.jpg",
+          "before": 0.696,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1918,
+          "height": 2880,
+          "selection": "alternate"
         }
       }
     },
@@ -9017,11 +9031,195 @@
           "selection": "confirmed"
         }
       }
+    },
+    "movie:400928": {
+      "title": "Gifted",
+      "layouts": {
+        "top20": {
+          "baseline": "/wHyrEoiAjFQ6HigTSgoI20CrlTc.jpg",
+          "posterPath": "/imBrzE1mbRvZz9nejpkVl7MZvXb.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1708,
+          "height": 2562,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wHyrEoiAjFQ6HigTSgoI20CrlTc.jpg",
+          "posterPath": "/imBrzE1mbRvZz9nejpkVl7MZvXb.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1708,
+          "height": 2562,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:338215": {
+      "title": "The Riot",
+      "layouts": {
+        "trending": {
+          "baseline": "/diFZCpH4Ij85KxtB8ZBAQKSs44Y.jpg",
+          "posterPath": "/6KhLqiuSkSIiEjIheFRIz8ZatW5.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1401586": {
+      "title": "Sonic the Hedgehog 4",
+      "layouts": {
+        "top20": {
+          "baseline": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+          "posterPath": "/Ur5xu9rKQMe3yB8a88JbY7fkwz.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+          "posterPath": "/Ur5xu9rKQMe3yB8a88JbY7fkwz.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1248832": {
+      "title": "Digger",
+      "layouts": {
+        "top20": {
+          "baseline": "/uURPvPPuFwb2Rjy5NgTFQjHlwaP.jpg",
+          "posterPath": "/4P4RqdRM9LcmBThUrdhx058FidV.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/uURPvPPuFwb2Rjy5NgTFQjHlwaP.jpg",
+          "posterPath": "/4P4RqdRM9LcmBThUrdhx058FidV.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:330613": {
+      "title": "The Rules",
+      "layouts": {
+        "top20": {
+          "baseline": "/3A1aX9lYyoCznWiVsqQYPOueW5T.jpg",
+          "posterPath": "/mdIjV1WmyX7NCOABEnqCMj7a0AN.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/3A1aX9lYyoCznWiVsqQYPOueW5T.jpg",
+          "posterPath": "/mdIjV1WmyX7NCOABEnqCMj7a0AN.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:986056": {
+      "title": "Thunderbolts*",
+      "layouts": {
+        "top20": {
+          "baseline": "/rjubchd3QdoDOZ6zrghHjNB1Rqh.jpg",
+          "posterPath": "/32a06ZadpNjpV36HnnisSQ6rYse.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/rjubchd3QdoDOZ6zrghHjNB1Rqh.jpg",
+          "posterPath": "/32a06ZadpNjpV36HnnisSQ6rYse.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 740,
+    "clear": 13,
+    "text": 816,
     "unknown": 0
   },
   "unresolved": {
@@ -9040,13 +9238,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:9563": {
-      "title": "Any Given Sunday",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "movie:1075335": {
+      "title": "Little Bone Lodge",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:9563": {
+      "title": "Any Given Sunday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9075,9 +9278,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:308762": {
-      "title": "Crime in Progress",
-      "status": "unresolved",
+    "tv:338215": {
+      "title": "The Riot",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:213375": {
@@ -9085,13 +9288,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1401586": {
-      "title": "Sonic the Hedgehog 4",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1288438": {
-      "title": "Godzilla x Kong: Supernova",
+    "tv:339503": {
+      "title": "The Circle",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9105,8 +9303,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:338215": {
-      "title": "The Riot",
+    "movie:1288438": {
+      "title": "Godzilla x Kong: Supernova",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9115,14 +9313,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:50042": {
-      "title": "Below Deck",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:319800": {
