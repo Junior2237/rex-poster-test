@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-11-30T13:52:13.782894+00:00",
+  "generatedAt": "2026-12-11T01:14:18.728352+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2333,6 +2333,168 @@
         }
       },
       "checkedAt": "2026-11-30T13:52:13.780248+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1286656": {
+      "title": "I Play Rocky",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 27,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:11:14.252024+00:00",
+      "qualityVersion": 3
+    },
+    "tv:224377": {
+      "title": "Harry Potter",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 29,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:13:30.528973+00:00",
+      "qualityVersion": 3
+    },
+    "tv:295778": {
+      "title": "Scrubs",
+      "best": {
+        "path": "/mwe60CnDsHEdSYChLuEXlmTs6Wz.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6499,
+        "detail": 781.11
+      },
+      "native": {
+        "path": "/mwe60CnDsHEdSYChLuEXlmTs6Wz.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6499,
+        "detail": 781.11
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:14:06.923358+00:00",
+      "qualityVersion": 3
+    },
+    "tv:107113": {
+      "title": "Only Murders in the Building",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 55,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 13,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 30,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:14:18.529687+00:00",
       "qualityVersion": 3
     }
   }
