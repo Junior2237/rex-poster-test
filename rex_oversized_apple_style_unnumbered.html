@@ -8,7 +8,6 @@
 <title>Rex Editorial — Consistent Artwork</title>
 <style>
 *{box-sizing:border-box}
-html{--rail-scale:1}
 html,body{
 margin:0;padding:0;width:100%;height:100%;
 background:transparent;color:#fff;
@@ -70,7 +69,7 @@ display:block;flex:1;min-width:0;
 font-size:22px;font-weight:500;line-height:1.28;
 color:#fff;opacity:.62;
 text-shadow:0 1px 3px rgba(0,0,0,.5);
-white-space:normal;overflow-wrap:break-word
+white-space:normal;overflow-wrap:normal;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden
 }
 .open{
 position:absolute;inset:0;z-index:3;
@@ -95,17 +94,6 @@ position:absolute;z-index:2;
 left:26px;right:26px;bottom:25px;
 font-size:18px
 }
-/* Preserve the 700 x 560 design proportions in the actual host viewport. */
-.card,.open{border-radius:calc(26px * var(--rail-scale))}
-.details,.status{left:calc(26px * var(--rail-scale));right:calc(26px * var(--rail-scale));bottom:calc(25px * var(--rail-scale))}
-.brand{height:calc(90px * var(--rail-scale));margin-bottom:calc(10px * var(--rail-scale))}
-.logo{width:calc(370px * var(--rail-scale));height:100%}
-.title{font-size:calc(36px * var(--rail-scale))}
-.meta{gap:calc(10px * var(--rail-scale))}
-.platform-logo{max-width:calc(52px * var(--rail-scale));height:calc(22px * var(--rail-scale))}
-.meta-text{font-size:calc(22px * var(--rail-scale));overflow-wrap:normal;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.status{font-size:calc(18px * var(--rail-scale))}
-.card:focus-within::after,.card.focused::after{inset:calc(4px * var(--rail-scale));border-width:calc(5px * var(--rail-scale));border-radius:calc(22px * var(--rail-scale))}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -127,9 +115,8 @@ id="platformLogo" alt="" hidden>
 <span class="status" id="status">
 Waiting for titles
 </span>
-<a class="open" id="open" href="#"
-role="button" tabindex="0"
-aria-label="Open title"></a>
+<button class="open" id="open" type="button"
+tabindex="0" aria-label="Open title"></button>
 </div>
 <script>
 (function(){
@@ -674,19 +661,23 @@ add(values,genres[i]);
 return values.join(' \u00b7 ');
 }
 function updateLayout(){
-var root=document.documentElement,card=el('card');
-var layout=(api&&api.layout)||{};
-var width=card.clientWidth||root.clientWidth||Number(layout.width)||560;
-var height=card.clientHeight||root.clientHeight||Number(layout.height)||700;
-var scale=Math.max(.05,Math.min(width/560,height/700));
-root.style.setProperty('--rail-scale',String(scale));
+var layout=api.layout||{},card=el('card');
+var width=Number(layout.width)||document.documentElement.clientWidth||560;
+var height=Number(layout.height)||document.documentElement.clientHeight||700;
+var scale=Math.min(width/560,height/700,1);
+if(!Number.isFinite(scale)||scale<=0)scale=1;
+function px(n){return Math.round(n*scale)+'px';}
+card.style.height='100%';
+var details=el('details').style;
+details.left=details.right=px(26);details.bottom=px(25);
+var brand=el('details').firstElementChild.style;
+brand.height=px(90);brand.marginBottom=px(10);
+el('logo').style.width=px(370);el('logo').style.height=px(90);
+el('title').style.fontSize=px(36);
+el('meta').style.gap=px(10);
+el('platformLogo').style.maxWidth=px(52);el('platformLogo').style.height=px(22);
+el('metaText').style.fontSize=px(22);
 }
-window.addEventListener('resize',updateLayout);
-if(typeof ResizeObserver==='function'){
-var railResizeObserver=new ResizeObserver(updateLayout);
-railResizeObserver.observe(el('card'));
-}
-updateLayout();
 function render(){
 var snapshot=api.content;
 /* Ignore initial unavailable metadata. */
