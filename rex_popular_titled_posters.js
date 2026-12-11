@@ -58,9 +58,10 @@ var TRAKT_PARAM = {
 };
 
 var WidgetMetadata = {
- id:"junior.trakt.popular.native.titled", title:"TMDB — Popular (Titled Posters)", author:"Junior", version:"1.0.0", requiredVersion:"0.0.1",
- description:"Native oversized rows: original Popular chart selection and order, English portrait artwork with embedded title preferred.",
+ id:"junior.trakt.popular.native.titled", title:"TMDB — Trending & Popular (Titled Posters)", author:"Junior", version:"1.1.0", requiredVersion:"0.0.1",
+ description:"Native oversized rows: original Trending and Popular chart selection and order, English portrait artwork with embedded title preferred.",
  modules:[
+ {id:"combined-trending-titled",title:"Trending Movies + TV Shows — Titled Posters",functionName:"loadCombinedTrendingTitled",cacheDuration:CACHE_SECONDS,params:[TRAKT_PARAM]},
  {id:"popular-shows-titled",title:"Popular Series — Titled Posters",functionName:"loadPopularShowsTitled",cacheDuration:CACHE_SECONDS,params:[TRAKT_PARAM]},
  {id:"popular-movies-titled",title:"Popular Movies — Titled Posters",functionName:"loadPopularMoviesTitled",cacheDuration:CACHE_SECONDS,params:[TRAKT_PARAM]}
  ]
@@ -1445,3 +1446,16 @@ async function loadTitledPopular(mediaType,params){
 }
 async function loadPopularMoviesTitled(params){return loadTitledPopular("movie",params);}
 async function loadPopularShowsTitled(params){return loadTitledPopular("tv",params);}
+
+async function loadCombinedTrendingTitled(params){
+ var source=await loadCombinedTrending(params),results=[];
+ for(var start=0;start<source.length;start+=BATCH_SIZE){
+  var batch=await Promise.all(source.slice(start,start+BATCH_SIZE).map(function(item){
+   if(item.mediaType!=="movie"&&item.mediaType!=="tv")return null;
+   return resolveTitledPoster(item,item.mediaType);
+  }));
+  results=results.concat(batch.filter(Boolean));
+ }
+ if(!results.length)throw new Error("No eligible English titled-poster candidates found for trending.");
+ return results;
+}
