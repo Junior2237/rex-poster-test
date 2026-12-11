@@ -6,12 +6,12 @@ var WidgetMetadata={
   id:"junior.apple.tv.today.trending.4k",
   title:"Apple TV — Today's Trending in 4K",
   description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.0.0",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-4k",title:"Today's Trending — Apple TV 4K",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
-var STARTUP_CACHE_PREFIX="rex-apple-tv-today-trending-v1:";
-var APPLE_ROTATION_SHARED_NAMESPACE="junior.apple.tv.today.trending.4k.rotation";
+var STARTUP_CACHE_PREFIX="rex-apple-tv-today-trending-v2:";
+var APPLE_ROTATION_SHARED_NAMESPACE="junior.apple.tv.today.trending.4k.rotation.v2";
 
 
 var APPLE_MIN_WIDTH=3840,APPLE_MIN_HEIGHT=2160,APPLE_MIN_DETAIL=750;
@@ -296,7 +296,7 @@ function appleNewestRotationState(now,states){
 }
 
 var TODAY_SOURCE="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/";
-var TODAY_RANK_LIMIT=200;
+var TODAY_RANK_LIMIT=22;
 var TODAY_GROUP_SIZE=8;
 var TODAY_ROTATION_MS=30000;
 var todayMemory=null;
@@ -307,84 +307,39 @@ function todayLocalDate(value){
   parts.forEach(function(p){out[p.type]=p.value;});
   return out.year+"-"+out.month+"-"+out.day;
 }
-function todayChart(data,now){
-  var generated=Date.parse(data&&data.generatedAt);
-  if(!data||data.schemaVersion!==1||data.chart!=="tmdb/combined-trending-popular"||
-     !Number.isFinite(generated)||generated>now+60000||todayLocalDate(generated)!==todayLocalDate(now)||
-     !Array.isArray(data.chartRows)||!data.chartCounts||
-     !Number(data.chartCounts["trending-movies"])||!Number(data.chartCounts["trending-tv"]))return null;
-  var rows=[],seen=new Set(),chartCounts={movie:0,tv:0};
-  data.chartRows.forEach(function(row){
-    if(!row)return;
-    var kind=row.chart==="trending-movies"?"movie":row.chart==="trending-tv"?"tv":"";
-    var rank=Number(row.chartRank),id=positiveId(row.id),key=kind+":"+id;
-    if(!kind||kind!==row.media_type||!id||!Number.isInteger(rank)||rank<1||rank>TODAY_RANK_LIMIT||seen.has(key))return;
-    seen.add(key);
-    chartCounts[kind]++;
-    rows.push({id:id,tmdbId:id,type:"tmdb",mediaType:kind,title:row.title||"Untitled",
-      releaseDate:nativeReleaseDate(row.release_date),sourceChart:row.chart,sourceChartRank:rank,rank:rank,position:rank});
-  });
-  if(!chartCounts.movie||!chartCounts.tv)return null;
-  rows.sort(function(a,b){return a.rank-b.rank||(a.mediaType===b.mediaType?0:a.mediaType==="movie"?-1:1);});
-  return {generatedAt:data.generatedAt,rows:rows};
-}
-
-// Prefer TMDB's live, separate day charts. The published combined snapshot
-// is a same-day fallback only: its cross-chart dedup can omit some overlaps.
 async function todayLiveChart(now){
-  var all=await Promise.all(["movie","tv"].map(async function(kind){
-    var chart=kind==="movie"?"trending-movies":"trending-tv";
-    async function page(n){
-      var data=unwrap(await Widget.tmdb.get("trending/"+kind+"/day",{params:{language:"en-US",page:n}}));
-      if(!data||!Array.isArray(data.results)||Number(data.page)!==n)throw Error("Invalid daily chart page");
-      return data;
+  var rows=[],seen=new Set();
+  // Use the combined TMDB daily chart in its own order. Limit the source
+  // before applying the stricter Home Screen artwork rules.
+  for(var page=1;page<=2&&rows.length<TODAY_RANK_LIMIT;page++){
+    var data=unwrap(await Widget.tmdb.get("trending/all/day",{params:{language:"en-US",page:page}}));
+    var list=Array.isArray(data)?data:data&&data.results;
+    if(!Array.isArray(list)||(!list.length&&page===1))throw Error("Invalid combined daily Trending response");
+    for(var i=0;i<list.length&&rows.length<TODAY_RANK_LIMIT;i++){
+      var row=list[i],kind=row&&row.media_type,id=positiveId(row&&row.id),key=kind+":"+id;
+      if((kind!=="movie"&&kind!=="tv")||!id||seen.has(key))continue;
+      seen.add(key);
+      var rank=rows.length+1;
+      rows.push({id:id,tmdbId:id,type:"tmdb",mediaType:kind,title:(row.title||row.name||"Untitled"),
+        releaseDate:nativeReleaseDate(row.release_date||row.first_air_date),sourceChart:"trending-all-day",
+        sourceChartRank:rank,rank:rank,position:rank});
     }
-    var first=await page(1),rows=[],seen=new Set();
-    if(!first.results.length)throw Error("Empty daily chart");
-    function collect(data){
-      data.results.forEach(function(row){
-        var id=positiveId(row&&row.id);
-        if(!id||seen.has(id)||rows.length>=TODAY_RANK_LIMIT)return;
-        seen.add(id);
-        rows.push({id:id,media_type:kind,title:row.title||row.name,
-          release_date:row.release_date||row.first_air_date,chart:chart,chartRank:rows.length+1});
-      });
-    }
-    collect(first);
-    var last=Math.min(10,Math.max(1,Number(first.total_pages)||1));
-    for(var start=2;start<=last;start+=3){
-      var batch=[];
-      for(var n=start;n<=last&&n<start+3;n++)batch.push(page(n));
-      (await Promise.all(batch)).forEach(collect);
-    }
-    return rows;
-  }));
-  return todayChart({schemaVersion:1,chart:"tmdb/combined-trending-popular",
-    generatedAt:new Date(now).toISOString(),chartRows:all[0].concat(all[1]),
-    chartCounts:{"trending-movies":all[0].length,"trending-tv":all[1].length}},now);
+    if(!list.length||Number(data&&data.total_pages)===page)break;
+  }
+  return rows.length?{generatedAt:new Date(now).toISOString(),rows:rows}:null;
 }
 
 async function todayFetchChart(now){
-  var key="daily-chart",cached=startupCacheRead(key,Infinity);
-  function isToday(x){
-    var at=Date.parse(x&&x.generatedAt);
-    return Array.isArray(x&&x.rows)&&Number.isFinite(at)&&at<=now+60000&&todayLocalDate(at)===todayLocalDate(now);
-  }
-  if(isToday(cached)&&startupCacheRead(key,cached.live?1800:300))return cached;
+  var key="combined-live-daily-chart",cached=startupCacheRead(key,Infinity);
+  var at=Date.parse(cached&&cached.generatedAt);
+  var sameDay=Array.isArray(cached&&cached.rows)&&Number.isFinite(at)&&at<=now&&todayLocalDate(at)===todayLocalDate(now);
+  if(sameDay&&now-at<300000)return cached;
   try{
     var live=await todayLiveChart(now);
-    if(live){live.live=true;startupCacheWrite(key,live);return live;}
+    if(live){startupCacheWrite(key,live);return live;}
   }catch(e){}
-  if(isToday(cached)&&cached.live)return cached;
-  try{
-    var data=unwrap(await Widget.http.get(TODAY_SOURCE+"apple_tv_combined_rankings.json",{headers:{Accept:"application/json"}}));
-    var chart=todayChart(data,now);
-    if(chart&&(!isToday(cached)||Date.parse(chart.generatedAt)>=Date.parse(cached.generatedAt))){
-      startupCacheWrite(key,chart);
-      return chart;
-    }
-  }catch(e){}
-  return isToday(cached)?cached:null;
+  // A previous day or a separately ranked/Popular list is not a substitute.
+  return sameDay?cached:null;
 }
 
 async function todayFetchArtwork(){
