@@ -6,7 +6,7 @@ var WidgetMetadata={
   id:"junior.apple.tv.today.trending.4k",
   title:"Apple TV — Today's Trending in 4K",
   description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.0.2",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-4k",title:"Today's Trending — Apple TV 4K",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
@@ -122,9 +122,20 @@ function appleStrictSelection(record){
   return {best:best||native,native:native};
 }
 
+// Daily widget only: the original 4K files passed the same detail/date checks.
+ // Explicit visual evidence handles logos that OCR could not transcribe.
+var TODAY_REVIEWED_ART={"movie:1437511":{"path":"/9n56IMl989VFUCzdJHGE7oIn3Qi.jpg","provider":"tmdb","width":3840,"height":2160,"titleCheck":"ocr-title","titlePolicy":2,"titleEvidence":{"method":"visual-review","reviewed":true,"title":"How to Rob a Bank","source":"daily-top-shelf-visual-review-2026-12-11"},"menuSafe":true,"safeZone":[0.06,0.08,0.94,0.64],"qualityVersion":5,"dateCheck":1,"score":7.1585,"detail":1542.2,"fineDetail":3.4229,"detailCoverage":0.7647},"movie:1300968":{"path":"/oKqG3NkrUQ5nxBvidBasqt0eVce.jpg","provider":"tmdb","width":3840,"height":2160,"titleCheck":"ocr-title","titlePolicy":2,"titleEvidence":{"method":"visual-review","reviewed":true,"title":"The Hunger Games: Sunrise on the Reaping","source":"daily-top-shelf-visual-review-2026-12-11"},"menuSafe":true,"safeZone":[0.06,0.08,0.94,0.64],"qualityVersion":5,"dateCheck":1,"score":7.8091,"detail":1243.04,"fineDetail":4.1481,"detailCoverage":0.8636}};
+Object.keys(TODAY_REVIEWED_ART).forEach(function(key){
+  var art=TODAY_REVIEWED_ART[key];
+  APPLE_VISUAL_PILOT[art.path]=art.titleEvidence.title;
+});
 function appleTitledItem(item,registry){
   var key=item.mediaType+":"+item.tmdbId;
   var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
+  if(!choice&&TODAY_REVIEWED_ART[key]){
+    var reviewed=TODAY_REVIEWED_ART[key];
+    choice=appleStrictSelection({best:reviewed,native:reviewed});
+  }
   if(!choice)return null;
   var chosen=choice.best,nativePath=choice.native.path,url=tmdbUrl(chosen.path);
   var out=Object.assign({},item);
