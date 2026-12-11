@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-10T09:13:40.184894+00:00",
+  "generatedAt": "2026-12-11T06:19:49.775304+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9215,11 +9215,346 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:957": {
+      "title": "Spaceballs",
+      "layouts": {
+        "top20": {
+          "baseline": "/kNbaxEsnCyWBTfANVPHayujBsxp.jpg",
+          "posterPath": "/jMZLHStvOKZNQi8uzc5HesWUr5F.jpg",
+          "before": 0.0,
+          "after": 0.016,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1426,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/kNbaxEsnCyWBTfANVPHayujBsxp.jpg",
+          "posterPath": "/jMZLHStvOKZNQi8uzc5HesWUr5F.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1426,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:840430": {
+      "title": "The Holdovers",
+      "layouts": {
+        "trending": {
+          "baseline": "/tEOv8xzRs5vK4q0y7Xf3FeifBCj.jpg",
+          "posterPath": "/fje1uLfkYPkER267V10kOcGfsrz.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1585": {
+      "title": "It's a Wonderful Life",
+      "layouts": {
+        "top20": {
+          "baseline": "/mV3VcmMJN6Zwahj42dy9WwPUyRI.jpg",
+          "posterPath": "/pZp6ofEYZTz2cQ2bp9EYJG3e0Lk.jpg",
+          "before": 0.024,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/mV3VcmMJN6Zwahj42dy9WwPUyRI.jpg",
+          "posterPath": "/pZp6ofEYZTz2cQ2bp9EYJG3e0Lk.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1625106": {
+      "title": "Permafrost",
+      "layouts": {
+        "top20": {
+          "baseline": "/k1fRhxm3rXUp89S6ehgwbpc6ZdJ.jpg",
+          "posterPath": "/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1699,
+          "height": 2551,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/k1fRhxm3rXUp89S6ehgwbpc6ZdJ.jpg",
+          "posterPath": "/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1699,
+          "height": 2551,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1458319": {
+      "title": "How to Train Your Dragon 2",
+      "layouts": {
+        "top20": {
+          "baseline": "/zTLU9mjTNcehX1fUN9O7vvbVVpV.jpg",
+          "posterPath": "/x1BLhSJTcqzMyDaYwcALclR3a4n.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zTLU9mjTNcehX1fUN9O7vvbVVpV.jpg",
+          "posterPath": "/x1BLhSJTcqzMyDaYwcALclR3a4n.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:331480": {
+      "title": "Who the Hell Is Hamish?",
+      "layouts": {
+        "trending": {
+          "baseline": "/qpaswfhriJDvdfEAVhuZpwd4oE0.jpg",
+          "posterPath": "/qpaswfhriJDvdfEAVhuZpwd4oE0.jpg",
+          "before": 0.022,
+          "after": 0.022,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1306322": {
+      "title": "Spaceballs: The New One",
+      "layouts": {
+        "top20": {
+          "baseline": "/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
+          "posterPath": "/vreBepIT7epKjSoisowAkKygObO.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
+          "posterPath": "/vreBepIT7epKjSoisowAkKygObO.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:617126": {
+      "title": "The Fantastic 4: First Steps",
+      "layouts": {
+        "top20": {
+          "baseline": "/fWMxLc0OP8JmcDq9DB54nlLgSxi.jpg",
+          "posterPath": "/gobLFSe4gKxmdcCB7xL2hBXT5Dw.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/fWMxLc0OP8JmcDq9DB54nlLgSxi.jpg",
+          "posterPath": "/gobLFSe4gKxmdcCB7xL2hBXT5Dw.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:44006": {
+      "title": "Chicago Fire",
+      "layouts": {
+        "top20": {
+          "baseline": "/ys9XeYHbZBWguhYwDy1Z6OPQss7.jpg",
+          "posterPath": "/o0wz7ILyE9i6VENsOgwb0GvyIAo.jpg",
+          "before": 0.654,
+          "after": 0.008,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ys9XeYHbZBWguhYwDy1Z6OPQss7.jpg",
+          "posterPath": "/o0wz7ILyE9i6VENsOgwb0GvyIAo.jpg",
+          "before": 0.377,
+          "after": 0.008,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:58841": {
+      "title": "Chicago P.D.",
+      "layouts": {
+        "trending": {
+          "baseline": "/u8alkMeMOp9F92wOH5r3ktoIHcS.jpg",
+          "posterPath": "/A2uJ4X54VYpbtUpTiL2DMFr7qs6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/u8alkMeMOp9F92wOH5r3ktoIHcS.jpg",
+          "posterPath": "/hOyjU23KMzwxVoz2IqZOA9gpsCT.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:62650": {
+      "title": "Chicago Med",
+      "layouts": {
+        "top20": {
+          "baseline": "/9eym662FRJJb9wdgCiDKPDciZzf.jpg",
+          "posterPath": "/e94hZTNe0lgrz22XTbFEd2ipPBI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/9eym662FRJJb9wdgCiDKPDciZzf.jpg",
+          "posterPath": "/e94hZTNe0lgrz22XTbFEd2ipPBI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 13,
-    "text": 816,
+    "clear": 17,
+    "text": 884,
     "unknown": 0
   },
   "unresolved": {
@@ -9233,24 +9568,19 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "movie:528502": {
+      "title": "Aporia",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1581": {
       "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1075335": {
-      "title": "Little Bone Lodge",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:9563": {
-      "title": "Any Given Sunday",
-      "status": "unresolved",
+    "movie:840430": {
+      "title": "The Holdovers",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1137888": {
@@ -9258,8 +9588,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:351339": {
-      "title": "Anthropoid",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9278,11 +9608,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:338215": {
-      "title": "The Riot",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
@@ -9293,9 +9618,24 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:336108": {
       "title": "Grifters",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:338215": {
+      "title": "The Riot",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:331480": {
+      "title": "Who the Hell Is Hamish?",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:310818": {
@@ -9303,28 +9643,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1288438": {
-      "title": "Godzilla x Kong: Supernova",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1755291": {
       "title": "NAZA",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:772": {
-      "title": "Home Alone 2: Lost in New York",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:319800": {
-      "title": "NCIS: New York",
       "status": "unresolved",
       "mode": "excluded"
     },
