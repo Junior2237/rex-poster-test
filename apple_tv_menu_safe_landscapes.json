@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-11T01:23:50.228378+00:00",
+  "generatedAt": "2026-12-11T01:34:50.256724+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2718,6 +2718,183 @@
         }
       },
       "checkedAt": "2026-12-11T01:23:50.059796+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1204680": {
+      "title": "Coyote vs. Acme",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 81,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:33:24.943168+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1384216": {
+      "title": "The Dog Stars",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 68,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:34:09.526930+00:00",
+      "qualityVersion": 3
+    },
+    "tv:290856": {
+      "title": "Marshals",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/463433/backgrounds/699f38cb7b9e3.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6219,
+        "detail": 589.96
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 14,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:34:35.104411+00:00",
+      "qualityVersion": 3
+    },
+    "tv:79744": {
+      "title": "The Rookie",
+      "best": {
+        "path": "/scvIoXvor8mabwxzmN6H5gAZZvk.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6305,
+        "detail": 643.39
+      },
+      "native": {
+        "path": "/scvIoXvor8mabwxzmN6H5gAZZvk.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6305,
+        "detail": 643.39
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 67,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 21,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 39,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:34:50.072882+00:00",
       "qualityVersion": 3
     }
   }
