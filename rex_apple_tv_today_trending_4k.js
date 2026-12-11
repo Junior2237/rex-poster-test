@@ -6,7 +6,7 @@ var WidgetMetadata={
   id:"junior.apple.tv.today.trending.4k",
   title:"Apple TV — Today's Trending in 4K",
   description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.1.1",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.1.2",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-4k",title:"Today's Trending — Apple TV 4K",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
@@ -129,6 +129,17 @@ Object.keys(TODAY_REVIEWED_ART).forEach(function(key){
   var art=TODAY_REVIEWED_ART[key];
   APPLE_VISUAL_PILOT[art.path]=art.titleEvidence.title;
 });
+// Placement test only. It never admits a title outside the live daily chart.
+var TODAY_AVENGERS_PLACEMENT={"path":"/uttJRcb0wwlrH71w7PQNr8AktD2.jpg","provider":"tmdb","width":3840,"height":2160,"titleCheck":"ocr-title","titlePolicy":2,"titleEvidence":{"method":"visual-review","reviewed":true,"title":"Avengers: Doomsday","source":"avengers-placement-pilot-2026-12-11"},"menuSafe":true,"safeZone":[0.035,0.08,0.94,0.66],"qualityVersion":5,"dateCheck":1,"score":7.5608,"detail":859.49,"fineDetail":3.5884,"detailCoverage":0.9524};
+APPLE_VISUAL_PILOT[TODAY_AVENGERS_PLACEMENT.path]=TODAY_AVENGERS_PLACEMENT.titleEvidence.title;
+function todayPlacementTest(key,now){
+  var p=TODAY_AVENGERS_PLACEMENT;
+  if(key!=="movie:1003596"||now>=Date.parse("2026-12-19T04:00:00Z")||
+     p.path!=="/uttJRcb0wwlrH71w7PQNr8AktD2.jpg"||p.provider!=="tmdb"||
+     !p.menuSafe||p.qualityVersion!==5||p.safeZone.join(",")!=="0.035,0.08,0.94,0.66"||
+     !appleValidRecord(p))return null;
+  return {best:p,native:p};
+}
 function appleTitledItem(item,registry){
   var key=item.mediaType+":"+item.tmdbId;
   var choice=appleStrictSelection(registry&&registry.posters&&registry.posters[key]);
@@ -136,6 +147,7 @@ function appleTitledItem(item,registry){
     var reviewed=TODAY_REVIEWED_ART[key];
     choice=appleStrictSelection({best:reviewed,native:reviewed});
   }
+  if(!choice)choice=todayPlacementTest(key,Date.now());
   if(!choice)return null;
   var chosen=choice.best,nativePath=choice.native.path,url=tmdbUrl(chosen.path);
   var out=Object.assign({},item);
