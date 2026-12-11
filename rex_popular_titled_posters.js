@@ -58,7 +58,7 @@ var TRAKT_PARAM = {
 };
 
 var WidgetMetadata = {
- id:"junior.trakt.popular.native.titled", title:"TMDB — Trending & Popular (Titled Posters)", author:"Junior", version:"1.1.0", requiredVersion:"0.0.1",
+ id:"junior.trakt.popular.native.titled", title:"TMDB — Trending & Popular (Titled Posters)", author:"Junior", version:"1.1.1", requiredVersion:"0.0.1",
  description:"Native oversized rows: original Trending and Popular chart selection and order, English portrait artwork with embedded title preferred.",
  modules:[
  {id:"combined-trending-titled",title:"Trending Movies + TV Shows — Titled Posters",functionName:"loadCombinedTrendingTitled",cacheDuration:CACHE_SECONDS,params:[TRAKT_PARAM]},
@@ -1434,14 +1434,82 @@ async function resolveTitledPoster(item,mediaType){
  return nativeTitledItem(item,chosen);
  }catch(error){console.warn("Titled poster lookup failed:",item.title,errorText(error));return null;}
 }
+// Native Popular rows need only the titled portrait, not the textless
+// portrait and logo that the custom HTML rows require.
+async function buildTitledPopularItem(entry,mediaType){
+ var row=entry.row,subject=row[mediaType==="movie"?"movie":"show"]||row;
+ var ids=subject.ids||row.ids||{};
+ var id=positiveId(ids.tmdb||subject.tmdb_id||subject.tmdbId);
+ if(!id)id=await resolveTmdbId(mediaType,String(ids.imdb||subject.imdb_id||subject.imdbId||""));
+ if(!id)return null;
+ var title=String(subject.title||subject.name||"").trim();
+ var key="popular-titled-art-v2:"+mediaType+":"+id;
+ var blocked=["/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"];
+ var cached=startupCacheRead(key,30*86400);
+ if(!cached||!titledCandidate([cached.poster],blocked)){
+  var details=null;
+  try{
+   details=unwrap(await Widget.tmdb.get(mediaType+"/"+id,{
+    params:{language:"en-US",append_to_response:"images",include_image_language:"en"}
+   }));
+  }catch(e){/* The images endpoint remains available independently. */}
+  var gallery=details&&details.images;
+  if(!gallery||!Array.isArray(gallery.posters))gallery=await fetchGallery(mediaType,id,"en");
+  if(!gallery||!Array.isArray(gallery.posters))throw new Error("Invalid TMDB poster gallery.");
+  var chosen=titledCandidate(gallery.posters,blocked);
+  if(!chosen)return null;
+  var network=mediaType==="tv"&&Array.isArray(details&&details.networks)?details.networks[0]:null;
+  cached={
+   poster:gallery.posters.find(function(p){return p&&p.file_path===chosen&&p.iso_639_1==="en";}),
+   title:details&&(details.title||details.name),
+   releaseDate:nativeReleaseDate(details&&(details.release_date||details.first_air_date)),
+   genreTitle:Array.isArray(details&&details.genres)?details.genres.map(function(g){return g&&g.name;}).filter(Boolean).join(" · "):"",
+   originalNetwork:network&&network.name,networkLogoPath:network&&tmdbPath(network.logo_path)
+  };
+  if(cached.poster)startupCacheWrite(key,cached);
+ }
+ title=title||String(cached.title||"").trim();
+ if(!title)return null;
+ var item={id:id,tmdbId:id,type:"tmdb",mediaType:mediaType,title:title,rank:entry.rank,position:entry.rank};
+ var date=cached.releaseDate||nativeReleaseDate(mediaType==="movie"?(subject.released||subject.release_date):(subject.first_aired||subject.first_air_date));
+ if(date)item.releaseDate=date;
+ ["genreTitle","originalNetwork","networkLogoPath"].forEach(function(field){if(cached[field])item[field]=cached[field];});
+ return nativeTitledItem(item,cached.poster.file_path);
+}
 async function loadTitledPopular(mediaType,params){
  if(!String((params||{}).traktClientId||"").trim())throw new Error("Missing Trakt Client ID.");
- var source=mediaType==="movie"?await loadPopularMovies(params):await loadPopularShows(params),results=[];
- for(var start=0;start<source.length;start+=BATCH_SIZE){
- var batch=await Promise.all(source.slice(start,start+BATCH_SIZE).map(function(item){return resolveTitledPoster(item,mediaType);}));
- results=results.concat(batch.filter(Boolean));
+ var key="popular-titled-row-v2:"+mediaType;
+ var cached=startupCacheRead(key,CACHE_SECONDS);
+ if(Array.isArray(cached)&&cached.length)return cached;
+ var results=[],rank=0,seen=Object.create(null),accepted=Object.create(null),incomplete=false;
+ for(var page=1;page<=CHART_MAX_PAGES&&results.length<CHART_TARGET;page++){
+  var rows=await fetchTraktChart(mediaType,"popular",params,page),entries=[];
+  if(!rows.length)break;
+  rows.forEach(function(row){
+   rank++;
+   if(!row||typeof row!=="object")return;
+   var subject=row[mediaType==="movie"?"movie":"show"]||row,ids=subject.ids||row.ids||{};
+   var id=positiveId(ids.tmdb||subject.tmdb_id||subject.tmdbId),imdb=String(ids.imdb||subject.imdb_id||subject.imdbId||"");
+   var identity=id?"tmdb:"+id:/^tt\d+$/.test(imdb)?imdb:"";
+   if(!identity||seen[identity])return;
+   seen[identity]=true;
+   entries.push({row:row,rank:rank});
+  });
+  for(var start=0;start<entries.length&&results.length<CHART_TARGET;start+=BATCH_SIZE){
+   var batch=await Promise.all(entries.slice(start,start+BATCH_SIZE).map(async function(entry){
+    try{return await buildTitledPopularItem(entry,mediaType);}
+    catch(error){incomplete=true;console.warn("Popular titled poster lookup failed:",entry.rank,errorText(error));return null;}
+   }));
+   batch.forEach(function(item){
+    if(item&&results.length<CHART_TARGET&&!accepted[item.tmdbId]){
+     accepted[item.tmdbId]=true;
+     results.push(item);
+    }
+   });
+  }
  }
  if(!results.length)throw new Error("No eligible English titled-poster candidates found.");
+ if(!incomplete)startupCacheWrite(key,results);
  return results;
 }
 async function loadPopularMoviesTitled(params){return loadTitledPopular("movie",params);}
