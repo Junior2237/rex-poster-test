@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-11T01:14:18.728352+00:00",
+  "generatedAt": "2026-12-11T01:23:50.228378+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2495,6 +2495,229 @@
         }
       },
       "checkedAt": "2026-12-11T01:14:18.529687+00:00",
+      "qualityVersion": 3
+    },
+    "movie:950028": {
+      "title": "The Invite",
+      "best": {
+        "path": "/vNACQTOWt9mYvFONNzDhUf3Ah4.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6546,
+        "detail": 818.3
+      },
+      "native": {
+        "path": "/vNACQTOWt9mYvFONNzDhUf3Ah4.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6546,
+        "detail": 818.3
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 50,
+          "checked": 16,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:14:54.991851+00:00",
+      "recheckedPrior": true,
+      "qualityVersion": 3
+    },
+    "tv:305551": {
+      "title": "Merry Berry Love",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 11,
+          "checked": 11,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:23:04.166170+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1275779": {
+      "title": "Disclosure Day",
+      "best": {
+        "path": "/iq40sWg8wFLPKQD9MiHsT3xB1Ic.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5808,
+        "detail": 390.87
+      },
+      "native": {
+        "path": "/iq40sWg8wFLPKQD9MiHsT3xB1Ic.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5808,
+        "detail": 390.87
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 122,
+          "checked": 20,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:23:36.101219+00:00",
+      "qualityVersion": 3
+    },
+    "movie:986056": {
+      "title": "Thunderbolts*",
+      "best": {
+        "path": "/lHg4XJ8eqfuMxfyunhI0hnk7T28.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.7031,
+        "detail": 1330.6
+      },
+      "native": {
+        "path": "/lHg4XJ8eqfuMxfyunhI0hnk7T28.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.7031,
+        "detail": 1330.6
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 95,
+          "checked": 20,
+          "verified": 6,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 34,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-11T01:23:50.059796+00:00",
       "qualityVersion": 3
     }
   }
