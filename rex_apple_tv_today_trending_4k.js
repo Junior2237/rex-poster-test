@@ -6,12 +6,12 @@ var WidgetMetadata={
   id:"junior.apple.tv.today.trending.4k",
   title:"Apple TV — Today's Trending in 4K",
   description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.1.0",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.1.1",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-4k",title:"Today's Trending — Apple TV 4K",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
 var STARTUP_CACHE_PREFIX="rex-apple-tv-today-trending-v2:";
-var APPLE_ROTATION_SHARED_NAMESPACE="junior.apple.tv.today.trending.4k.rotation.v2";
+var APPLE_ROTATION_SHARED_NAMESPACE="junior.apple.tv.today.trending.4k.rotation.v3";
 
 
 var APPLE_MIN_WIDTH=3840,APPLE_MIN_HEIGHT=2160,APPLE_MIN_DETAIL=750;
@@ -412,7 +412,18 @@ function todayRotation(rows,now,previous,day){
   var roster=Array.from(byKey.keys());
   function result(keys,at){return {items:keys.map(function(k){return byKey.get(k);}),
     state:{day:day,at:at,current:keys,shown:Array.from(shown)}};}
-  if(current.length&&now-prior.at<TODAY_ROTATION_MS)return result(current,prior.at);
+  // If the whole eligible list fits, send it in one group. Do not let a
+  // cached two-item group hide artwork that has since qualified.
+  if(roster.length<=TODAY_GROUP_SIZE){
+    roster.forEach(function(key){shown.add(key);});
+    return result(roster,now);
+  }
+  if(current.length&&now-prior.at<TODAY_ROTATION_MS){
+    var additions=roster.filter(function(key){return !shown.has(key);})
+      .slice(0,TODAY_GROUP_SIZE-current.length);
+    additions.forEach(function(key){shown.add(key);});
+    return result(current.concat(additions),prior.at);
+  }
   if(roster.every(function(k){return shown.has(k);}))shown.clear();
   var next=roster.filter(function(k){return !shown.has(k);}).slice(0,TODAY_GROUP_SIZE);
   next.forEach(function(k){shown.add(k);});
@@ -420,10 +431,12 @@ function todayRotation(rows,now,previous,day){
 }
 
 async function loadAppleTVTodayTrending(){
-  var now=Date.now(),sources=await Promise.all([todayFetchChart(now),todayPublished(now)]);
-  var chart=sources[0],publication=sources[1];
-  var fallback=todayPublishedChart(publication);
-  if(!chart)chart=fallback;
+  var now=Date.now(),publication=await todayPublished(now);
+  // Use the chart and 4K approvals from the same scan. A separate Rex/TMDB
+  // cache may have a different chart order or membership for a few minutes.
+  var publishedChart=todayPublishedChart(publication);
+  var chart=publishedChart&&now-Date.parse(publishedChart.generatedAt)<90*60000
+    ? publishedChart : (await todayFetchChart(now))||publishedChart;
   if(!chart)return [];
   var registry={posters:publication?publication.posters:{}};
   // If TMDB moves a title before the scheduled scan, try existing verified
@@ -435,7 +448,7 @@ async function loadAppleTVTodayTrending(){
   }
   var rows=await appleNewestTitles(appleHQBackfill(chart.rows,registry));
   if(!rows.length)return [];
-  var key="daily-cursor";
+  var key="daily-cursor-v3";
   var previous=appleNewestRotationState(now,[appleRotationSharedRead(key),todayMemory,startupCacheRead(key,Infinity)]);
   var next=todayRotation(rows,now,previous,todayLocalDate(now));
   todayMemory=next.state;
