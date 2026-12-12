@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-11T16:05:26.651829+00:00",
+  "generatedAt": "2026-12-12T09:57:06.621860+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3352,6 +3352,169 @@
         }
       },
       "checkedAt": "2026-12-11T16:05:26.329968+00:00",
+      "qualityVersion": 3
+    },
+    "tv:257161": {
+      "title": "Amazing Night",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:55:51.437249+00:00",
+      "qualityVersion": 3
+    },
+    "tv:207347": {
+      "title": "Blue Box",
+      "best": {
+        "path": "/ggj3XD5jBNCQ04IUMOS7YxJWpj6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6142,
+        "detail": 546.13
+      },
+      "native": {
+        "path": "/ggj3XD5jBNCQ04IUMOS7YxJWpj6.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6142,
+        "detail": 546.13
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 16,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:55:58.958013+00:00",
+      "recheckedPrior": true,
+      "qualityVersion": 3
+    },
+    "movie:1389765": {
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:56:46.934307+00:00",
+      "qualityVersion": 3
+    },
+    "tv:243875": {
+      "title": "Georgie & Mandy's First Marriage",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:57:06.169651+00:00",
       "qualityVersion": 3
     }
   }
