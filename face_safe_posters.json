@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-12T02:05:59.218881+00:00",
+  "generatedAt": "2026-12-12T20:12:53.552428+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9715,11 +9715,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:345433": {
+      "title": "The Amazing Digital Circus: Sideshow",
+      "layouts": {
+        "top20": {
+          "baseline": "/vtZFRK1QiwuEpeW1kKcc4sVTutm.jpg",
+          "posterPath": "/blpdBckTKV0cUXzyVhjTfZbx68M.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 857,
+          "height": 1199,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vtZFRK1QiwuEpeW1kKcc4sVTutm.jpg",
+          "posterPath": "/blpdBckTKV0cUXzyVhjTfZbx68M.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 857,
+          "height": 1199,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 10,
-    "text": 808,
+    "clear": 6,
+    "text": 755,
     "unknown": 0
   },
   "unresolved": {
@@ -9733,6 +9766,11 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "movie:1515392": {
+      "title": "Bad Day",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1581": {
       "title": "The Holiday",
       "status": "unresolved",
@@ -9743,9 +9781,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:45571": {
+      "title": "The Story of Film: An Odyssey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:291507": {
+      "title": "The Body",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:270596": {
@@ -9753,13 +9801,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:45571": {
-      "title": "The Story of Film: An Odyssey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:291507": {
-      "title": "The Body",
+    "tv:14544": {
+      "title": "Koffee with Karan",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9773,8 +9816,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "movie:1623160": {
+      "title": "Proxies",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9783,19 +9826,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1623160": {
-      "title": "Proxies",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:947502": {
       "title": "In Waves",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:331480": {
-      "title": "Who the Hell Is Hamish?",
-      "status": "partial",
+    "movie:1584720": {
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:255834": {
@@ -9803,8 +9841,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1462861": {
-      "title": "Spider Island",
+    "tv:231620": {
+      "title": "Natural High",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9818,14 +9856,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1584720": {
-      "title": "Recep Ivedik 8 - Part 1: On Tab",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1755291": {
-      "title": "NAZA",
-      "status": "unresolved",
+    "tv:338215": {
+      "title": "The Riot",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:772": {
@@ -9835,6 +9868,11 @@
     },
     "tv:226285": {
       "title": "Elsbeth",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:253391": {
+      "title": "Sheriff Country",
       "status": "unresolved",
       "mode": "excluded"
     },
