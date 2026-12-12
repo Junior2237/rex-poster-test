@@ -3,7 +3,7 @@ var WidgetMetadata = {
   id:"junior.apple.tv.today.trending.textless.4k",
   title:"Apple TV — Today’s Trending in 4K (Textless)",
   description:"Today’s TMDB Trending movies and shows with reviewed native 4K textless landscape artwork.",
-  author:"Junior",version:"1.0.0",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-textless-4k",title:"Today’s Trending — Textless 4K",functionName:"loadTodayTrendingTextless4K",cacheDuration:30,params:[]}]
 };
 var SOURCE="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_today_trending_artwork.json";
@@ -109,6 +109,39 @@ var reviewed=[
     "detail": 1623.33,
     "fineDetail": 4.7781,
     "coverage": 0.8
+  },
+  {
+    "key": "movie:1170608",
+    "rank": 5,
+    "title": "Dune: Part Three",
+    "path": "/eRTve1oMUT3Ofo5Cwi34cAUuUKI.jpg",
+    "width": 3840,
+    "height": 2160,
+    "detail": 1178.24,
+    "fineDetail": 2.4315,
+    "coverage": 0.7111
+  },
+  {
+    "key": "movie:969681",
+    "rank": 12,
+    "title": "Spider-Man: Brand New Day",
+    "path": "/nueaXhQrAjX1mFDowITYCN5OtPC.jpg",
+    "width": 3840,
+    "height": 2160,
+    "detail": 1002.59,
+    "fineDetail": 3.2644,
+    "coverage": 0.9
+  },
+  {
+    "key": "movie:1368337",
+    "rank": 14,
+    "title": "The Odyssey",
+    "path": "/jxNQS1uw9Wd7k237zv5AerO0iz8.jpg",
+    "width": 3840,
+    "height": 2160,
+    "detail": 959.73,
+    "fineDetail": 3.6907,
+    "coverage": 0.8649
   }
 ];
 var memory=null;
