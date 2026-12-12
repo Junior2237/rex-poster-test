@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:35:53.778091+00:00",
+  "generatedAt": "2026-12-12T10:08:35.164269+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:34:37.635489+00:00"
+      "checkedAt": "2026-12-12T09:58:01.874342+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:35:53.777617+00:00"
+      "checkedAt": "2026-12-12T10:06:35.028958+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:26:53.020253+00:00"
+      "checkedAt": "2026-12-12T09:51:24.860459+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-10T23:10:24.832545+00:00"
+      "checkedAt": "2026-12-12T09:58:52.337286+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1375,7 +1375,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 18,
+          "discovered": 17,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:31:10.367695+00:00"
+      "checkedAt": "2026-12-12T10:02:54.136167+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1631,7 +1631,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 10,
+          "discovered": 11,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:30:44.112369+00:00"
+      "checkedAt": "2026-12-12T09:50:38.897008+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2723,7 +2723,7 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 5,
+          "discovered": 6,
           "checked": 5,
           "verified": 0,
           "status": "ok"
@@ -2735,7 +2735,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-10T03:39:46.670801+00:00"
+      "checkedAt": "2026-12-12T10:08:13.974944+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -3991,7 +3991,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-10T03:35:22.807835+00:00"
+      "checkedAt": "2026-12-12T10:08:29.684732+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4063,7 +4063,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-10T23:10:25.895678+00:00"
+      "checkedAt": "2026-12-12T09:52:28.462093+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4095,7 +4095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-10T23:16:44.186879+00:00"
+      "checkedAt": "2026-12-12T09:57:39.613930+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:23:31.943706+00:00"
+      "checkedAt": "2026-12-12T09:47:49.479935+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-10T23:12:48.170841+00:00"
+      "checkedAt": "2026-12-12T10:03:40.589463+00:00"
     },
     "tv:248830": {
       "title": "Stick",
@@ -5031,7 +5031,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:31:33.526237+00:00"
+      "checkedAt": "2026-12-12T10:00:25.267922+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5063,7 +5063,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:29:08.909255+00:00"
+      "checkedAt": "2026-12-12T10:00:52.358947+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5071,7 +5071,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 13,
+          "discovered": 12,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -5095,7 +5095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:25:06.203265+00:00"
+      "checkedAt": "2026-12-12T09:52:16.370935+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5103,8 +5103,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 0,
+          "checked": 0,
           "verified": 0,
           "status": "ok"
         },
@@ -5121,13 +5121,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 1,
-          "checked": 0,
+          "discovered": 4,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:24:40.510958+00:00"
+      "checkedAt": "2026-12-12T09:52:27.753985+00:00"
     },
     "movie:1248832": {
       "title": "Digger",
@@ -5303,8 +5303,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 3,
-          "checked": 3,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -5327,7 +5327,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-11T15:20:57.356765+00:00"
+      "checkedAt": "2026-12-12T09:44:44.818031+00:00"
     },
     "movie:1458319": {
       "title": "How to Train Your Dragon 2",
@@ -5335,8 +5335,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 8,
-          "checked": 8,
+          "discovered": 7,
+          "checked": 7,
           "verified": 0,
           "status": "ok"
         },
@@ -5359,7 +5359,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T15:25:51.670720+00:00"
+      "checkedAt": "2026-12-12T10:03:03.162430+00:00"
     },
     "movie:1306322": {
       "title": "Spaceballs: The New One",
@@ -5392,6 +5392,214 @@
         }
       },
       "checkedAt": "2026-12-11T15:33:35.709209+00:00"
+    },
+    "movie:1389765": {
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:46:04.010462+00:00"
+    },
+    "tv:343253": {
+      "title": "TIMBERLAKE",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/485612/posters/6b04c6a598aac.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 19.9936,
+        "detail": 483.97
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:52:38.187468+00:00"
+    },
+    "tv:126027": {
+      "title": "Ghosts",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 32,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 14,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 23,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:53:39.992937+00:00"
+    },
+    "tv:331480": {
+      "title": "Who the Hell Is Hamish?",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T09:53:53.664013+00:00"
+    },
+    "movie:1302904": {
+      "title": "Practical Magic 2",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T10:07:51.031961+00:00"
+    },
+    "movie:986056": {
+      "title": "Thunderbolts*",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/337758/posters/66f174e39d08c.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.088,
+        "detail": 1246.11
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 150,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 18,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 75,
+          "checked": 8,
+          "verified": 3,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-12T10:08:35.163888+00:00"
     }
   }
 }
