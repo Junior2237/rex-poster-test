@@ -3,7 +3,7 @@ var WidgetMetadata = {
   id:"junior.apple.tv.today.trending.textless.4k",
   title:"Apple TV — Today’s Trending in 4K (Textless)",
   description:"Today’s TMDB Trending movies and shows with reviewed native 4K textless landscape artwork.",
-  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.0.2",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-today-trending-textless-4k",title:"Today’s Trending — Textless 4K",functionName:"loadTodayTrendingTextless4K",cacheDuration:30,params:[]}]
 };
 var SOURCE="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_today_trending_artwork.json";
@@ -174,25 +174,36 @@ function buildRows(chart) {
       posterWidth:a.width,posterHeight:a.height,sourceChart:"trending-all-day",sourceChartRank:r.rank};
   });
 }
-function readState(){
+function readState(now){
+  function valid(v){
+    return v&&Number.isFinite(v.at)&&v.at<=now&&Array.isArray(v.shown)&&Array.isArray(v.page);
+  }
   try{
-    var v=Widget.storage.get(STATE_KEY);v=typeof v==="string"?JSON.parse(v):v;
-    if(v&&(!memory||v.at>=memory.at)&&Number.isFinite(v.at)&&Array.isArray(v.shown)&&Array.isArray(v.page))return v;
+    var v=Widget.storage.get(STATE_KEY);
+    v=typeof v==="string"?JSON.parse(v):v;
+    if(valid(v)&&(!valid(memory)||v.at>=memory.at))return v;
   }catch(e){}
-  return memory;
+  return valid(memory)?memory:null;
 }
 function pageRows(rows,now){
-  if(rows.length<=8)return rows;
-  var keys=rows.map(function(r){return r.mediaType+":"+r.tmdbId;}),signature=keys.join(","),s=readState();
-  if(!s||s.signature!==signature)s={at:0,shown:[],page:[],signature:signature};
-  if(now-s.at>=30000||now<s.at){
-    if(s.shown.length>=keys.length)s.shown=[];
-    s.page=keys.filter(function(k){return !s.shown.includes(k);}).slice(0,8);
-    s.shown=s.shown.concat(s.page);s.at=now;
+  if(!rows.length)return [];
+  function key(r){return r.mediaType+":"+r.tmdbId;}
+  var keys=rows.map(key),active=new Set(keys),s=readState(now);
+  var page=s?s.page.filter(function(k){return active.has(k);}):[];
+  if(!s||!page.length||now-s.at>=30000){
+    // Rank changes never reset a cycle. A title that leaves and returns
+    // before the cycle finishes is still considered shown.
+    var seen=new Set(s?s.shown:[]);
+    var remaining=keys.filter(function(k){return !seen.has(k);});
+    if(!remaining.length){seen.clear();remaining=keys;}
+    page=remaining.slice(0,8);
+    page.forEach(function(k){seen.add(k);});
+    s={at:now,shown:Array.from(seen).slice(-256),page:page};
     memory=s;
     try{Widget.storage.set(STATE_KEY,JSON.stringify(s));}catch(e){}
   }
-  return rows.filter(function(r){return s.page.includes(r.mediaType+":"+r.tmdbId);});
+  var current=new Set(page);
+  return rows.filter(function(r){return current.has(key(r));});
 }
 async function loadTodayTrendingTextless4K(){
   var now=Date.now(),d;
