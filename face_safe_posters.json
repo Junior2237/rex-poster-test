@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-11T06:19:49.775304+00:00",
+  "generatedAt": "2026-12-12T02:05:59.218881+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9550,11 +9550,176 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1302904": {
+      "title": "Practical Magic 2",
+      "layouts": {
+        "top20": {
+          "baseline": "/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+          "posterPath": "/3rD5gkC8xFjC03QWZpqZlcuV9h3.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+          "posterPath": "/3rD5gkC8xFjC03QWZpqZlcuV9h3.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1389765": {
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "layouts": {
+        "top20": {
+          "baseline": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+          "posterPath": "/br7x125HQrdvl6uH2gnZXIgLGoV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1251,
+          "height": 1875,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+          "posterPath": "/br7x125HQrdvl6uH2gnZXIgLGoV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1251,
+          "height": 1875,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:343253": {
+      "title": "TIMBERLAKE",
+      "layouts": {
+        "top20": {
+          "baseline": "/uCWRulr1HZmo25iNvNHLRh7zPmy.jpg",
+          "posterPath": "/bpyLl0VC7vzDK2kFPugtuBwFy55.jpg",
+          "before": 0.917,
+          "after": 0.039,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/uCWRulr1HZmo25iNvNHLRh7zPmy.jpg",
+          "posterPath": "/bpyLl0VC7vzDK2kFPugtuBwFy55.jpg",
+          "before": 0.709,
+          "after": 0.004,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:126027": {
+      "title": "Ghosts",
+      "layouts": {
+        "trending": {
+          "baseline": "/w2YgPBXOZT0Qftg6Dr1Ps2FQJ16.jpg",
+          "posterPath": "/jmyf0cBYYZ518qADhmlVJP822Yn.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 11,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/w2YgPBXOZT0Qftg6Dr1Ps2FQJ16.jpg",
+          "posterPath": "/ap5uhhWqKAFaNSMWNPl8EU5XlCw.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 12,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:299536": {
+      "title": "Avengers: Infinity War",
+      "layouts": {
+        "top20": {
+          "baseline": "/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+          "posterPath": "/dW88Lx1nwaUQgXIvjg2kRrbIOH1.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+          "posterPath": "/dW88Lx1nwaUQgXIvjg2kRrbIOH1.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 17,
-    "text": 884,
+    "clear": 10,
+    "text": 808,
     "unknown": 0
   },
   "unresolved": {
@@ -9568,19 +9733,9 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:528502": {
-      "title": "Aporia",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1581": {
       "title": "The Holiday",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:840430": {
-      "title": "The Holdovers",
-      "status": "partial",
       "mode": "excluded"
     },
     "movie:1137888": {
@@ -9588,19 +9743,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
       "mode": "excluded"
     },
     "tv:291507": {
@@ -9618,8 +9773,38 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "movie:1515392": {
+      "title": "Bad Day",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:256726": {
+      "title": "Tantara",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1623160": {
+      "title": "Proxies",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:947502": {
+      "title": "In Waves",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:331480": {
+      "title": "Who the Hell Is Hamish?",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:255834": {
+      "title": "Garfield",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1462861": {
+      "title": "Spider Island",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9628,23 +9813,28 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:338215": {
-      "title": "The Riot",
-      "status": "partial",
+    "tv:257161": {
+      "title": "Amazing Night",
+      "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:331480": {
-      "title": "Who the Hell Is Hamish?",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:310818": {
-      "title": "Yunchu's Vengeance",
-      "status": "partial",
+    "movie:1584720": {
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1755291": {
       "title": "NAZA",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:226285": {
+      "title": "Elsbeth",
       "status": "unresolved",
       "mode": "excluded"
     },
