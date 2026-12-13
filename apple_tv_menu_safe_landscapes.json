@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-13T22:27:38.914473+00:00",
+  "generatedAt": "2026-12-13T22:38:31.974659+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -4499,6 +4499,138 @@
         }
       },
       "checkedAt": "2026-12-13T22:27:38.735888+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1260649": {
+      "title": "Jumanji: Open World",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T22:32:09.918443+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1585239": {
+      "title": "Club Kid",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 55,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T22:34:58.527621+00:00",
+      "qualityVersion": 3
+    },
+    "tv:387": {
+      "title": "SpongeBob SquarePants",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 102,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 20,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 38,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T22:38:26.438492+00:00",
+      "qualityVersion": 3
+    },
+    "tv:72748": {
+      "title": "Strike",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 53,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 42,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T22:38:31.780594+00:00",
       "qualityVersion": 3
     }
   }
