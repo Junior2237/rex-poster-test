@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-12T10:10:45.646957+00:00",
+  "generatedAt": "2026-12-13T05:02:34.703931+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3809,6 +3809,138 @@
         }
       },
       "checkedAt": "2026-12-12T10:10:45.207547+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1841136": {
+      "title": "the eternal sunshine tour",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 96,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:01:00.614057+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1379537": {
+      "title": "The Gallerist",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 23,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:02:03.994000+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1248832": {
+      "title": "Digger",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 147,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:02:25.004525+00:00",
+      "qualityVersion": 3
+    },
+    "movie:83533": {
+      "title": "Avatar: Fire and Ash",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 115,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:02:34.435358+00:00",
       "qualityVersion": 3
     }
   }
