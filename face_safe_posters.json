@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-12T20:12:53.552428+00:00",
+  "generatedAt": "2026-12-13T09:04:29.469922+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9748,11 +9748,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:508": {
+      "title": "Love Actually",
+      "layouts": {
+        "trending": {
+          "baseline": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg",
+          "posterPath": "/jOdr5YWiOeZuNaJw6NvWKrO68Ww.jpg",
+          "before": 0.698,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 10,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg",
+          "posterPath": "/17X4I0COSQz5Un2HkQoDO7ETSBb.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 10,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1680,
+          "height": 2521,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1623160": {
+      "title": "Proxies",
+      "layouts": {
+        "top20": {
+          "baseline": "/szk2bkPuWRoLiEUBDiHnVlLX6IO.jpg",
+          "posterPath": "/j4PAGuOycVeqETmNQNY2asp22L2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1402,
+          "height": 2102,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/szk2bkPuWRoLiEUBDiHnVlLX6IO.jpg",
+          "posterPath": "/j4PAGuOycVeqETmNQNY2asp22L2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1402,
+          "height": 2102,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:202297": {
+      "title": "Fire Country",
+      "layouts": {
+        "top20": {
+          "baseline": "/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+          "posterPath": "/wArjA7RRQXRg4mq6mXZbzGgh1u1.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+          "posterPath": "/wArjA7RRQXRg4mq6mXZbzGgh1u1.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 6,
-    "text": 755,
+    "clear": 8,
+    "text": 841,
     "unknown": 0
   },
   "unresolved": {
@@ -9766,14 +9865,19 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "movie:1581": {
+      "title": "The Holiday",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1515392": {
       "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
-      "status": "unresolved",
+    "movie:840430": {
+      "title": "The Holdovers",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1137888": {
@@ -9796,13 +9900,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "tv:308762": {
+      "title": "Crime in Progress",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:14544": {
-      "title": "Koffee with Karan",
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9811,18 +9915,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:339503": {
-      "title": "The Circle",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1623160": {
-      "title": "Proxies",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:256726": {
       "title": "Tantara",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1841136": {
+      "title": "the eternal sunshine tour",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9836,13 +9935,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:255834": {
-      "title": "Garfield",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:231620": {
-      "title": "Natural High",
+    "tv:257161": {
+      "title": "Amazing Night",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9851,28 +9945,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:257161": {
-      "title": "Amazing Night",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:338215": {
-      "title": "The Riot",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:226285": {
-      "title": "Elsbeth",
+    "tv:253391": {
+      "title": "Sheriff Country",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:253391": {
-      "title": "Sheriff Country",
+    "tv:284736": {
+      "title": "Boston Blue",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:226285": {
+      "title": "Elsbeth",
       "status": "unresolved",
       "mode": "excluded"
     },
