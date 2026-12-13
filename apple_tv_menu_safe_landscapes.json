@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-13T05:02:34.703931+00:00",
+  "generatedAt": "2026-12-13T05:09:57.188349+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3941,6 +3941,138 @@
         }
       },
       "checkedAt": "2026-12-13T05:02:34.435358+00:00",
+      "qualityVersion": 3
+    },
+    "tv:345433": {
+      "title": "The Amazing Digital Circus: Sideshow",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-13T05:03:19.962655+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1381071": {
+      "title": "Godzilla Minus Zero",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 80,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:09:21.026128+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1058424": {
+      "title": "Hope",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 63,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:09:56.666146+00:00",
+      "qualityVersion": 3
+    },
+    "tv:64840": {
+      "title": "Signal",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-13T05:09:56.950240+00:00",
       "qualityVersion": 3
     }
   }
