@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-13T22:38:31.974659+00:00",
+  "generatedAt": "2026-12-14T15:01:04.088088+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -4631,6 +4631,168 @@
         }
       },
       "checkedAt": "2026-12-13T22:38:31.780594+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1697911": {
+      "title": "Drummer Boy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T14:55:54.544838+00:00",
+      "qualityVersion": 3
+    },
+    "tv:289560": {
+      "title": "CIA",
+      "best": {
+        "path": "/uHjMBEYrqWnf3pgqKaxybo8JPkF.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5834,
+        "detail": 401.04
+      },
+      "native": {
+        "path": "/uHjMBEYrqWnf3pgqKaxybo8JPkF.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5834,
+        "detail": 401.04
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T14:59:54.817931+00:00",
+      "qualityVersion": 3
+    },
+    "tv:287296": {
+      "title": "Honey",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T15:00:17.433667+00:00",
+      "qualityVersion": 3
+    },
+    "tv:66732": {
+      "title": "Stranger Things",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 246,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 31,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 76,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 101,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T15:01:03.805986+00:00",
       "qualityVersion": 3
     }
   }
