@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-13T09:04:29.469922+00:00",
+  "generatedAt": "2026-12-14T04:08:47.557459+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9847,11 +9847,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:13187": {
+      "title": "A Charlie Brown Christmas",
+      "layouts": {
+        "top20": {
+          "baseline": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
+          "posterPath": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
+          "posterPath": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 841,
+    "clear": 5,
+    "text": 779,
     "unknown": 0
   },
   "unresolved": {
@@ -9905,11 +9938,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
@@ -9920,23 +9948,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:255834": {
+      "title": "Garfield",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1841136": {
       "title": "the eternal sunshine tour",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:947502": {
-      "title": "In Waves",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1584720": {
-      "title": "Recep Ivedik 8 - Part 1: On Tab",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:257161": {
-      "title": "Amazing Night",
+    "tv:231620": {
+      "title": "Natural High",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9955,13 +9978,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:284736": {
-      "title": "Boston Blue",
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:226285": {
-      "title": "Elsbeth",
+    "tv:284736": {
+      "title": "Boston Blue",
       "status": "unresolved",
       "mode": "excluded"
     },
