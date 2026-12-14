@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-14T15:01:04.088088+00:00",
+  "generatedAt": "2026-12-14T15:06:32.080154+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -4793,6 +4793,138 @@
         }
       },
       "checkedAt": "2026-12-14T15:01:03.805986+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1562642": {
+      "title": "Ghost Soldier",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-14T15:02:54.399689+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1283515": {
+      "title": "Verity",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 36,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T15:06:14.425483+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 52,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T15:06:27.746898+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1421903": {
+      "title": "Werwulf",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 41,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T15:06:31.701770+00:00",
       "qualityVersion": 3
     }
   }
