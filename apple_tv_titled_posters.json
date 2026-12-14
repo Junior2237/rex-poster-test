@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:15:31.461063+00:00",
+  "generatedAt": "2026-12-14T14:48:33.331223+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:02:26.484870+00:00"
+      "checkedAt": "2026-12-14T14:32:02.847226+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:10:47.888683+00:00"
+      "checkedAt": "2026-12-14T14:44:22.146066+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 93,
+          "discovered": 97,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T21:58:50.000665+00:00"
+      "checkedAt": "2026-12-14T14:31:37.323074+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:03:14.989262+00:00"
+      "checkedAt": "2026-12-14T14:36:50.467929+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1095,7 +1095,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 22,
+          "discovered": 25,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1113,13 +1113,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 5,
+          "discovered": 6,
           "checked": 3,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-08T02:31:46.161524+00:00"
+      "checkedAt": "2026-12-14T14:43:52.039250+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:13:11.233653+00:00"
+      "checkedAt": "2026-12-14T14:33:00.153051+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:06:40.021130+00:00"
+      "checkedAt": "2026-12-14T14:37:40.414577+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:15:27.780136+00:00"
+      "checkedAt": "2026-12-14T14:47:40.518882+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1895,7 +1895,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T21:53:56.407633+00:00"
+      "checkedAt": "2026-12-14T14:26:07.656100+00:00"
     },
     "tv:153312": {
       "title": "Tulsa King",
@@ -2707,13 +2707,29 @@
     },
     "movie:1263337": {
       "title": "Heart of the Beast",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/QTD1kU8h6GSVKddL5XNLITylu1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1602,
+        "detail": 623.03
+      },
+      "native": {
+        "path": "/QTD1kU8h6GSVKddL5XNLITylu1.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1602,
+        "detail": 623.03
+      },
       "providers": {
         "tmdb": {
           "discovered": 34,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -2735,7 +2751,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-12T10:08:13.974944+00:00"
+      "checkedAt": "2026-12-14T14:48:33.330666+00:00"
     },
     "tv:290856": {
       "title": "Marshals",
@@ -4095,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T21:58:05.350699+00:00"
+      "checkedAt": "2026-12-14T14:36:21.793112+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4311,7 +4327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:02:13.947695+00:00"
+      "checkedAt": "2026-12-14T14:31:14.866107+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4343,7 +4359,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:09:32.525661+00:00"
+      "checkedAt": "2026-12-14T14:39:20.370062+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4583,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T21:56:56.906656+00:00"
+      "checkedAt": "2026-12-14T14:29:33.012530+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -5063,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T04:48:57.185406+00:00"
+      "checkedAt": "2026-12-14T14:40:19.275053+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5071,7 +5087,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 13,
+          "discovered": 12,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -5095,7 +5111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:07:33.455689+00:00"
+      "checkedAt": "2026-12-14T14:36:07.825097+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5415,8 +5431,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 6,
-          "checked": 6,
+          "discovered": 7,
+          "checked": 7,
           "verified": 0,
           "status": "ok"
         },
@@ -5439,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T21:54:40.050785+00:00"
+      "checkedAt": "2026-12-14T14:27:49.647385+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5735,7 +5751,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 27,
+          "discovered": 26,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -5759,7 +5775,47 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:14:42.791227+00:00"
+      "checkedAt": "2026-12-14T14:44:16.748669+00:00"
+    },
+    "movie:617126": {
+      "title": "The Fantastic 4: First Steps",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/131702/posters/6814f032158e5.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.0965,
+        "detail": 1356.2
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 111,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 26,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 91,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-14T14:48:32.200576+00:00"
     }
   }
 }
