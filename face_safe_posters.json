@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-14T04:08:47.557459+00:00",
+  "generatedAt": "2026-12-14T21:41:00.967398+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9880,11 +9880,77 @@
           "selection": "confirmed"
         }
       }
+    },
+    "movie:1421903": {
+      "title": "Werwulf",
+      "layouts": {
+        "top20": {
+          "baseline": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+          "posterPath": "/tt6JTDgueDGNPNTKNEf6c1GJSXt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+          "posterPath": "/tt6JTDgueDGNPNTKNEf6c1GJSXt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:84958": {
+      "title": "Loki",
+      "layouts": {
+        "top20": {
+          "baseline": "/rovrONQ1exkew2WtunaJZ6m66Nd.jpg",
+          "posterPath": "/v5mtrmMVeERae88FUTevsOUAu0c.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/rovrONQ1exkew2WtunaJZ6m66Nd.jpg",
+          "posterPath": "/v5mtrmMVeERae88FUTevsOUAu0c.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 779,
+    "clear": 8,
+    "text": 870,
     "unknown": 0
   },
   "unresolved": {
@@ -9903,14 +9969,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:840430": {
       "title": "The Holdovers",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1137888": {
@@ -9920,6 +9986,11 @@
     },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:1663": {
+      "title": "The Six Million Dollar Man",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9943,18 +10014,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1090869": {
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:256726": {
       "title": "Tantara",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:255834": {
-      "title": "Garfield",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1841136": {
-      "title": "the eternal sunshine tour",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9963,8 +10029,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:255834": {
+      "title": "Garfield",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:336108": {
       "title": "Grifters",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9975,16 +10056,6 @@
     },
     "tv:253391": {
       "title": "Sheriff Country",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:284736": {
-      "title": "Boston Blue",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10015,6 +10086,11 @@
     },
     "tv:259731": {
       "title": "HIS & HERS",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:260463": {
+      "title": "Daemons of the Shadow Realm",
       "status": "unresolved",
       "mode": "excluded"
     }
