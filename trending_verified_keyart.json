@@ -53,6 +53,13 @@
       "source": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "evidence": "https://cjenm.com/en/featured-contents/signal/",
       "match": "reviewed series title treatment featuring the show's lead trio; not verified as issued by CJ ENM"
+    },
+    "movie:1381273": {
+      "file": "paper-tiger-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://www.datocms-assets.com/148598/1796394935-f04_030_paper_tiger_he_27x40_comp30f4.jpg",
+      "evidence": "https://www.neonrated.com/film/paper-tiger",
+      "match": "official NEON 4050 x 6000 home entertainment one-sheet, with Adam Driver, Scarlett Johansson and Miles Teller; full image fitted without enlargement"
     }
   }
 }
