@@ -5,8 +5,8 @@
 var WidgetMetadata={
   id:"junior.apple.tv.today.trending.titled.stills.4k",
   title:"Apple TV — Trending 4K with Titles",
-  description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
+  description:"Current TMDB Trending movies and shows with reviewed key art in a 4K landscape layout.",
+  author:"Junior",version:"1.0.2",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-trending-4k-with-titles",title:"Trending 4K with Titles",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
@@ -171,13 +171,35 @@ function appleTitledItem(item,registry){
 }
 
 
-function appleHQBackfill(rows,registry){
+
+var KEY_ART_BASE="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/rex-trending-composites/";
+async function loadVerifiedKeyArt(){
+  try {
+    var d=unwrap(await Widget.http.get(KEY_ART_BASE+"trending_verified_keyart.json",{headers:{Accept:"application/json"}}));
+    if(d&&d.schemaVersion===1&&d.cards&&typeof d.cards==="object"&&!Array.isArray(d.cards))return d.cards;
+  }catch(e){}
+  // Do not revive withdrawn cards if the registry is temporarily unreachable.
+  return {};
+}
+function keyArtCard(row,registry){
+  var art=registry[row.mediaType+":"+row.tmdbId];
+  if(!art||!/^https:\/\//.test(art.evidence)||!art.match)return null;
+  var url=art.mode==="portrait"&&/^[a-z0-9-]+-keyart-v[0-9]+\.jpg$/.test(art.file)
+    ?KEY_ART_BASE+"trending-keyart/"+art.file
+    :art.mode==="landscape"&&/^https:\/\/image\.tmdb\.org\/t\/p\/original\/[A-Za-z0-9_-]+\.jpg$/.test(art.source)?art.source:"";
+  if(!url)return null;
+  return Object.assign({},row,{posterPath:url,detailPoster:url,coverUrl:url,cleanPosterPath:url,
+    faceSafePosterPath:url,lockedPosterPath:url,backdropPath:url,backdropPaths:[url],
+    nativePosterOnly:true,posterProvider:"reviewed-keyart",posterWidth:3840,posterHeight:2160});
+}
+
+function appleHQBackfill(rows,keyArt){
   var out=[],seen=Object.create(null);
   for(var i=0;i<rows.length;i++){
     var row=rows[i],key=row.mediaType+":"+row.tmdbId;
     if(seen[key]||APPLE_EXCLUDED_TITLES[key])continue;
     seen[key]=true;
-    var item=appleTitledItem(row,registry);
+    var item=keyArtCard(row,keyArt);
     if(item)out.push(item);
   }
   // Every verified title is eligible immediately, even in a partial last page.
@@ -444,22 +466,14 @@ function todayRotation(rows,now,previous,day){
 }
 
 async function loadAppleTVTodayTrending(){
-  var now=Date.now(),publication=await todayPublished(now);
+  var now=Date.now(),results=await Promise.all([todayPublished(now),loadVerifiedKeyArt()]),publication=results[0],keyArt=results[1];
   // Use the chart and 4K approvals from the same scan. A separate Rex/TMDB
   // cache may have a different chart order or membership for a few minutes.
   var publishedChart=todayPublishedChart(publication);
   var chart=publishedChart&&now-Date.parse(publishedChart.generatedAt)<90*60000
     ? publishedChart : (await todayFetchChart(now))||publishedChart;
   if(!chart)return [];
-  var registry={posters:publication?publication.posters:{}};
-  // If TMDB moves a title before the scheduled scan, try existing verified
-  // artwork for that title. A completed publication avoids the large catalog.
-  var scheduled=new Set(publication?publication.chart.map(function(r){return r.key;}):[]);
-  if(!publication||chart.rows.some(function(r){return !scheduled.has(r.mediaType+":"+r.tmdbId);})){
-    var shared=await todayFetchArtwork();
-    registry={posters:Object.assign({},shared.posters,registry.posters)};
-  }
-  var rows=await appleNewestTitles(appleHQBackfill(chart.rows,registry));
+  var rows=await appleNewestTitles(appleHQBackfill(chart.rows,keyArt));
   if(!rows.length)return [];
   var key="daily-cursor-v3";
   var previous=appleNewestRotationState(now,[appleRotationSharedRead(key),todayMemory,startupCacheRead(key,Infinity)]);

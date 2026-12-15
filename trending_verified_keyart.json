@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "cards": {
+    "movie:1515392": {
+      "file": "bad-day-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://image.tmdb.org/t/p/original/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "evidence": "https://www.netflix.com/ca/title/81481306",
+      "match": "same campaign image of Cameron Diaz on scooter among police cars"
+    },
+    "movie:1458099": {
+      "file": "pickpocket-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://www.sonypictures.com/sites/default/files/title-key-art/theonlylivingpickpocket_onesheet_1400x2100_he.jpg",
+      "evidence": "https://www.sonypictures.com/movies/theonlylivingpickpocketinnewyork",
+      "match": "official Sony title key art"
+    },
+    "movie:969681": {
+      "file": "spider-man-brand-new-day-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://www.sonypictures.com/sites/default/files/title-key-art/spidermanbrandnewday_onesheet_1400x2100_1.jpg",
+      "evidence": "https://www.sonypictures.com/movies/spidermanbrandnewday",
+      "match": "official Sony title key art"
+    },
+    "movie:1368337": {
+      "file": "the-odyssey-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt18c3eb44d6f8d6d6/6acd0e896ac96c5416a0d117/TheOdyssey_keyart_desktop_2000x3000.jpg",
+      "evidence": "https://www.universalpicturesathome.com/movies/the-odyssey-2026",
+      "match": "official Universal title key art"
+    },
+    "movie:791523": {
+      "file": "wildwood-keyart-v1.jpg",
+      "mode": "portrait",
+      "source": "https://wildwoodmovie.com/images/epk/one-sheet.jpg",
+      "evidence": "https://wildwoodmovie.com/",
+      "match": "official LAIKA film-site one-sheet"
+    },
+    "movie:1003596": {
+      "mode": "landscape",
+      "source": "https://image.tmdb.org/t/p/original/uttJRcb0wwlrH71w7PQNr8AktD2.jpg",
+      "evidence": "https://movies.disney.com/avengers-doomsday",
+      "match": "reviewed promo-style treatment with matching green Avengers title logo; not verified as issued by Disney"
+    },
+    "movie:1400940": {
+      "mode": "landscape",
+      "source": "https://image.tmdb.org/t/p/original/96nVvB91qHbXkAThr7i46TLlLRt.jpg",
+      "evidence": "https://www.clayfacemovie.com/home/",
+      "match": "reviewed promo-style face and title treatment; not verified as issued by Warner Bros."
+    },
+    "tv:64840": {
+      "mode": "landscape",
+      "source": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
+      "evidence": "https://cjenm.com/en/featured-contents/signal/",
+      "match": "reviewed series title treatment featuring the show's lead trio; not verified as issued by CJ ENM"
+    }
+  }
+}
