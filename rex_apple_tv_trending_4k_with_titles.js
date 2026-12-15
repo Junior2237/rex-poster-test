@@ -6,7 +6,7 @@ var WidgetMetadata={
   id:"junior.apple.tv.today.trending.titled.stills.4k",
   title:"Apple TV — Trending 4K with Titles",
   description:"TMDB daily Trending Movies + TV with verified native 4K landscape title artwork. No Popular, weekly or off-chart entries.",
-  author:"Junior",version:"1.0.0",requiredVersion:"0.0.1",
+  author:"Junior",version:"1.0.1",requiredVersion:"0.0.1",
   modules:[{id:"apple-tv-trending-4k-with-titles",title:"Trending 4K with Titles",functionName:"loadAppleTVTodayTrending",cacheDuration:60,params:[]}]
 };
 var TMDB_BASE="https://image.tmdb.org/t/p/original";
@@ -171,35 +171,13 @@ function appleTitledItem(item,registry){
 }
 
 
-var COMPOSITE_BASE="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/rex-trending-composites/";
-var COMPOSITE_PILOT="https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/rex-titled-still-pilot-dec15/pilot/avengers-doomsday-4k-menu-safe-v2.jpg";
-async function loadComposites(){
-  try{
-    var d=unwrap(await Widget.http.get(COMPOSITE_BASE+"trending_4k_composites.json",{headers:{Accept:"application/json"}}));
-    if(d&&d.schemaVersion===1&&d.cards&&typeof d.cards==="object")return d.cards;
-  }catch(e){}
-  return {};
-}
-function titledStill(item,cards){
-  var key=item.mediaType+":"+item.tmdbId,card=cards[key],url=null;
-  if(card&&card.width===3840&&card.height===2160&&typeof card.file==="string"&&
-      new RegExp("^trending-composites/"+key.replace(":","-")+"-[a-f0-9]{16}\\.jpg$").test(card.file))
-    url=COMPOSITE_BASE+card.file;
-  if(!url&&key==="movie:1003596")url=COMPOSITE_PILOT;
-  if(!url)return null;
-  return Object.assign({},item,{coverUrl:url,posterPath:url,detailPoster:url,
-    backdropPath:url,backdropPaths:[url],cleanPosterPath:url,faceSafePosterPath:url,
-    lockedPosterPath:url,nativePosterOnly:true,posterWidth:3840,posterHeight:2160,
-    posterProvider:"rex-composite"});
-}
-
-function appleHQBackfill(rows,registry,cards){
+function appleHQBackfill(rows,registry){
   var out=[],seen=Object.create(null);
   for(var i=0;i<rows.length;i++){
     var row=rows[i],key=row.mediaType+":"+row.tmdbId;
     if(seen[key]||APPLE_EXCLUDED_TITLES[key])continue;
     seen[key]=true;
-    var item=appleTitledItem(row,registry)||titledStill(row,cards);
+    var item=appleTitledItem(row,registry);
     if(item)out.push(item);
   }
   // Every verified title is eligible immediately, even in a partial last page.
@@ -466,7 +444,7 @@ function todayRotation(rows,now,previous,day){
 }
 
 async function loadAppleTVTodayTrending(){
-  var now=Date.now(),results=await Promise.all([todayPublished(now),loadComposites()]),publication=results[0],composites=results[1];
+  var now=Date.now(),publication=await todayPublished(now);
   // Use the chart and 4K approvals from the same scan. A separate Rex/TMDB
   // cache may have a different chart order or membership for a few minutes.
   var publishedChart=todayPublishedChart(publication);
@@ -481,7 +459,7 @@ async function loadAppleTVTodayTrending(){
     var shared=await todayFetchArtwork();
     registry={posters:Object.assign({},shared.posters,registry.posters)};
   }
-  var rows=await appleNewestTitles(appleHQBackfill(chart.rows,registry,composites));
+  var rows=await appleNewestTitles(appleHQBackfill(chart.rows,registry));
   if(!rows.length)return [];
   var key="daily-cursor-v3";
   var previous=appleNewestRotationState(now,[appleRotationSharedRead(key),todayMemory,startupCacheRead(key,Infinity)]);
