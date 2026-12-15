@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-14T21:41:00.967398+00:00",
+  "generatedAt": "2026-12-15T20:13:27.374981+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -9946,11 +9946,308 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:291507": {
+      "title": "The Body",
+      "layouts": {
+        "top20": {
+          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+          "posterPath": "/vef8WUpojAkdov4mM88dg2TQm5i.jpg",
+          "before": 0.229,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 896,
+          "height": 1344,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+          "posterPath": "/vef8WUpojAkdov4mM88dg2TQm5i.jpg",
+          "before": 0.193,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 896,
+          "height": 1344,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1286656": {
+      "title": "I Play Rocky",
+      "layouts": {
+        "top20": {
+          "baseline": "/zE9mLn3Xc0PrIw5QemBMfZuFlYr.jpg",
+          "posterPath": "/yZzeHTehScWSfIQFupve3mO8ewG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zE9mLn3Xc0PrIw5QemBMfZuFlYr.jpg",
+          "posterPath": "/yZzeHTehScWSfIQFupve3mO8ewG.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1381273": {
+      "title": "Paper Tiger",
+      "layouts": {
+        "top20": {
+          "baseline": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+          "posterPath": "/yFA05tonourMNjeZS3DcjNyeTwt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+          "posterPath": "/yFA05tonourMNjeZS3DcjNyeTwt.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1379486": {
+      "title": "Victorian Psycho",
+      "layouts": {
+        "top20": {
+          "baseline": "/zepv1M2oSE0vOuu4DBklBnzl34M.jpg",
+          "posterPath": "/VEOOIKMUGiGOvaFM21duW9qzKU.jpg",
+          "before": 0.968,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zepv1M2oSE0vOuu4DBklBnzl34M.jpg",
+          "posterPath": "/VEOOIKMUGiGOvaFM21duW9qzKU.jpg",
+          "before": 0.806,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1147572": {
+      "title": "Narnia: The Magician's Nephew",
+      "layouts": {
+        "top20": {
+          "baseline": "/te4RPpaeCHJUpXygIkXJUhEqlCa.jpg",
+          "posterPath": "/te4RPpaeCHJUpXygIkXJUhEqlCa.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/te4RPpaeCHJUpXygIkXJUhEqlCa.jpg",
+          "posterPath": "/te4RPpaeCHJUpXygIkXJUhEqlCa.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1870711": {
+      "title": "Avengers: Doomsday World Premiere",
+      "layouts": {
+        "top20": {
+          "baseline": "/xhQOIRgw0S1f5MLBj50BYs7Fm3E.jpg",
+          "posterPath": "/xhQOIRgw0S1f5MLBj50BYs7Fm3E.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/xhQOIRgw0S1f5MLBj50BYs7Fm3E.jpg",
+          "posterPath": "/xhQOIRgw0S1f5MLBj50BYs7Fm3E.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "tv:256726": {
+      "title": "Tantara",
+      "layouts": {
+        "top20": {
+          "baseline": "/yyt9KWNbaUzL2iVr7WyUP39hhck.jpg",
+          "posterPath": "/yyt9KWNbaUzL2iVr7WyUP39hhck.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/yyt9KWNbaUzL2iVr7WyUP39hhck.jpg",
+          "posterPath": "/yyt9KWNbaUzL2iVr7WyUP39hhck.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:822119": {
+      "title": "Captain America: Brave New World",
+      "layouts": {
+        "top20": {
+          "baseline": "/pDRk4CHForp28shN9V0DgB0BnW8.jpg",
+          "posterPath": "/56mIu1630ALe3F9RP1Szlv0qVyb.jpg",
+          "before": 0.037,
+          "after": 0.009,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pDRk4CHForp28shN9V0DgB0BnW8.jpg",
+          "posterPath": "/56mIu1630ALe3F9RP1Szlv0qVyb.jpg",
+          "before": 0.0,
+          "after": 0.009,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:533535": {
+      "title": "Deadpool & Wolverine",
+      "layouts": {
+        "top20": {
+          "baseline": "/jbwYaoYWZwxtPP76AZnfYKQjCEB.jpg",
+          "posterPath": "/kHYkLHSkI5h5mrkUZJul4qVMoKv.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/jbwYaoYWZwxtPP76AZnfYKQjCEB.jpg",
+          "posterPath": "/kHYkLHSkI5h5mrkUZJul4qVMoKv.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 870,
+    "clear": 15,
+    "text": 890,
     "unknown": 0
   },
   "unresolved": {
@@ -9979,18 +10276,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:1663": {
-      "title": "The Six Million Dollar Man",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -9999,8 +10286,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:291507": {
-      "title": "The Body",
+    "tv:1663": {
+      "title": "The Six Million Dollar Man",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10009,8 +10296,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:202113": {
+      "title": "The Twelve",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:213375": {
       "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1620662": {
+      "title": "The Champs",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10019,18 +10321,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:256726": {
-      "title": "Tantara",
+    "movie:1461490": {
+      "title": "Hershey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:231620": {
-      "title": "Natural High",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:255834": {
-      "title": "Garfield",
+    "tv:331822": {
+      "title": "Sunshine Girls",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10039,19 +10336,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:336108": {
-      "title": "Grifters",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "movie:1137888": {
+      "title": "The Man with the Bag",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:253391": {
