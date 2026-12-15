@@ -6,12 +6,12 @@ var WidgetMetadata = {
   id: "junior.apple.tv.titled.still.pilot.dec15",
   title: "Apple TV — 4K Titled Still Test",
   description: "One externally hosted titled backdrop to test Rex on tvOS.",
-  author: "Junior", version: "1.0.0", requiredVersion: "0.0.1",
+  author: "Junior", version: "1.0.1", requiredVersion: "0.0.1",
   modules: [{id:"4k-titled-still-test",title:"4K Titled Still Test",
     functionName:"loadAppleTVTitledStillTest",cacheDuration:60,params:[]}]
 };
 async function loadAppleTVTitledStillTest() {
-  var image = "https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/rex-titled-still-pilot-dec15/pilot/avengers-doomsday-4k-test.jpg";
+  var image = "https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/rex-titled-still-pilot-dec15/pilot/avengers-doomsday-4k-menu-safe-v2.jpg";
   return [{
     id:1003596,tmdbId:1003596,type:"tmdb",mediaType:"movie",
     title:"Avengers: Doomsday",year:2026,
