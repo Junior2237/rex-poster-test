@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T14:48:33.331223+00:00",
+  "generatedAt": "2026-12-15T14:30:28.933913+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:32:02.847226+00:00"
+      "checkedAt": "2026-12-15T14:14:25.922389+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:44:22.146066+00:00"
+      "checkedAt": "2026-12-15T14:22:29.068098+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 97,
+          "discovered": 92,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:31:37.323074+00:00"
+      "checkedAt": "2026-12-15T14:13:02.807480+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:36:50.467929+00:00"
+      "checkedAt": "2026-12-15T14:25:45.298668+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:43:52.039250+00:00"
+      "checkedAt": "2026-12-15T14:27:17.676059+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:33:00.153051+00:00"
+      "checkedAt": "2026-12-15T14:21:02.899076+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:37:40.414577+00:00"
+      "checkedAt": "2026-12-15T14:17:35.549374+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:00:04.438798+00:00"
+      "checkedAt": "2026-12-15T14:22:29.594215+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -1895,7 +1895,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:26:07.656100+00:00"
+      "checkedAt": "2026-12-15T14:14:04.958067+00:00"
     },
     "tv:153312": {
       "title": "Tulsa King",
@@ -4007,7 +4007,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-13T22:14:27.260997+00:00"
+      "checkedAt": "2026-12-15T14:30:27.819572+00:00"
     },
     "tv:157061": {
       "title": "The Devil's Hour",
@@ -4327,7 +4327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:31:14.866107+00:00"
+      "checkedAt": "2026-12-15T14:13:10.727075+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4359,7 +4359,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:39:20.370062+00:00"
+      "checkedAt": "2026-12-15T14:29:00.785355+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4983,7 +4983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:13:52.739650+00:00"
+      "checkedAt": "2026-12-15T14:17:31.460068+00:00"
     },
     "tv:248830": {
       "title": "Stick",
@@ -5047,7 +5047,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:01:23.932472+00:00"
+      "checkedAt": "2026-12-15T14:30:28.933475+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5055,8 +5055,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 5,
-          "checked": 5,
+          "discovered": 7,
+          "checked": 7,
           "verified": 0,
           "status": "ok"
         },
@@ -5079,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:40:19.275053+00:00"
+      "checkedAt": "2026-12-15T14:25:36.159065+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5111,7 +5111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:36:07.825097+00:00"
+      "checkedAt": "2026-12-15T14:10:53.777053+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5119,8 +5119,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -5143,7 +5143,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T04:55:27.626426+00:00"
+      "checkedAt": "2026-12-15T14:28:40.840159+00:00"
     },
     "movie:1248832": {
       "title": "Digger",
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:27:49.647385+00:00"
+      "checkedAt": "2026-12-15T14:08:47.182325+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:44:16.748669+00:00"
+      "checkedAt": "2026-12-15T14:28:21.310678+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5816,6 +5816,94 @@
         }
       },
       "checkedAt": "2026-12-14T14:48:32.200576+00:00"
+    },
+    "movie:1421903": {
+      "title": "Werwulf",
+      "best": {
+        "path": "/cVQUKgAMhP00pgRnNAyo9trvTxZ.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1196,
+        "detail": 415.19
+      },
+      "native": {
+        "path": "/cVQUKgAMhP00pgRnNAyo9trvTxZ.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1196,
+        "detail": 415.19
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 26,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-15T14:10:06.179325+00:00"
+    },
+    "tv:80748": {
+      "title": "FBI",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/posters/5b7dd59bd6c65.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.0379,
+        "detail": 754.73
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 29,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 21,
+          "checked": 8,
+          "verified": 3,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-15T14:20:46.338536+00:00"
     }
   }
 }
