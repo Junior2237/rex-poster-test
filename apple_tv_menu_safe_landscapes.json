@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-15T14:43:54.007632+00:00",
+  "generatedAt": "2026-12-16T08:52:37.801140+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -5483,6 +5483,199 @@
         }
       },
       "checkedAt": "2026-12-15T14:43:53.502372+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1461490": {
+      "title": "Hershey",
+      "best": {
+        "path": "/s9spNiFREwNLLr0CbXZavwpjrxT.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6318,
+        "detail": 651.81
+      },
+      "native": {
+        "path": "/s9spNiFREwNLLr0CbXZavwpjrxT.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6318,
+        "detail": 651.81
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:50:32.326865+00:00",
+      "recheckedPrior": true,
+      "qualityVersion": 3
+    },
+    "movie:1760638": {
+      "title": "You Can't Leave",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-16T08:51:28.555830+00:00",
+      "qualityVersion": 3
+    },
+    "tv:203483": {
+      "title": "River of No Return",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:52:13.372539+00:00",
+      "qualityVersion": 3
+    },
+    "tv:95350": {
+      "title": "Lanterns",
+      "best": {
+        "path": "/rhHaXPUbR706jUloJDbKDdOu4dM.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.7261,
+        "detail": 1674.91
+      },
+      "native": {
+        "path": "/rhHaXPUbR706jUloJDbKDdOu4dM.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.7261,
+        "detail": 1674.91
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 28,
+          "checked": 20,
+          "verified": 4,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 18,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:52:37.486131+00:00",
       "qualityVersion": 3
     }
   }
