@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-15T20:13:27.374981+00:00",
+  "generatedAt": "2026-12-16T09:39:04.835471+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10243,11 +10243,242 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1437396": {
+      "title": "Your Mother Your Mother Your Mother",
+      "layouts": {
+        "top20": {
+          "baseline": "/fc7dru5F7Da7jkiu1suC7H1zhsl.jpg",
+          "posterPath": "/coJCI8bgQdwDb9TsdG2Ecqy1Pfx.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/fc7dru5F7Da7jkiu1suC7H1zhsl.jpg",
+          "posterPath": "/coJCI8bgQdwDb9TsdG2Ecqy1Pfx.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:20334": {
+      "title": "The Shop Around the Corner",
+      "layouts": {
+        "top20": {
+          "baseline": "/wgeZbTrUwVb84sgnoGFmZYotoMT.jpg",
+          "posterPath": "/dc9c50YLYSOiSgLuysQCRAPXrYu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 656,
+          "height": 984,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/wgeZbTrUwVb84sgnoGFmZYotoMT.jpg",
+          "posterPath": "/dc9c50YLYSOiSgLuysQCRAPXrYu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 656,
+          "height": 984,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:75191": {
+      "title": "The Terror",
+      "layouts": {
+        "trending": {
+          "baseline": "/fUVn5mScv83FfwrRUUR694yA7bd.jpg",
+          "posterPath": "/1cSpDVVi17qqGf3rTmlMIEyuypl.jpg",
+          "before": 0.042,
+          "after": 0.033,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/fUVn5mScv83FfwrRUUR694yA7bd.jpg",
+          "posterPath": "/5XifMauvpysSslZmE3JWAVed22D.jpg",
+          "before": 0.068,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 658,
+          "height": 935,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:337372": {
+      "title": "Esref Tek",
+      "layouts": {
+        "top20": {
+          "baseline": "/42XH2EafiAzdSnjhsNADMXcsUmr.jpg",
+          "posterPath": "/tn7akCoJlxFkVKRnL69ZGXMfrY8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 899,
+          "height": 1350,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/42XH2EafiAzdSnjhsNADMXcsUmr.jpg",
+          "posterPath": "/tn7akCoJlxFkVKRnL69ZGXMfrY8.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 899,
+          "height": 1350,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1620662": {
+      "title": "The Champs",
+      "layouts": {
+        "top20": {
+          "baseline": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+          "posterPath": "/mb4MskCtf51VInMaZwAONP60S93.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+          "posterPath": "/mb4MskCtf51VInMaZwAONP60S93.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:291334": {
+      "title": "The Fall and Rise of Reggie Dinkins",
+      "layouts": {
+        "top20": {
+          "baseline": "/hGXxtEBEl9ExsQacCFLmep50Nck.jpg",
+          "posterPath": "/3Qye5a68YyIXYt8tJDO1QkLttMj.jpg",
+          "before": 0.277,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1680,
+          "height": 2521,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/hGXxtEBEl9ExsQacCFLmep50Nck.jpg",
+          "posterPath": "/3Qye5a68YyIXYt8tJDO1QkLttMj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1680,
+          "height": 2521,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:287527": {
+      "title": "The Testaments",
+      "layouts": {
+        "top20": {
+          "baseline": "/xI1wz2quDd0UXAoJmHINP80det4.jpg",
+          "posterPath": "/4L2RMgWa6j4il41vKKyrNzpGy5F.jpg",
+          "before": 0.321,
+          "after": 0.014,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1920,
+          "height": 2880,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/xI1wz2quDd0UXAoJmHINP80det4.jpg",
+          "posterPath": "/4L2RMgWa6j4il41vKKyrNzpGy5F.jpg",
+          "before": 0.299,
+          "after": 0.014,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1920,
+          "height": 2880,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 15,
-    "text": 890,
+    "text": 1015,
     "unknown": 0
   },
   "unresolved": {
@@ -10286,16 +10517,6 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:1663": {
-      "title": "The Six Million Dollar Man",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:308762": {
-      "title": "Crime in Progress",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:202113": {
       "title": "The Twelve",
       "status": "unresolved",
@@ -10306,18 +10527,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1620662": {
-      "title": "The Champs",
+    "tv:308762": {
+      "title": "Crime in Progress",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1090869": {
-      "title": "The Lord of the Rings: The Hunt for Gollum",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10328,6 +10549,11 @@
     },
     "tv:331822": {
       "title": "Sunshine Girls",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1760638": {
+      "title": "You Can't Leave",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10346,13 +10572,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:253391": {
-      "title": "Sheriff Country",
+    "tv:50042": {
+      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
