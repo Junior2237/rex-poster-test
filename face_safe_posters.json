@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-16T09:39:04.835471+00:00",
+  "generatedAt": "2026-12-16T21:41:32.152465+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10344,7 +10344,7 @@
       }
     },
     "tv:337372": {
-      "title": "Esref Tek",
+      "title": "Eshref Tek",
       "layouts": {
         "top20": {
           "baseline": "/42XH2EafiAzdSnjhsNADMXcsUmr.jpg",
@@ -10474,11 +10474,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:656908": {
+      "title": "Ramayana: Rise of a Legend",
+      "layouts": {
+        "trending": {
+          "baseline": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+          "posterPath": "/s9o3BABxHzg71WJ8BUB7evLNMzq.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+          "posterPath": "/A4N1HAOFSnTh9uSpPlnrALifbYf.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 15,
-    "text": 1015,
+    "clear": 9,
+    "text": 1021,
     "unknown": 0
   },
   "unresolved": {
@@ -10522,11 +10555,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:308762": {
       "title": "Crime in Progress",
       "status": "unresolved",
@@ -10537,8 +10565,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10547,8 +10585,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:331822": {
-      "title": "Sunshine Girls",
+    "tv:249522": {
+      "title": "Beast Games",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:230003": {
+      "title": "The Cage",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:284200": {
+      "title": "Liao Zhai",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1780021": {
+      "title": "Another Disaster Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10557,8 +10610,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1300926": {
-      "title": "The Angry Birds Movie 3",
+    "tv:336108": {
+      "title": "Grifters",
       "status": "unresolved",
       "mode": "excluded"
     },
