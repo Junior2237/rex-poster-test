@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-16T21:34:54.009940+00:00",
+  "generatedAt": "2026-12-16T21:38:10.805128+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -6249,6 +6249,168 @@
         }
       },
       "checkedAt": "2026-12-16T21:34:53.778220+00:00",
+      "qualityVersion": 3
+    },
+    "tv:233970": {
+      "title": "The Thirteen-Hongs in Canton",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-16T21:34:55.823549+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1780021": {
+      "title": "Another Disaster Holiday",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-16T21:34:55.960038+00:00",
+      "qualityVersion": 3
+    },
+    "movie:656908": {
+      "title": "Ramayana: Rise of a Legend",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 56,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T21:38:09.590656+00:00",
+      "qualityVersion": 3
+    },
+    "tv:248830": {
+      "title": "Stick",
+      "best": {
+        "path": "/7gN4Udmvw5tPimBjIrxlvnRPHBD.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6307,
+        "detail": 644.41
+      },
+      "native": {
+        "path": "/7gN4Udmvw5tPimBjIrxlvnRPHBD.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6307,
+        "detail": 644.41
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T21:38:10.589389+00:00",
       "qualityVersion": 3
     }
   }
