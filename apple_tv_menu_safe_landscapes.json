@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-16T08:54:46.265869+00:00",
+  "generatedAt": "2026-12-16T08:59:43.103854+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -5808,6 +5808,138 @@
         }
       },
       "checkedAt": "2026-12-16T08:54:45.849630+00:00",
+      "qualityVersion": 3
+    },
+    "tv:310818": {
+      "title": "Yunchu's Vengeance",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:57:35.503414+00:00",
+      "qualityVersion": 3
+    },
+    "tv:338215": {
+      "title": "The Riot",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:58:29.545260+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1560520": {
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 90,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:59:09.644162+00:00",
+      "qualityVersion": 3
+    },
+    "tv:117488": {
+      "title": "Yellowjackets",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 99,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 13,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 29,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-16T08:59:42.742947+00:00",
       "qualityVersion": 3
     }
   }
