@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-17T14:33:02.846753+00:00",
+  "generatedAt": "2026-12-17T15:30:59.032700+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10672,11 +10672,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1260649": {
+      "title": "Jumanji: Open World",
+      "layouts": {
+        "top20": {
+          "baseline": "/yZItOr3rubaPBgDTpLJ53WleLaE.jpg",
+          "posterPath": "/A4GWP6B7ansY8Bqf5AnT8cZqYCo.jpg",
+          "before": 0.362,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yZItOr3rubaPBgDTpLJ53WleLaE.jpg",
+          "posterPath": "/A4GWP6B7ansY8Bqf5AnT8cZqYCo.jpg",
+          "before": 0.207,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 11,
-    "text": 968,
+    "clear": 5,
+    "text": 881,
     "unknown": 0
   },
   "unresolved": {
@@ -10755,13 +10788,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:297921": {
-      "title": "Warriors Brisk in Snow",
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:283220": {
       "title": "Quiztopia",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:297921": {
+      "title": "Warriors Brisk in Snow",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10782,6 +10820,11 @@
     },
     "movie:1780021": {
       "title": "Another Disaster Holiday",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:291074": {
+      "title": "ted: the animated series",
       "status": "unresolved",
       "mode": "excluded"
     },
