@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-17T06:50:31.644182+00:00",
+  "generatedAt": "2026-12-17T13:51:42.919270+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -6837,6 +6837,214 @@
         }
       },
       "checkedAt": "2026-12-17T06:50:31.321690+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1417487": {
+      "title": "Chor Nikal Ke Bhaga 2",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-17T13:46:47.532473+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1437696": {
+      "title": "Fatherland",
+      "best": {
+        "path": "/fN3pUep4USUvhdYjf0DxSFf7o7I.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6758,
+        "detail": 1012.61
+      },
+      "native": {
+        "path": "/fN3pUep4USUvhdYjf0DxSFf7o7I.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6758,
+        "detail": 1012.61
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 30,
+          "checked": 16,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T13:46:57.759189+00:00",
+      "recheckedPrior": true,
+      "qualityVersion": 3
+    },
+    "tv:250307": {
+      "title": "The Pitt",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/448176/backgrounds/6785893869e4c.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6045,
+        "detail": 495.48
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 59,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 30,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T13:51:27.482363+00:00",
+      "qualityVersion": 3
+    },
+    "tv:615": {
+      "title": "Futurama",
+      "best": {
+        "path": "/amIBC6X4QptYap84VCPGtWMksYv.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5827,
+        "detail": 398.46
+      },
+      "native": {
+        "path": "/amIBC6X4QptYap84VCPGtWMksYv.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.5827,
+        "detail": 398.46
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 88,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 25,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 54,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T13:51:39.911925+00:00",
       "qualityVersion": 3
     }
   }
