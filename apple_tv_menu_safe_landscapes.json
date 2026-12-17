@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-17T22:29:36.566789+00:00",
+  "generatedAt": "2026-12-17T22:33:18.751214+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -7441,6 +7441,138 @@
         }
       },
       "checkedAt": "2026-12-17T22:29:36.372025+00:00",
+      "qualityVersion": 3
+    },
+    "tv:345187": {
+      "title": "Sunny Days",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-17T22:29:38.769051+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1573054": {
+      "title": "Play House",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-17T22:32:30.283038+00:00",
+      "qualityVersion": 3
+    },
+    "tv:283428": {
+      "title": "The Ramparts of Ice",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T22:33:16.657845+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1492198": {
+      "title": "Artificial",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 98,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T22:33:18.571772+00:00",
       "qualityVersion": 3
     }
   }
