@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:23:38.949841+00:00",
+  "generatedAt": "2026-12-17T13:38:34.427595+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-16T21:32:25.649776+00:00"
+      "checkedAt": "2026-12-17T13:38:31.462884+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 99,
+          "discovered": 100,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:10:09.679914+00:00"
+      "checkedAt": "2026-12-17T13:28:56.251936+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:13:02.412802+00:00"
+      "checkedAt": "2026-12-17T13:31:26.984799+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:21:59.107482+00:00"
+      "checkedAt": "2026-12-17T13:33:55.256218+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4111,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:19:19.379716+00:00"
+      "checkedAt": "2026-12-17T13:35:53.047457+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4599,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:18:44.843709+00:00"
+      "checkedAt": "2026-12-17T13:33:09.762093+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -5047,7 +5047,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:14:17.354726+00:00"
+      "checkedAt": "2026-12-17T13:31:31.217883+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5079,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-16T09:01:25.024301+00:00"
+      "checkedAt": "2026-12-17T13:37:15.118062+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:09:32.603825+00:00"
+      "checkedAt": "2026-12-17T13:26:17.242571+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:19:50.586293+00:00"
+      "checkedAt": "2026-12-17T13:38:34.427210+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5935,7 +5935,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:08:19.613091+00:00"
+      "checkedAt": "2026-12-17T13:28:48.673088+00:00"
     },
     "movie:1381273": {
       "title": "Paper Tiger",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:06:37.125394+00:00"
+      "checkedAt": "2026-12-17T13:25:16.163037+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5999,7 +5999,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:03:59.239431+00:00"
+      "checkedAt": "2026-12-17T13:22:19.687565+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:03:59.518491+00:00"
+      "checkedAt": "2026-12-17T13:22:40.017774+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6247,7 +6247,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:05:01.105713+00:00"
+      "checkedAt": "2026-12-17T13:23:42.098078+00:00"
     },
     "movie:1437396": {
       "title": "Your Mother Your Mother Your Mother",
@@ -6327,7 +6327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T06:07:17.765770+00:00"
+      "checkedAt": "2026-12-17T13:25:26.740671+00:00"
     },
     "movie:822119": {
       "title": "Captain America: Brave New World",
@@ -6368,6 +6368,54 @@
         }
       },
       "checkedAt": "2026-12-17T06:23:38.949396+00:00"
+    },
+    "movie:1288059": {
+      "title": "I Want Your Sex",
+      "best": {
+        "path": "/6jMm9i0a80Q7jdwcMrQKLOTQrCv.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.0576,
+        "detail": 222.68
+      },
+      "native": {
+        "path": "/6jMm9i0a80Q7jdwcMrQKLOTQrCv.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.0576,
+        "detail": 222.68
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-17T13:38:33.566560+00:00"
     }
   }
 }
