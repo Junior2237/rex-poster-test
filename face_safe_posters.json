@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-16T21:41:32.152465+00:00",
+  "generatedAt": "2026-12-17T14:33:02.846753+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10507,11 +10507,176 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:866346": {
+      "title": "The Retirement Plan",
+      "layouts": {
+        "top20": {
+          "baseline": "/oiIqg7n8WXjIammZumXbaC5ognp.jpg",
+          "posterPath": "/lRJVTDKjAsAXNxUdHh8U94l9ubP.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/oiIqg7n8WXjIammZumXbaC5ognp.jpg",
+          "posterPath": "/lRJVTDKjAsAXNxUdHh8U94l9ubP.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:320759": {
+      "title": "Hide and See!",
+      "layouts": {
+        "top20": {
+          "baseline": "/fWrRHSbvFeZXlycUTpvNemoYMOC.jpg",
+          "posterPath": "/jMzYfiQuH6mlLJ1igZ8qMc2iaJI.jpg",
+          "before": 0.517,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/fWrRHSbvFeZXlycUTpvNemoYMOC.jpg",
+          "posterPath": "/jMzYfiQuH6mlLJ1igZ8qMc2iaJI.jpg",
+          "before": 0.272,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:284200": {
+      "title": "Liao Zhai",
+      "layouts": {
+        "top20": {
+          "baseline": "/1sLsxcV66Qaez7iyMdrGhTQpMxy.jpg",
+          "posterPath": "/1sLsxcV66Qaez7iyMdrGhTQpMxy.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/1sLsxcV66Qaez7iyMdrGhTQpMxy.jpg",
+          "posterPath": "/1sLsxcV66Qaez7iyMdrGhTQpMxy.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1137888": {
+      "title": "The Man with the Bag",
+      "layouts": {
+        "top20": {
+          "baseline": "/bWAN0kbXT6IFuanOjaFUBtLwBfm.jpg",
+          "posterPath": "/uuk2ZchbWm6qszspJFyKPyefQTH.jpg",
+          "before": 0.18,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/bWAN0kbXT6IFuanOjaFUBtLwBfm.jpg",
+          "posterPath": "/uuk2ZchbWm6qszspJFyKPyefQTH.jpg",
+          "before": 0.076,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:60603": {
+      "title": "The Curse of Oak Island",
+      "layouts": {
+        "top20": {
+          "baseline": "/zN0YWnldOddu3g888kk7OnAXRcn.jpg",
+          "posterPath": "/u105c4Z4sIBCnEr0zf8AJ7FZ42a.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zN0YWnldOddu3g888kk7OnAXRcn.jpg",
+          "posterPath": "/u105c4Z4sIBCnEr0zf8AJ7FZ42a.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 9,
-    "text": 1021,
+    "clear": 11,
+    "text": 968,
     "unknown": 0
   },
   "unresolved": {
@@ -10545,18 +10710,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:202113": {
       "title": "The Twelve",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:308762": {
-      "title": "Crime in Progress",
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10565,13 +10730,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
+    "tv:308762": {
+      "title": "Crime in Progress",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "tv:213375": {
+      "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10580,13 +10745,28 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1461490": {
-      "title": "Hershey",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "movie:1417487": {
+      "title": "Chor Nikal Ke Bhaga 2",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:297921": {
+      "title": "Warriors Brisk in Snow",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:283220": {
+      "title": "Quiztopia",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1461490": {
+      "title": "Hershey",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10595,8 +10775,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:284200": {
-      "title": "Liao Zhai",
+    "movie:1831555": {
+      "title": "A Deadly Affair: The Pamela Smart Story",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10605,29 +10785,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1760638": {
-      "title": "You Can't Leave",
+    "tv:254364": {
+      "title": "True Love in Disguise",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:336108": {
-      "title": "Grifters",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1137888": {
-      "title": "The Man with the Bag",
+    "movie:1228834": {
+      "title": "The Fix",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:50042": {
-      "title": "Below Deck",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
