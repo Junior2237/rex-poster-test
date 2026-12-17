@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-17T15:30:59.032700+00:00",
+  "generatedAt": "2026-12-17T20:56:25.818269+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10705,11 +10705,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1461490": {
+      "title": "Hershey",
+      "layouts": {
+        "top20": {
+          "baseline": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+          "posterPath": "/nRhKwv0iRNsHPWShtfvJmTcfdrc.jpg",
+          "before": 0.575,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+          "posterPath": "/nRhKwv0iRNsHPWShtfvJmTcfdrc.jpg",
+          "before": 0.357,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 881,
+    "clear": 6,
+    "text": 920,
     "unknown": 0
   },
   "unresolved": {
@@ -10753,11 +10786,6 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:270596": {
       "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
@@ -10773,8 +10801,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
+    "movie:1417487": {
+      "title": "Chor Nikal Ke Bhaga 2",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10783,8 +10811,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1417487": {
-      "title": "Chor Nikal Ke Bhaga 2",
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10803,8 +10831,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1461490": {
-      "title": "Hershey",
+    "tv:291074": {
+      "title": "ted: the animated series",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10813,28 +10846,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1831555": {
-      "title": "A Deadly Affair: The Pamela Smart Story",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1780021": {
       "title": "Another Disaster Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:291074": {
-      "title": "ted: the animated series",
+    "movie:1831555": {
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:254364": {
       "title": "True Love in Disguise",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1228834": {
-      "title": "The Fix",
       "status": "unresolved",
       "mode": "excluded"
     },
