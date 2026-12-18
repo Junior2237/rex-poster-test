@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-18T15:27:08.398807+00:00",
+  "generatedAt": "2026-12-18T21:02:10.718847+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10991,8 +10991,8 @@
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 915,
+    "clear": 5,
+    "text": 841,
     "unknown": 0
   },
   "unresolved": {
@@ -11066,28 +11066,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1213643": {
       "title": "Killing Castro",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:297921": {
-      "title": "Warriors Brisk in Snow",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1228834": {
       "title": "The Fix",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1300926": {
-      "title": "The Angry Birds Movie 3",
       "status": "unresolved",
       "mode": "excluded"
     },
