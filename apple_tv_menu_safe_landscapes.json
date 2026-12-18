@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-18T05:59:46.491795+00:00",
+  "generatedAt": "2026-12-18T06:04:56.608001+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -7969,6 +7969,138 @@
         }
       },
       "checkedAt": "2026-12-18T05:59:46.255565+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1375156": {
+      "title": "Udta Teer",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 13,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-18T06:03:03.708785+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1371730": {
+      "title": "Love Language",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T06:04:24.906588+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1117898": {
+      "title": "The Cat in the Hat",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 132,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T06:04:53.050607+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1244523": {
+      "title": "Beware Boiúna",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 85,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T06:04:56.423711+00:00",
       "qualityVersion": 3
     }
   }
