@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-17T20:56:25.818269+00:00",
+  "generatedAt": "2026-12-18T06:00:57.076057+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10738,11 +10738,162 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:13368": {
+      "title": "White Christmas",
+      "layouts": {
+        "top20": {
+          "baseline": "/iZKsIWfKzn2PoX7MMDSvphox7l3.jpg",
+          "posterPath": "/zbipUaCH2CU76Smn4walIx54RDs.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/iZKsIWfKzn2PoX7MMDSvphox7l3.jpg",
+          "posterPath": "/zbipUaCH2CU76Smn4walIx54RDs.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:5255": {
+      "title": "The Polar Express",
+      "layouts": {
+        "top20": {
+          "baseline": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+          "posterPath": "/lGi90BBFvy8sOIVtL3b26HqUQyC.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+          "posterPath": "/lGi90BBFvy8sOIVtL3b26HqUQyC.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1417487": {
+      "title": "Chor Nikal Ke Bhaga 2",
+      "layouts": {
+        "top20": {
+          "baseline": "/mbVbSmx5QLFc54O5OpEnghwnoNX.jpg",
+          "posterPath": "/mbVbSmx5QLFc54O5OpEnghwnoNX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/mbVbSmx5QLFc54O5OpEnghwnoNX.jpg",
+          "posterPath": "/mbVbSmx5QLFc54O5OpEnghwnoNX.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1272405": {
+      "title": "Kungfu (International Cut)",
+      "layouts": {
+        "top20": {
+          "baseline": "/w9OOTqWdJv6Vp3RnKqCOZdiorrh.jpg",
+          "posterPath": "/kuJBsETAq6SAKjlHPxHGFmLZ94J.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1600,
+          "height": 2400,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/w9OOTqWdJv6Vp3RnKqCOZdiorrh.jpg",
+          "posterPath": "/kuJBsETAq6SAKjlHPxHGFmLZ94J.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1600,
+          "height": 2400,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:305156": {
+      "title": "Lust",
+      "layouts": {
+        "trending": {
+          "baseline": "/wZSkyGKIgMDmeeH7mO8JgtjOfmO.jpg",
+          "posterPath": "/ot78bpV7oeM1A8zSMaamMYdC0zn.jpg",
+          "before": 0.269,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 6,
-    "text": 920,
+    "clear": 9,
+    "text": 918,
     "unknown": 0
   },
   "unresolved": {
@@ -10786,33 +10937,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:308762": {
       "title": "Crime in Progress",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1417487": {
-      "title": "Chor Nikal Ke Bhaga 2",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10826,8 +10957,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:297921": {
-      "title": "Warriors Brisk in Snow",
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10836,13 +10967,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:230003": {
-      "title": "The Cage",
+    "tv:297921": {
+      "title": "Warriors Brisk in Snow",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10851,9 +10982,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1831555": {
-      "title": "A Deadly Affair: The Pamela Smart Story",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:305156": {
+      "title": "Lust",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1300926": {
@@ -10861,14 +10997,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:254364": {
-      "title": "True Love in Disguise",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1236153": {
