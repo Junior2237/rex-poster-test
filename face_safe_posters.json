@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-18T06:00:57.076057+00:00",
+  "generatedAt": "2026-12-18T15:27:08.398807+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10889,11 +10889,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:296244": {
+      "title": "Frisco King",
+      "layouts": {
+        "top20": {
+          "baseline": "/vJlas7Cmqt1THeiMyAuXQ5X0YuE.jpg",
+          "posterPath": "/mvRoY83EjWRaYHHfbeCNViNbWmU.jpg",
+          "before": 0.51,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vJlas7Cmqt1THeiMyAuXQ5X0YuE.jpg",
+          "posterPath": "/mvRoY83EjWRaYHHfbeCNViNbWmU.jpg",
+          "before": 0.405,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:236356": {
+      "title": "Family Matters",
+      "layouts": {
+        "top20": {
+          "baseline": "/wvTAnkG6jhKjhnjmZCbbdHlQPxQ.jpg",
+          "posterPath": "/wvTAnkG6jhKjhnjmZCbbdHlQPxQ.jpg",
+          "before": 0.032,
+          "after": 0.032,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/wvTAnkG6jhKjhnjmZCbbdHlQPxQ.jpg",
+          "posterPath": "/wvTAnkG6jhKjhnjmZCbbdHlQPxQ.jpg",
+          "before": 0.001,
+          "after": 0.001,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1619544": {
+      "title": "Crappy Birthday to You",
+      "layouts": {
+        "top20": {
+          "baseline": "/yeEVjs3WHm0e7eJjRKbsK4Cm1fn.jpg",
+          "posterPath": "/7xpemm36p19XSFRuvokGRIPgwCV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yeEVjs3WHm0e7eJjRKbsK4Cm1fn.jpg",
+          "posterPath": "/7xpemm36p19XSFRuvokGRIPgwCV.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 9,
-    "text": 918,
+    "clear": 8,
+    "text": 915,
     "unknown": 0
   },
   "unresolved": {
@@ -10922,9 +11021,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:202113": {
@@ -10932,9 +11041,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
+    "tv:291074": {
+      "title": "ted: the animated series",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:308762": {
@@ -10944,11 +11053,6 @@
     },
     "tv:270596": {
       "title": "The Murder of JonBenét Ramsey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10962,13 +11066,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:291074": {
-      "title": "ted: the animated series",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "movie:1213643": {
+      "title": "Killing Castro",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -10977,19 +11081,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1780021": {
-      "title": "Another Disaster Holiday",
+    "movie:1228834": {
+      "title": "The Fix",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:249522": {
-      "title": "Beast Games",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:305156": {
-      "title": "Lust",
-      "status": "partial",
       "mode": "excluded"
     },
     "movie:1300926": {
@@ -11004,6 +11098,11 @@
     },
     "tv:213375": {
       "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
