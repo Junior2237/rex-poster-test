@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-17T22:34:46.986986+00:00",
+  "generatedAt": "2026-12-18T05:57:26.252857+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -7705,6 +7705,138 @@
         }
       },
       "checkedAt": "2026-12-17T22:34:46.787781+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1003598": {
+      "title": "Avengers: Secret Wars",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T05:55:41.226791+00:00",
+      "qualityVersion": 3
+    },
+    "tv:296244": {
+      "title": "Frisco King",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T05:55:51.673725+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1629051": {
+      "title": "Never After Dark",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 58,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T05:57:16.845945+00:00",
+      "qualityVersion": 3
+    },
+    "movie:617126": {
+      "title": "The Fantastic 4: First Steps",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 147,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 13,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 23,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T05:57:26.052489+00:00",
       "qualityVersion": 3
     }
   }
