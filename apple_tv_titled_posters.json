@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:33:56.600000+00:00",
+  "generatedAt": "2026-12-18T05:57:46.087266+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T13:38:31.462884+00:00"
+      "checkedAt": "2026-12-18T05:48:11.298083+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 105,
+          "discovered": 106,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:19:44.438656+00:00"
+      "checkedAt": "2026-12-18T05:40:27.118522+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:27:45.435343+00:00"
+      "checkedAt": "2026-12-18T05:44:36.818327+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 46,
+          "discovered": 48,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-14T14:47:40.518882+00:00"
+      "checkedAt": "2026-12-18T05:57:06.977689+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:33:55.535999+00:00"
+      "checkedAt": "2026-12-18T05:53:23.046117+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3591,7 +3591,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 22,
+          "discovered": 23,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -3615,7 +3615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:19:52.436646+00:00"
+      "checkedAt": "2026-12-18T05:40:19.566820+00:00"
     },
     "tv:4614": {
       "title": "NCIS",
@@ -4111,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:27:51.918671+00:00"
+      "checkedAt": "2026-12-18T05:44:42.410921+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4599,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:28:54.561674+00:00"
+      "checkedAt": "2026-12-18T05:55:31.355927+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -5015,7 +5015,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:33:56.599605+00:00"
+      "checkedAt": "2026-12-18T05:57:46.086868+00:00"
     },
     "tv:250670": {
       "title": "Maxton Hall – The World Between Us",
@@ -5047,7 +5047,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:26:29.958266+00:00"
+      "checkedAt": "2026-12-18T05:57:42.967955+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5079,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T13:37:15.118062+00:00"
+      "checkedAt": "2026-12-18T05:48:16.731900+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5087,7 +5087,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 12,
+          "discovered": 11,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -5105,13 +5105,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 6,
-          "checked": 5,
+          "discovered": 8,
+          "checked": 7,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-16T09:06:49.156612+00:00"
+      "checkedAt": "2026-12-18T05:50:56.721892+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:19:45.962027+00:00"
+      "checkedAt": "2026-12-18T05:39:36.085016+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:33:55.596307+00:00"
+      "checkedAt": "2026-12-18T05:51:58.030949+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:16:49.593617+00:00"
+      "checkedAt": "2026-12-18T05:38:24.091890+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5999,7 +5999,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:13:23.410562+00:00"
+      "checkedAt": "2026-12-18T05:34:07.304874+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:13:24.588487+00:00"
+      "checkedAt": "2026-12-18T05:34:08.406872+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6247,7 +6247,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:17:10.284502+00:00"
+      "checkedAt": "2026-12-18T05:41:29.105898+00:00"
     },
     "movie:1437396": {
       "title": "Your Mother Your Mother Your Mother",
@@ -6327,7 +6327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:16:07.559604+00:00"
+      "checkedAt": "2026-12-18T05:36:51.053934+00:00"
     },
     "movie:822119": {
       "title": "Captain America: Brave New World",
@@ -6447,7 +6447,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:14:07.129481+00:00"
+      "checkedAt": "2026-12-18T05:34:49.565198+00:00"
     },
     "movie:1461490": {
       "title": "Hershey",
@@ -6527,7 +6527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:21:29.191733+00:00"
+      "checkedAt": "2026-12-18T05:40:18.159899+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:24:10.939074+00:00"
+      "checkedAt": "2026-12-18T05:44:48.351893+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:31:30.413058+00:00"
+      "checkedAt": "2026-12-18T05:53:16.014909+00:00"
     }
   }
 }
