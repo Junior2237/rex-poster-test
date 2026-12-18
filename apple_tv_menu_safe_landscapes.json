@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-18T22:33:54.407572+00:00",
+  "generatedAt": "2026-12-18T22:44:46.689057+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -8776,6 +8776,138 @@
         }
       },
       "checkedAt": "2026-12-18T22:33:54.108982+00:00",
+      "qualityVersion": 3
+    },
+    "tv:310209": {
+      "title": "Nine to Six",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T22:39:10.487441+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1477104": {
+      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 75,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T22:43:09.635173+00:00",
+      "qualityVersion": 3
+    },
+    "movie:936075": {
+      "title": "Michael",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 65,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T22:44:42.152090+00:00",
+      "qualityVersion": 3
+    },
+    "tv:105009": {
+      "title": "Tokyo Revengers",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T22:44:46.396726+00:00",
       "qualityVersion": 3
     }
   }
