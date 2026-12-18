@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:57:46.087266+00:00",
+  "generatedAt": "2026-12-18T13:15:26.937679+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:48:11.298083+00:00"
+      "checkedAt": "2026-12-18T13:14:52.980109+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:40:27.118522+00:00"
+      "checkedAt": "2026-12-18T13:03:51.726480+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:44:36.818327+00:00"
+      "checkedAt": "2026-12-18T13:08:01.195420+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:53:23.046117+00:00"
+      "checkedAt": "2026-12-18T13:13:46.281116+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3615,7 +3615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:40:19.566820+00:00"
+      "checkedAt": "2026-12-18T13:03:10.443801+00:00"
     },
     "tv:4614": {
       "title": "NCIS",
@@ -4079,7 +4079,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-17T22:31:31.204003+00:00"
+      "checkedAt": "2026-12-18T13:08:06.093197+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4321,13 +4321,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 11,
+          "discovered": 13,
           "checked": 6,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-16T09:10:44.131301+00:00"
+      "checkedAt": "2026-12-18T13:12:54.312787+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -5079,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:48:16.731900+00:00"
+      "checkedAt": "2026-12-18T13:15:20.653767+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5431,8 +5431,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 7,
-          "checked": 7,
+          "discovered": 9,
+          "checked": 8,
           "verified": 0,
           "status": "ok"
         },
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:39:36.085016+00:00"
+      "checkedAt": "2026-12-18T13:02:54.236069+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:51:58.030949+00:00"
+      "checkedAt": "2026-12-18T13:12:04.325442+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5935,7 +5935,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-17T22:23:26.485176+00:00"
+      "checkedAt": "2026-12-18T13:09:18.450169+00:00"
     },
     "movie:1381273": {
       "title": "Paper Tiger",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:38:24.091890+00:00"
+      "checkedAt": "2026-12-18T13:01:26.324662+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5999,7 +5999,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:34:07.304874+00:00"
+      "checkedAt": "2026-12-18T12:57:20.958698+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:34:08.406872+00:00"
+      "checkedAt": "2026-12-18T12:57:42.989814+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6247,7 +6247,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:41:29.105898+00:00"
+      "checkedAt": "2026-12-18T13:13:06.240787+00:00"
     },
     "movie:1437396": {
       "title": "Your Mother Your Mother Your Mother",
@@ -6303,7 +6303,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 16,
+          "discovered": 17,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -6327,7 +6327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:36:51.053934+00:00"
+      "checkedAt": "2026-12-18T13:00:04.550823+00:00"
     },
     "movie:822119": {
       "title": "Captain America: Brave New World",
@@ -6447,7 +6447,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:34:49.565198+00:00"
+      "checkedAt": "2026-12-18T12:57:52.747805+00:00"
     },
     "movie:1461490": {
       "title": "Hershey",
@@ -6527,7 +6527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:40:18.159899+00:00"
+      "checkedAt": "2026-12-18T13:04:56.846982+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6559,11 +6559,19 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:44:48.351893+00:00"
+      "checkedAt": "2026-12-18T13:08:05.343841+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
-      "best": null,
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/362654/posters/6919166d9e9b7.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.0957,
+        "detail": 1345.21
+      },
       "native": null,
       "providers": {
         "tmdb": {
@@ -6587,11 +6595,107 @@
         "tvdb": {
           "discovered": 4,
           "checked": 3,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T13:15:26.937289+00:00"
+    },
+    "movie:1417487": {
+      "title": "Chor Nikal Ke Bhaga 2",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-18T12:57:00.885843+00:00"
+    },
+    "tv:305156": {
+      "title": "Lust",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 3,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-18T05:53:16.014909+00:00"
+      "checkedAt": "2026-12-18T13:04:16.243881+00:00"
+    },
+    "movie:1272405": {
+      "title": "Kungfu (International Cut)",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-18T13:04:57.584959+00:00"
     }
   }
 }
