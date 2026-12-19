@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:50:32.667488+00:00",
+  "generatedAt": "2026-12-19T21:50:48.202473+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:50:32.667035+00:00"
+      "checkedAt": "2026-12-19T21:50:39.330705+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 107,
+          "discovered": 110,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:32:38.257141+00:00"
+      "checkedAt": "2026-12-19T21:34:28.635630+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -953,13 +953,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 2,
+          "discovered": 4,
           "checked": 2,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:43:09.464023+00:00"
+      "checkedAt": "2026-12-19T21:43:55.313957+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:38:00.144611+00:00"
+      "checkedAt": "2026-12-19T21:39:31.367914+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3615,7 +3615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:35:56.285497+00:00"
+      "checkedAt": "2026-12-19T21:38:43.639686+00:00"
     },
     "tv:4614": {
       "title": "NCIS",
@@ -4111,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:39:32.796492+00:00"
+      "checkedAt": "2026-12-19T21:39:18.910695+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4599,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:43:51.253451+00:00"
+      "checkedAt": "2026-12-19T21:39:04.142699+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4951,7 +4951,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T22:11:01.565685+00:00"
+      "checkedAt": "2026-12-19T21:50:48.202031+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5695,7 +5695,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:50:31.591683+00:00"
+      "checkedAt": "2026-12-19T21:49:56.811684+00:00"
     },
     "movie:1623160": {
       "title": "Proxies",
@@ -5935,7 +5935,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:40:21.362115+00:00"
+      "checkedAt": "2026-12-19T21:42:45.574125+00:00"
     },
     "movie:1381273": {
       "title": "Paper Tiger",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:30:15.779549+00:00"
+      "checkedAt": "2026-12-19T21:31:47.200656+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5999,7 +5999,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:26:39.859362+00:00"
+      "checkedAt": "2026-12-19T21:32:20.228654+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:35:10.826479+00:00"
+      "checkedAt": "2026-12-19T21:32:42.246872+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6247,7 +6247,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:44:11.900507+00:00"
+      "checkedAt": "2026-12-19T21:45:06.141523+00:00"
     },
     "movie:1437396": {
       "title": "Your Mother Your Mother Your Mother",
@@ -6327,7 +6327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:30:03.118494+00:00"
+      "checkedAt": "2026-12-19T21:34:53.252663+00:00"
     },
     "movie:822119": {
       "title": "Captain America: Brave New World",
@@ -6447,7 +6447,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T05:30:15.506282+00:00"
+      "checkedAt": "2026-12-19T21:40:13.840428+00:00"
     },
     "movie:1461490": {
       "title": "Hershey",
@@ -6527,7 +6527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:38:18.595374+00:00"
+      "checkedAt": "2026-12-19T21:42:45.914882+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:44:33.257999+00:00"
+      "checkedAt": "2026-12-19T21:43:40.480347+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6631,7 +6631,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-19T12:26:18.629293+00:00"
+      "checkedAt": "2026-12-19T21:31:47.756835+00:00"
     },
     "tv:305156": {
       "title": "Lust",
@@ -6703,8 +6703,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -6727,7 +6727,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-19T12:26:18.717602+00:00"
+      "checkedAt": "2026-12-19T21:27:46.243152+00:00"
     },
     "tv:296244": {
       "title": "Frisco King",
@@ -6759,7 +6759,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:30:56.570479+00:00"
+      "checkedAt": "2026-12-19T21:32:32.205646+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6887,7 +6887,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:34:48.927448+00:00"
+      "checkedAt": "2026-12-19T21:31:59.208656+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -6920,6 +6920,38 @@
         }
       },
       "checkedAt": "2026-12-19T12:49:45.866325+00:00"
+    },
+    "movie:1213643": {
+      "title": "Killing Castro",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T21:34:34.344222+00:00"
     }
   }
 }
