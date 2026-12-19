@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-19T21:44:56.275169+00:00",
+  "generatedAt": "2026-12-19T21:51:55.957101+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -9832,6 +9832,168 @@
         }
       },
       "checkedAt": "2026-12-19T21:44:56.085519+00:00",
+      "qualityVersion": 3
+    },
+    "tv:285899": {
+      "title": "A Tale of the Secret Saint",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T21:47:18.441787+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1318413": {
+      "title": "Pressure",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T21:50:26.811991+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1226863": {
+      "title": "The Super Mario Galaxy Movie",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 68,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 4,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 11,
+          "checked": 11,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T21:51:25.950926+00:00",
+      "qualityVersion": 3
+    },
+    "tv:97546": {
+      "title": "Ted Lasso",
+      "best": {
+        "path": "/uFjSS9gvEa6WemCbCffhVNb7k27.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6233,
+        "detail": 598.69
+      },
+      "native": {
+        "path": "/uFjSS9gvEa6WemCbCffhVNb7k27.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6233,
+        "detail": 598.69
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 67,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 20,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 44,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T21:51:55.792594+00:00",
       "qualityVersion": 3
     }
   }
