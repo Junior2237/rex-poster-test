@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-18T21:02:10.718847+00:00",
+  "generatedAt": "2026-12-19T05:52:33.247392+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -10988,11 +10988,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1117898": {
+      "title": "The Cat in the Hat",
+      "layouts": {
+        "top20": {
+          "baseline": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+          "posterPath": "/r3SDJHyGZUJofIRh7qZ99kZFNQq.jpg",
+          "before": 0.473,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+          "posterPath": "/r3SDJHyGZUJofIRh7qZ99kZFNQq.jpg",
+          "before": 0.34,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:2316": {
+      "title": "The Office",
+      "layouts": {
+        "top20": {
+          "baseline": "/1j4Jh3MDjf2zMOnXaTHqU3ojQjc.jpg",
+          "posterPath": "/vQb59c6ulOk7rtcaHAt0MMyJXDW.jpg",
+          "before": 0.0,
+          "after": 0.024,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1j4Jh3MDjf2zMOnXaTHqU3ojQjc.jpg",
+          "posterPath": "/vQb59c6ulOk7rtcaHAt0MMyJXDW.jpg",
+          "before": 0.0,
+          "after": 0.024,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 841,
+    "clear": 7,
+    "text": 865,
     "unknown": 0
   },
   "unresolved": {
@@ -11046,13 +11112,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:308762": {
-      "title": "Crime in Progress",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "movie:1213643": {
+      "title": "Killing Castro",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11066,11 +11127,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1213643": {
-      "title": "Killing Castro",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
@@ -11078,6 +11134,11 @@
     },
     "movie:1228834": {
       "title": "The Fix",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:330808": {
+      "title": "Beyond Society",
       "status": "unresolved",
       "mode": "excluded"
     },
