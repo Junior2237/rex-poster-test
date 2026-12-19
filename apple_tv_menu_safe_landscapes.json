@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-19T12:50:18.790017+00:00",
+  "generatedAt": "2026-12-19T12:54:29.772447+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -9436,6 +9436,138 @@
         }
       },
       "checkedAt": "2026-12-19T12:50:18.611541+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1861774": {
+      "title": "When the World Stands Still",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-19T12:51:29.565934+00:00",
+      "qualityVersion": 3
+    },
+    "tv:330613": {
+      "title": "The Rules",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T12:51:54.526579+00:00",
+      "qualityVersion": 3
+    },
+    "tv:233592": {
+      "title": "Between Lands",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T12:53:59.768641+00:00",
+      "qualityVersion": 3
+    },
+    "tv:209867": {
+      "title": "Frieren: Beyond Journey's End",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 177,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 19,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 35,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T12:54:29.597979+00:00",
       "qualityVersion": 3
     }
   }
