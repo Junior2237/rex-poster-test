@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-19T05:52:33.247392+00:00",
+  "generatedAt": "2026-12-19T14:43:34.261565+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11054,11 +11054,63 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1227877": {
+      "title": "I Love Boosters",
+      "layouts": {
+        "trending": {
+          "baseline": "/yeiWJzzMOjnSzliwb49uVK8vxIj.jpg",
+          "posterPath": "/q5aS16LGTFx6CX9xJPpRNXF8JxW.jpg",
+          "before": 0.659,
+          "after": 0.04,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 8,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1213643": {
+      "title": "Killing Castro",
+      "layouts": {
+        "top20": {
+          "baseline": "/vS9lJDcz9R5BMtLZWwOV1Pih3U1.jpg",
+          "posterPath": "/pJkYoVPdfBrAAlOGUWGgScOYDOP.jpg",
+          "before": 0.197,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vS9lJDcz9R5BMtLZWwOV1Pih3U1.jpg",
+          "posterPath": "/pJkYoVPdfBrAAlOGUWGgScOYDOP.jpg",
+          "before": 0.173,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 7,
-    "text": 865,
+    "text": 881,
     "unknown": 0
   },
   "unresolved": {
@@ -11075,6 +11127,11 @@
     "movie:1581": {
       "title": "The Holiday",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1227877": {
+      "title": "I Love Boosters",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:840430": {
@@ -11107,18 +11164,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:291074": {
-      "title": "ted: the animated series",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1213643": {
-      "title": "Killing Castro",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:283220": {
-      "title": "Quiztopia",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11127,18 +11174,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1228834": {
-      "title": "The Fix",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:330808": {
-      "title": "Beyond Society",
+    "tv:279405": {
+      "title": "Sentencing",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11152,8 +11189,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:253391": {
+      "title": "Sheriff Country",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:249522": {
       "title": "Beast Games",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
