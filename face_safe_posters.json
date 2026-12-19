@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-19T14:43:34.261565+00:00",
+  "generatedAt": "2026-12-19T20:10:53.748790+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11109,8 +11109,8 @@
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 881,
+    "clear": 4,
+    "text": 875,
     "unknown": 0
   },
   "unresolved": {
@@ -11129,13 +11129,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1227877": {
-      "title": "I Love Boosters",
+    "movie:840430": {
+      "title": "The Holdovers",
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:840430": {
-      "title": "The Holdovers",
+    "movie:1227877": {
+      "title": "I Love Boosters",
       "status": "partial",
       "mode": "excluded"
     },
@@ -11169,13 +11169,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
+    "movie:1228834": {
+      "title": "The Fix",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:279405": {
-      "title": "Sentencing",
+    "tv:346145": {
+      "title": "Chasing Shadows",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11184,13 +11184,23 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:253391": {
       "title": "Sheriff Country",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:284736": {
+      "title": "Boston Blue",
       "status": "unresolved",
       "mode": "excluded"
     },
