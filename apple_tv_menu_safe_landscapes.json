@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-19T05:51:47.311187+00:00",
+  "generatedAt": "2026-12-19T06:01:20.799317+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -9172,6 +9172,138 @@
         }
       },
       "checkedAt": "2026-12-19T05:51:46.954442+00:00",
+      "qualityVersion": 3
+    },
+    "tv:342320": {
+      "title": "Les caméras cachées de François Damiens",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T05:52:33.156043+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1465063": {
+      "title": "Forgotten Island",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 61,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T05:58:46.054097+00:00",
+      "qualityVersion": 3
+    },
+    "tv:253811": {
+      "title": "Tougen Anki",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 25,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T06:01:13.791103+00:00",
+      "qualityVersion": 3
+    },
+    "tv:105248": {
+      "title": "Cyberpunk: Edgerunners",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 59,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 20,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-19T06:01:20.450547+00:00",
       "qualityVersion": 3
     }
   }
