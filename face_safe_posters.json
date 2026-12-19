@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-19T20:10:53.748790+00:00",
+  "generatedAt": "2026-12-19T23:39:26.713042+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11109,8 +11109,8 @@
     }
   },
   "textScreening": {
-    "clear": 4,
-    "text": 875,
+    "clear": 5,
+    "text": 874,
     "unknown": 0
   },
   "unresolved": {
@@ -11194,13 +11194,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
+    "tv:284736": {
+      "title": "Boston Blue",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:284736": {
-      "title": "Boston Blue",
+    "tv:213375": {
+      "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
