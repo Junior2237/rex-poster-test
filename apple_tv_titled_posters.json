@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:54:48.737707+00:00",
+  "generatedAt": "2026-12-20T22:04:43.323569+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:50:17.339033+00:00"
+      "checkedAt": "2026-12-20T22:01:21.187230+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 107,
+          "discovered": 115,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:39:33.184453+00:00"
+      "checkedAt": "2026-12-20T21:50:19.845598+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:45:28.055276+00:00"
+      "checkedAt": "2026-12-20T22:00:35.389201+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:51:06.329545+00:00"
+      "checkedAt": "2026-12-20T22:03:35.272008+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3615,7 +3615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:42:42.011220+00:00"
+      "checkedAt": "2026-12-20T21:53:19.909837+00:00"
     },
     "tv:4614": {
       "title": "NCIS",
@@ -4111,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:43:35.887435+00:00"
+      "checkedAt": "2026-12-20T21:51:46.544884+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4327,7 +4327,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:49:42.763455+00:00"
+      "checkedAt": "2026-12-20T21:59:07.367087+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4359,7 +4359,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:53:31.362834+00:00"
+      "checkedAt": "2026-12-20T22:04:40.507896+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4599,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:53:51.454854+00:00"
+      "checkedAt": "2026-12-20T21:54:50.537908+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -5079,7 +5079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T12:43:31.078582+00:00"
+      "checkedAt": "2026-12-20T22:04:14.414864+00:00"
     },
     "movie:1401586": {
       "title": "Sonic the Hedgehog 4",
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T05:24:27.870846+00:00"
+      "checkedAt": "2026-12-20T21:54:28.288303+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T05:36:24.933933+00:00"
+      "checkedAt": "2026-12-20T22:04:43.321484+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:39:36.994446+00:00"
+      "checkedAt": "2026-12-20T21:47:07.081064+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:39:59.050268+00:00"
+      "checkedAt": "2026-12-20T21:47:28.976526+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6247,7 +6247,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-19T21:45:06.141523+00:00"
+      "checkedAt": "2026-12-20T22:02:23.171894+00:00"
     },
     "movie:1437396": {
       "title": "Your Mother Your Mother Your Mother",
@@ -6551,7 +6551,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 15,
+          "discovered": 14,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -6575,7 +6575,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T05:32:51.214994+00:00"
+      "checkedAt": "2026-12-20T21:57:53.542204+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6743,7 +6743,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-20T12:32:35.625080+00:00"
+      "checkedAt": "2026-12-20T21:43:37.228479+00:00"
     },
     "tv:296244": {
       "title": "Frisco King",
@@ -6775,7 +6775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:37:31.029464+00:00"
+      "checkedAt": "2026-12-20T21:47:50.780619+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6903,7 +6903,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:37:03.583526+00:00"
+      "checkedAt": "2026-12-20T21:47:50.298054+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7015,7 +7015,39 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-20T12:46:40.527411+00:00"
+      "checkedAt": "2026-12-20T21:55:36.080904+00:00"
+    },
+    "movie:1822888": {
+      "title": "The Chosen: The Three Kings",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T21:59:49.597255+00:00"
     }
   }
 }
