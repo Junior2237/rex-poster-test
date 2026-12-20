@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-20T05:44:51.677978+00:00",
+  "generatedAt": "2026-12-20T15:01:17.677249+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11260,8 +11260,8 @@
     }
   },
   "textScreening": {
-    "clear": 9,
-    "text": 890,
+    "clear": 4,
+    "text": 874,
     "unknown": 0
   },
   "unresolved": {
@@ -11305,9 +11305,9 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:214259": {
-      "title": "Joan",
-      "status": "partial",
+    "tv:81991": {
+      "title": "Sorry for Your Loss",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:202113": {
@@ -11317,6 +11317,16 @@
     },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:231620": {
+      "title": "Natural High",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:346145": {
+      "title": "Chasing Shadows",
       "status": "unresolved",
       "mode": "excluded"
     },
