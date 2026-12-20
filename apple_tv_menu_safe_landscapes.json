@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-20T22:08:57.482997+00:00",
+  "generatedAt": "2026-12-20T22:16:57.963816+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -250,7 +250,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 147,
+          "discovered": 108,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -274,7 +274,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:37:29.305131+00:00",
+      "checkedAt": "2026-12-20T22:16:44.240115+00:00",
       "qualityVersion": 3
     },
     "tv:85077": {
@@ -359,8 +359,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 2,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -371,7 +371,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:38:14.529873+00:00",
+      "checkedAt": "2026-12-20T22:16:02.973871+00:00",
       "qualityVersion": 3
     },
     "movie:1281331": {
@@ -11182,6 +11182,72 @@
         }
       },
       "checkedAt": "2026-12-20T22:08:57.156703+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1886502": {
+      "title": "The Other Bennet Sister: Becoming Mrs Hayward",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T22:11:24.590653+00:00",
+      "qualityVersion": 3
+    },
+    "tv:30983": {
+      "title": "Detective Conan",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 35,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 10,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 34,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T22:16:57.563914+00:00",
       "qualityVersion": 3
     }
   }
