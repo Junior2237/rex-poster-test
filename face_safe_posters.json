@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-19T23:39:26.713042+00:00",
+  "generatedAt": "2026-12-20T05:44:51.677978+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11106,11 +11106,162 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:850": {
+      "title": "A Christmas Story",
+      "layouts": {
+        "top20": {
+          "baseline": "/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
+          "posterPath": "/o2KJsIEXp9yDs53dLbmOspdMRHg.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1600,
+          "height": 2474,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
+          "posterPath": "/o2KJsIEXp9yDs53dLbmOspdMRHg.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1600,
+          "height": 2474,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:214259": {
+      "title": "Joan",
+      "layouts": {
+        "trending": {
+          "baseline": "/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
+          "posterPath": "/hc3vgNiSmTxor3BBzPZYgjGoLhV.jpg",
+          "before": 0.627,
+          "after": 0.004,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1822888": {
+      "title": "The Chosen: The Three Kings",
+      "layouts": {
+        "top20": {
+          "baseline": "/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
+          "posterPath": "/68wIJ4lJNkzOyZV2w5HOQmw907R.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
+          "posterPath": "/68wIJ4lJNkzOyZV2w5HOQmw907R.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:259140": {
+      "title": "Ranma1/2",
+      "layouts": {
+        "top20": {
+          "baseline": "/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+          "posterPath": "/jIruxmslQoLlHHqE5ILLy1AcFWl.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+          "posterPath": "/jIruxmslQoLlHHqE5ILLy1AcFWl.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 7,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1122573": {
+      "title": "In the Grey",
+      "layouts": {
+        "top20": {
+          "baseline": "/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
+          "posterPath": "/vH3L70wKpLblHK9HyDjjCdwOXWM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
+          "posterPath": "/vH3L70wKpLblHK9HyDjjCdwOXWM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 874,
+    "clear": 9,
+    "text": 890,
     "unknown": 0
   },
   "unresolved": {
@@ -11134,18 +11285,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1227877": {
-      "title": "I Love Boosters",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "movie:1515392": {
       "title": "Bad Day",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11154,8 +11295,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:171802": {
       "title": "Blade Runner 2099",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:214259": {
+      "title": "Joan",
       "status": "partial",
       "mode": "excluded"
     },
@@ -11171,11 +11322,6 @@
     },
     "movie:1228834": {
       "title": "The Fix",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:346145": {
-      "title": "Chasing Shadows",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11216,6 +11362,11 @@
     },
     "movie:1236153": {
       "title": "Mercy",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1171145": {
+      "title": "Crime 101",
       "status": "partial",
       "mode": "excluded"
     },
