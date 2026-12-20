@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-20T15:01:17.677249+00:00",
+  "generatedAt": "2026-12-20T20:43:26.759195+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11260,7 +11260,7 @@
     }
   },
   "textScreening": {
-    "clear": 4,
+    "clear": 5,
     "text": 874,
     "unknown": 0
   },
@@ -11320,21 +11320,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:231620": {
-      "title": "Natural High",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:346145": {
-      "title": "Chasing Shadows",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1228834": {
-      "title": "The Fix",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
@@ -11360,13 +11345,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
