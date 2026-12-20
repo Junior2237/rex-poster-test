@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-20T05:43:21.049771+00:00",
+  "generatedAt": "2026-12-20T05:48:13.281273+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -10258,6 +10258,138 @@
         }
       },
       "checkedAt": "2026-12-20T05:43:20.796421+00:00",
+      "qualityVersion": 3
+    },
+    "tv:315222": {
+      "title": "Infamy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T05:44:11.066817+00:00",
+      "qualityVersion": 3
+    },
+    "tv:317259": {
+      "title": "VERTEX FORCE",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T05:45:00.951035+00:00",
+      "qualityVersion": 3
+    },
+    "tv:283938": {
+      "title": "Even the Student Council Has Its Holes!",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 30,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T05:47:53.354745+00:00",
+      "qualityVersion": 3
+    },
+    "tv:45790": {
+      "title": "JoJo's Bizarre Adventure",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 56,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 40,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-20T05:48:12.790863+00:00",
       "qualityVersion": 3
     }
   }
