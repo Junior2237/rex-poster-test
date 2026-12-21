@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-21T16:18:25.921898+00:00",
+  "generatedAt": "2026-12-21T16:29:11.933331+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -11707,6 +11707,168 @@
         }
       },
       "checkedAt": "2026-12-21T16:18:25.602917+00:00",
+      "qualityVersion": 3
+    },
+    "tv:329096": {
+      "title": "From Far Away",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T16:20:31.342819+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1588626": {
+      "title": "In a Holidaze",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T16:24:49.411044+00:00",
+      "qualityVersion": 3
+    },
+    "tv:85552": {
+      "title": "Euphoria",
+      "best": {
+        "path": "/kywcBzHaJQeuEuiTB6CJB26C81I.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.7545,
+        "detail": 2224.26
+      },
+      "native": {
+        "path": "/kywcBzHaJQeuEuiTB6CJB26C81I.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.7545,
+        "detail": 2224.26
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 86,
+          "checked": 20,
+          "verified": 2,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 13,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 40,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T16:29:02.438386+00:00",
+      "qualityVersion": 3
+    },
+    "tv:46195": {
+      "title": "Monogatari",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 50,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 33,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 48,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T16:29:11.561414+00:00",
       "qualityVersion": 3
     }
   }
