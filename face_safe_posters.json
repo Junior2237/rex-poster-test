@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-21T00:01:04.742856+00:00",
+  "generatedAt": "2026-12-21T06:21:17.335112+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11257,11 +11257,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:273866": {
+      "title": "The Other Bennet Sister",
+      "layouts": {
+        "top20": {
+          "baseline": "/sNw0cE2LElioFuUsniCDuFgFuOa.jpg",
+          "posterPath": "/4H5phYD8UtO7Uk5GDcewJOxoIZ4.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/sNw0cE2LElioFuUsniCDuFgFuOa.jpg",
+          "posterPath": "/4H5phYD8UtO7Uk5GDcewJOxoIZ4.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 934,
+    "clear": 6,
+    "text": 815,
     "unknown": 0
   },
   "unresolved": {
@@ -11295,14 +11328,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:81991": {
@@ -11310,8 +11343,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:202113": {
-      "title": "The Twelve",
+    "tv:306622": {
+      "title": "Kiss Me, Remember?",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11335,23 +11368,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:284736": {
-      "title": "Boston Blue",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
+    "tv:284736": {
+      "title": "Boston Blue",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:126437": {
       "title": "Aoashi",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:270596": {
+      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
