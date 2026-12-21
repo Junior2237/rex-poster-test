@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-21T06:21:17.335112+00:00",
+  "generatedAt": "2026-12-21T18:25:16.751611+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11290,11 +11290,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:207863": {
+      "title": "Mayfair Witches",
+      "layouts": {
+        "top20": {
+          "baseline": "/zKRBfuRWGbs9R2nxhlNP8CfArUh.jpg",
+          "posterPath": "/9nAaUJUqd2Ppm61Xwxcxcbc0Ufl.jpg",
+          "before": 0.023,
+          "after": 0.023,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zKRBfuRWGbs9R2nxhlNP8CfArUh.jpg",
+          "posterPath": "/9nAaUJUqd2Ppm61Xwxcxcbc0Ufl.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 6,
-    "text": 815,
+    "text": 871,
     "unknown": 0
   },
   "unresolved": {
@@ -11308,6 +11341,11 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1581": {
       "title": "The Holiday",
       "status": "unresolved",
@@ -11316,11 +11354,6 @@
     "movie:840430": {
       "title": "The Holdovers",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:1515392": {
-      "title": "Bad Day",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:45571": {
@@ -11343,13 +11376,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:306622": {
-      "title": "Kiss Me, Remember?",
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11375,11 +11413,6 @@
     },
     "tv:284736": {
       "title": "Boston Blue",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:126437": {
-      "title": "Aoashi",
       "status": "unresolved",
       "mode": "excluded"
     },
