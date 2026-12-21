@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-21T06:29:19.015280+00:00",
+  "generatedAt": "2026-12-21T06:40:11.484675+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -11380,6 +11380,168 @@
         }
       },
       "checkedAt": "2026-12-21T06:29:18.829011+00:00",
+      "qualityVersion": 3
+    },
+    "tv:336654": {
+      "title": "My Girlfriend's Friend",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T06:30:43.670394+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1233413": {
+      "title": "Sinners",
+      "best": {
+        "path": "/fuald0DcDeoL90kvLLuRK7Hb2mV.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6542,
+        "detail": 815.4
+      },
+      "native": {
+        "path": "/fuald0DcDeoL90kvLLuRK7Hb2mV.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6542,
+        "detail": 815.4
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 173,
+          "checked": 20,
+          "verified": 3,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 11,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T06:37:52.683717+00:00",
+      "qualityVersion": 3
+    },
+    "tv:95479": {
+      "title": "JUJUTSU KAISEN",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 42,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 11,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 52,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T06:40:09.075081+00:00",
+      "qualityVersion": 3
+    },
+    "tv:208569": {
+      "title": "Will Trent",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 31,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-21T06:40:11.164533+00:00",
       "qualityVersion": 3
     }
   }
