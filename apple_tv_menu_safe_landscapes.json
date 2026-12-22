@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-22T01:05:37.087879+00:00",
+  "generatedAt": "2026-12-22T01:13:48.857347+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -12133,6 +12133,153 @@
         }
       },
       "checkedAt": "2026-12-22T01:05:36.834113+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1297467": {
+      "title": "The Exorcist: Martyrs",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:12:11.323250+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1551025": {
+      "title": "Guarding Stars",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:12:41.302192+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1375646": {
+      "title": "Colony",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 57,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:13:28.306356+00:00",
+      "qualityVersion": 3
+    },
+    "tv:211288": {
+      "title": "Tracker",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/452/1131427.jpg",
+        "provider": "tvmaze",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6152,
+        "detail": 551.59
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 30,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 11,
+          "checked": 11,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 20,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:13:48.569934+00:00",
       "qualityVersion": 3
     }
   }
