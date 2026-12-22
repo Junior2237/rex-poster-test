@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-22T14:45:45.700481+00:00",
+  "generatedAt": "2026-12-22T14:52:50.929384+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -12736,6 +12736,138 @@
         }
       },
       "checkedAt": "2026-12-22T14:45:45.266054+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1742458": {
+      "title": "Confinement",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:49:48.277121+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1413976": {
+      "title": "Citizen Vigilante",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 27,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:50:39.984269+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1212763": {
+      "title": "Evil Dead Burn",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 164,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:52:50.239969+00:00",
+      "qualityVersion": 3
+    },
+    "tv:224372": {
+      "title": "A Knight of the Seven Kingdoms",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 58,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 17,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:52:50.716234+00:00",
       "qualityVersion": 3
     }
   }
