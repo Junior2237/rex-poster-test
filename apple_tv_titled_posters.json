@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:40:32.836887+00:00",
+  "generatedAt": "2026-12-22T23:44:51.875079+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:39:33.249935+00:00"
+      "checkedAt": "2026-12-22T23:38:11.710732+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 101,
+          "discovered": 103,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:23:36.311543+00:00"
+      "checkedAt": "2026-12-22T23:21:49.821843+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:34:54.492784+00:00"
+      "checkedAt": "2026-12-22T23:28:55.263760+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:35:46.114662+00:00"
+      "checkedAt": "2026-12-22T23:39:20.188472+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:31:32.627898+00:00"
+      "checkedAt": "2026-12-22T23:36:30.616599+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:31:18.433826+00:00"
+      "checkedAt": "2026-12-22T23:28:20.813126+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -3615,7 +3615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:32:58.654574+00:00"
+      "checkedAt": "2026-12-22T23:32:20.045051+00:00"
     },
     "tv:4614": {
       "title": "NCIS",
@@ -4111,7 +4111,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:25:38.895957+00:00"
+      "checkedAt": "2026-12-22T23:23:58.617076+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4567,7 +4567,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T01:05:26.437917+00:00"
+      "checkedAt": "2026-12-22T23:43:06.940042+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -4599,7 +4599,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:39:24.486545+00:00"
+      "checkedAt": "2026-12-22T23:43:37.680064+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4951,7 +4951,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:40:32.836120+00:00"
+      "checkedAt": "2026-12-22T23:42:53.131064+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5105,13 +5105,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 8,
-          "checked": 7,
+          "discovered": 9,
+          "checked": 8,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-21T06:19:41.313501+00:00"
+      "checkedAt": "2026-12-22T23:34:39.836066+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5455,7 +5455,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:27:31.309871+00:00"
+      "checkedAt": "2026-12-22T23:31:12.116591+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5775,7 +5775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T01:07:29.035897+00:00"
+      "checkedAt": "2026-12-22T23:44:51.874569+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5967,7 +5967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:24:37.669554+00:00"
+      "checkedAt": "2026-12-22T23:23:32.824095+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5999,7 +5999,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T00:59:29.953473+00:00"
+      "checkedAt": "2026-12-22T23:36:51.604103+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6215,7 +6215,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:17:21.649417+00:00"
+      "checkedAt": "2026-12-22T23:15:20.695751+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6543,7 +6543,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:33:54.809632+00:00"
+      "checkedAt": "2026-12-22T23:32:21.069255+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6575,7 +6575,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:21:37.570598+00:00"
+      "checkedAt": "2026-12-22T23:19:34.823828+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6743,7 +6743,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-22T14:24:38.157773+00:00"
+      "checkedAt": "2026-12-22T23:30:17.032535+00:00"
     },
     "tv:296244": {
       "title": "Frisco King",
@@ -6775,7 +6775,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:21:34.059885+00:00"
+      "checkedAt": "2026-12-22T23:23:21.042078+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6903,7 +6903,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:20:32.674891+00:00"
+      "checkedAt": "2026-12-22T23:19:33.919041+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7079,7 +7079,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T01:13:41.003053+00:00"
+      "checkedAt": "2026-12-22T23:44:50.333390+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7135,7 +7135,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 36,
+          "discovered": 35,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -7159,7 +7159,95 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T14:29:54.676589+00:00"
+      "checkedAt": "2026-12-22T23:30:16.253053+00:00"
+    },
+    "movie:1177369": {
+      "title": "The Legend of Zelda",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/367414/posters/6aa017bfc7255.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.022,
+        "detail": 643.17
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 11,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:18:08.396080+00:00"
+    },
+    "movie:1297467": {
+      "title": "The Exorcist: Martyrs",
+      "best": {
+        "path": "/8LW79Kh4SL7sfjDkkddwiqhQDtq.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2623,
+        "detail": 1732.05
+      },
+      "native": {
+        "path": "/8LW79Kh4SL7sfjDkkddwiqhQDtq.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2623,
+        "detail": 1732.05
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:26:25.936169+00:00"
     }
   }
 }
