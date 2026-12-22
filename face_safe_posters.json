@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-21T18:25:16.751611+00:00",
+  "generatedAt": "2026-12-22T02:36:31.412137+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11323,11 +11323,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:671": {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "layouts": {
+        "top20": {
+          "baseline": "/8CowcviEyo0fnXWLGXMWf67IXgI.jpg",
+          "posterPath": "/a34TTRoq3XRany23fTsWf9dpaLu.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/8CowcviEyo0fnXWLGXMWf67IXgI.jpg",
+          "posterPath": "/a34TTRoq3XRany23fTsWf9dpaLu.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 6,
-    "text": 871,
+    "clear": 5,
+    "text": 825,
     "unknown": 0
   },
   "unresolved": {
@@ -11381,13 +11414,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11408,16 +11441,6 @@
     },
     "tv:213375": {
       "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:284736": {
-      "title": "Boston Blue",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:270596": {
-      "title": "The Murder of JonBenét Ramsey",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11443,11 +11466,6 @@
     },
     "tv:136315": {
       "title": "The Bear",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:256721": {
-      "title": "Gachiakuta",
       "status": "partial",
       "mode": "excluded"
     },
