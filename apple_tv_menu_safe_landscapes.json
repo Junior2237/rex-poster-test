@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-22T14:42:59.092156+00:00",
+  "generatedAt": "2026-12-22T14:45:45.700481+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -12604,6 +12604,138 @@
         }
       },
       "checkedAt": "2026-12-22T14:42:58.831685+00:00",
+      "qualityVersion": 3
+    },
+    "tv:345796": {
+      "title": "From the New World",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:43:02.620474+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1519780": {
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-22T14:44:49.844661+00:00",
+      "qualityVersion": 3
+    },
+    "movie:421892": {
+      "title": "Shrek 5",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:45:43.290947+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1380417": {
+      "title": "By Any Means",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T14:45:45.266054+00:00",
       "qualityVersion": 3
     }
   }
