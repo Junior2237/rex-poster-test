@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-21T16:31:39.172993+00:00",
+  "generatedAt": "2026-12-22T01:05:37.087879+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -12001,6 +12001,138 @@
         }
       },
       "checkedAt": "2026-12-21T16:31:38.867927+00:00",
+      "qualityVersion": 3
+    },
+    "tv:297903": {
+      "title": "PSYREN",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:02:50.647023+00:00",
+      "qualityVersion": 3
+    },
+    "tv:316694": {
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:03:07.368005+00:00",
+      "qualityVersion": 3
+    },
+    "movie:575265": {
+      "title": "Mission: Impossible - The Final Reckoning",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 136,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:05:06.245568+00:00",
+      "qualityVersion": 3
+    },
+    "tv:125988": {
+      "title": "Silo",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 64,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 16,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 29,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T01:05:36.834113+00:00",
       "qualityVersion": 3
     }
   }
