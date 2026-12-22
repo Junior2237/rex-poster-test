@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-22T02:36:31.412137+00:00",
+  "generatedAt": "2026-12-22T12:11:12.940209+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11356,11 +11356,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:57243": {
+      "title": "Doctor Who",
+      "layouts": {
+        "top20": {
+          "baseline": "/rDPshKys8JLMGQ8lTtZiuvDMHN8.jpg",
+          "posterPath": "/deOm2Ab5bsMSpDPr3q3RZVZLyRj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/rDPshKys8JLMGQ8lTtZiuvDMHN8.jpg",
+          "posterPath": "/deOm2Ab5bsMSpDPr3q3RZVZLyRj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:287238": {
+      "title": "Furious",
+      "layouts": {
+        "trending": {
+          "baseline": "/zbvDdanjK5JFJBLRuhZ1uNTDAfI.jpg",
+          "posterPath": "/srWmmuaQxV9yPBp9uK1vNNaDPk6.jpg",
+          "before": 0.065,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1365,
+          "height": 2048,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/zbvDdanjK5JFJBLRuhZ1uNTDAfI.jpg",
+          "posterPath": "/baFbDVAb3EQ0eJH6422Vqb4vwwM.jpg",
+          "before": 0.095,
+          "after": 0.039,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1365,
+          "height": 2048,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 5,
-    "text": 825,
+    "clear": 7,
+    "text": 771,
     "unknown": 0
   },
   "unresolved": {
@@ -11404,23 +11470,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:81991": {
-      "title": "Sorry for Your Loss",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1300926": {
       "title": "The Angry Birds Movie 3",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
