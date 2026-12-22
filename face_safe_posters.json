@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-22T12:11:12.940209+00:00",
+  "generatedAt": "2026-12-22T19:48:16.304531+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11422,11 +11422,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1177369": {
+      "title": "The Legend of Zelda",
+      "layouts": {
+        "top20": {
+          "baseline": "/57u3E5fzPz4UcmSBjJzfnS6YMPk.jpg",
+          "posterPath": "/omMKRY4bQZiAn0g1PN77Y4JDdfN.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 680,
+          "height": 1000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/57u3E5fzPz4UcmSBjJzfnS6YMPk.jpg",
+          "posterPath": "/omMKRY4bQZiAn0g1PN77Y4JDdfN.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 680,
+          "height": 1000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1297467": {
+      "title": "The Exorcist: Martyrs",
+      "layouts": {
+        "top20": {
+          "baseline": "/yjhAUOsXEJbfA0kI8qMJb4LqBcN.jpg",
+          "posterPath": "/8GdKWkxctGW3GrmGMLSnqpEOPMa.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yjhAUOsXEJbfA0kI8qMJb4LqBcN.jpg",
+          "posterPath": "/8GdKWkxctGW3GrmGMLSnqpEOPMa.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 900,
+          "height": 1350,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 7,
-    "text": 771,
+    "text": 836,
     "unknown": 0
   },
   "unresolved": {
@@ -11460,14 +11526,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:289729": {
       "title": "Unaccustomed Earth",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1300926": {
