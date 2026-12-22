@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-22T23:34:25.179796+00:00",
+  "generatedAt": "2026-12-22T23:40:53.583895+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -13000,6 +13000,138 @@
         }
       },
       "checkedAt": "2026-12-22T23:34:24.588237+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1288438": {
+      "title": "Godzilla x Kong: Supernova",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:35:54.680233+00:00",
+      "qualityVersion": 3
+    },
+    "movie:621304": {
+      "title": "Children of Blood and Bone",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:40:11.826142+00:00",
+      "qualityVersion": 3
+    },
+    "movie:911916": {
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 155,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:40:38.093410+00:00",
+      "qualityVersion": 3
+    },
+    "tv:138502": {
+      "title": "X-Men '97",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 64,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-22T23:40:53.008322+00:00",
       "qualityVersion": 3
     }
   }
