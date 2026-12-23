@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-23T00:53:27.652186+00:00",
+  "generatedAt": "2026-12-23T11:58:32.324757+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11490,7 +11490,7 @@
       }
     },
     "tv:93870": {
-      "title": "SAS Rogue Heroes",
+      "title": "SAS: Rogue Heroes",
       "layouts": {
         "top20": {
           "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
@@ -11521,11 +11521,176 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:33": {
+      "title": "Unforgiven",
+      "layouts": {
+        "top20": {
+          "baseline": "/54roTwbX9fltg85zjsmrooXAs12.jpg",
+          "posterPath": "/f9c6ZKzpfqm1Z1vx43QakC5CCIU.jpg",
+          "before": 0.805,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/54roTwbX9fltg85zjsmrooXAs12.jpg",
+          "posterPath": "/f9c6ZKzpfqm1Z1vx43QakC5CCIU.jpg",
+          "before": 0.618,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1284046": {
+      "title": "Onslaught",
+      "layouts": {
+        "top20": {
+          "baseline": "/qg5U3trH8yEk94Iee9pFFxy8VzK.jpg",
+          "posterPath": "/AjRfIDSu8nXhdSiXtcuYdYJeEoh.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qg5U3trH8yEk94Iee9pFFxy8VzK.jpg",
+          "posterPath": "/AjRfIDSu8nXhdSiXtcuYdYJeEoh.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "layouts": {
+        "top20": {
+          "baseline": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+          "posterPath": "/yv1Fq0t2gjTkGjrEsZ2p1BEeeTk.jpg",
+          "before": 0.546,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 720,
+          "height": 1080,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+          "posterPath": "/yv1Fq0t2gjTkGjrEsZ2p1BEeeTk.jpg",
+          "before": 0.407,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 720,
+          "height": 1080,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:11395": {
+      "title": "The Santa Clause",
+      "layouts": {
+        "top20": {
+          "baseline": "/qLzpA23AsOTmNSKsEdPJi0atWcP.jpg",
+          "posterPath": "/vhaZ5EinBfTu3u9ksbiIjJWUkrM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1280,
+          "height": 1920,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qLzpA23AsOTmNSKsEdPJi0atWcP.jpg",
+          "posterPath": "/vhaZ5EinBfTu3u9ksbiIjJWUkrM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1280,
+          "height": 1920,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:313346": {
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "layouts": {
+        "top20": {
+          "baseline": "/xOHD426mbk1TaVdNBrIjnI1azey.jpg",
+          "posterPath": "/iRkFny4BWIw5nNkAbfph5UMxw18.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1280,
+          "height": 1814,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/xOHD426mbk1TaVdNBrIjnI1azey.jpg",
+          "posterPath": "/iRkFny4BWIw5nNkAbfph5UMxw18.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1280,
+          "height": 1814,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 7,
-    "text": 873,
+    "clear": 9,
+    "text": 884,
     "unknown": 0
   },
   "unresolved": {
@@ -11564,18 +11729,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:74430": {
+      "title": "Ordeal by Innocence",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1300926": {
-      "title": "The Angry Birds Movie 3",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1228834": {
-      "title": "The Fix",
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11584,29 +11749,19 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:213375": {
-      "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1515392": {
-      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1559982": {
@@ -11619,8 +11774,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:253391": {
-      "title": "Sheriff Country",
+    "tv:213375": {
+      "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
