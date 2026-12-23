@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:41:36.814491+00:00",
+  "generatedAt": "2026-12-23T14:22:29.030351+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 103,
+          "discovered": 104,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:18:41.772133+00:00"
+      "checkedAt": "2026-12-23T14:07:45.107632+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -935,7 +935,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 41,
+          "discovered": 43,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T23:28:55.263760+00:00"
+      "checkedAt": "2026-12-23T14:16:42.461915+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:23:14.201793+00:00"
+      "checkedAt": "2026-12-23T14:10:56.006483+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:20:08.255460+00:00"
+      "checkedAt": "2026-12-23T14:09:28.351972+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4615,7 +4615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T23:43:37.680064+00:00"
+      "checkedAt": "2026-12-23T14:21:24.155052+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-22T23:42:53.131064+00:00"
+      "checkedAt": "2026-12-23T14:22:29.029832+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5031,7 +5031,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:36:05.661434+00:00"
+      "checkedAt": "2026-12-23T14:18:57.260930+00:00"
     },
     "tv:250670": {
       "title": "Maxton Hall – The World Between Us",
@@ -5063,7 +5063,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:28:51.520482+00:00"
+      "checkedAt": "2026-12-23T14:11:53.581244+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:33:25.975574+00:00"
+      "checkedAt": "2026-12-23T14:17:55.454394+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:21:35.993786+00:00"
+      "checkedAt": "2026-12-23T14:13:39.378468+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:35:30.805476+00:00"
+      "checkedAt": "2026-12-23T14:22:26.566252+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -6015,7 +6015,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:29:12.984178+00:00"
+      "checkedAt": "2026-12-23T14:12:14.845855+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:12:06.590878+00:00"
+      "checkedAt": "2026-12-23T14:01:16.478031+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:22:42.942657+00:00"
+      "checkedAt": "2026-12-23T14:11:39.387454+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:15:58.997534+00:00"
+      "checkedAt": "2026-12-23T14:05:39.985073+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6663,7 +6663,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-23T06:29:45.380003+00:00"
+      "checkedAt": "2026-12-23T14:11:07.479705+00:00"
     },
     "tv:305156": {
       "title": "Lust",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:16:30.047470+00:00"
+      "checkedAt": "2026-12-23T14:05:15.969926+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7272,6 +7272,70 @@
         }
       },
       "checkedAt": "2026-12-22T23:26:25.936169+00:00"
+    },
+    "movie:1300926": {
+      "title": "The Angry Birds Movie 3",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 58,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T14:04:35.152243+00:00"
+    },
+    "tv:313346": {
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T14:11:06.968847+00:00"
     }
   }
 }
