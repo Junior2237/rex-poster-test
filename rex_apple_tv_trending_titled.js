@@ -61,7 +61,7 @@ var WidgetMetadata = {
   title: "Apple TV — Trending + Popular Ultra HQ",
   description: "Stable 500-title rotation with a small weekly Trending and Popular refresh. Weekly trending arrivals go first; hourly ranks do not change the roster. Same-name entries keep the newest qualifying release. Native 4K, menu-safe titles, and no weak fallback.",
   author: "Junior",
-  version: "1.6.56",
+  version: "1.6.57",
   requiredVersion: "0.0.1",
   modules: [{id:"apple-tv-trending-titled",title:"Trending + Popular Ultra HQ — Apple TV",functionName:"loadAppleTVTrending",cacheDuration:60,params:[]}]
 };
@@ -1504,11 +1504,11 @@ async function appleFetchRankings(){
   return Array.isArray(old)?old:[];
 }
 async function appleFetchMenuSafe(){
-  var key="ultra-combined-registry-v5-title-policy2-detail750-reviewed";
+  var key="ultra-compact-registry-v5-title-policy2-detail750-reviewed";
   var cached=startupCacheRead(key,300);
   if(cached&&cached.qualityVersion===5&&cached.titlePolicy===2&&cached.posters)return appleMenuSafeCatalog(cached);
   try{
-    var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_ultra_landscapes.json",{headers:{Accept:"application/json"}}));
+    var data=unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/apple_tv_ultra_client.json",{headers:{Accept:"application/json"}}));
     if(data&&data.schemaVersion===1&&data.qualityVersion===5&&data.titlePolicy===2&&data.posters){
       startupCacheWrite(key,data);
       return appleMenuSafeCatalog(data);
