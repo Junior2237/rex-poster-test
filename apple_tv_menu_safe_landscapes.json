@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-23T14:22:31.918436+00:00",
+  "generatedAt": "2026-12-23T14:25:36.374020+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -13822,6 +13822,138 @@
         }
       },
       "checkedAt": "2026-12-23T14:22:31.566256+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1888314": {
+      "title": "Oz Pearlman: Magic of the Mind",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-23T14:23:26.601619+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1380163": {
+      "title": "Pendulum",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T14:24:56.503855+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1234139": {
+      "title": "Jailer 2",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 21,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T14:25:31.193411+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1241478": {
+      "title": "Jimmy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T14:25:36.160943+00:00",
       "qualityVersion": 3
     }
   }
