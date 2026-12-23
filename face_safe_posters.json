@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-23T11:58:32.324757+00:00",
+  "generatedAt": "2026-12-23T19:36:31.536736+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11686,11 +11686,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:984": {
+      "title": "Dirty Harry",
+      "layouts": {
+        "top20": {
+          "baseline": "/UHxxkYe9tRdiPu0JFgcEL5hmQ4.jpg",
+          "posterPath": "/mNg8JLoAJHQIxZv6DNAlcsQHttu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/UHxxkYe9tRdiPu0JFgcEL5hmQ4.jpg",
+          "posterPath": "/mNg8JLoAJHQIxZv6DNAlcsQHttu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1620334": {
+      "title": "Revenge",
+      "layouts": {
+        "top20": {
+          "baseline": "/dVkqHHjhM8ic8lP3EEALKXQQUvB.jpg",
+          "posterPath": "/dVkqHHjhM8ic8lP3EEALKXQQUvB.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1400,
+          "height": 2101,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/dVkqHHjhM8ic8lP3EEALKXQQUvB.jpg",
+          "posterPath": "/dVkqHHjhM8ic8lP3EEALKXQQUvB.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1400,
+          "height": 2101,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "tv:1405": {
+      "title": "Dexter",
+      "layouts": {
+        "top20": {
+          "baseline": "/fHC0lwqf4R7Op18M7ANqbs9gzNZ.jpg",
+          "posterPath": "/fHC0lwqf4R7Op18M7ANqbs9gzNZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/fHC0lwqf4R7Op18M7ANqbs9gzNZ.jpg",
+          "posterPath": "/fHC0lwqf4R7Op18M7ANqbs9gzNZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 9,
-    "text": 884,
+    "text": 950,
     "unknown": 0
   },
   "unresolved": {
@@ -11744,6 +11843,16 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1540936": {
+      "title": "Anything but Ghosts",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:342075": {
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1487852": {
       "title": "March of the Jaguars",
       "status": "unresolved",
@@ -11771,6 +11880,11 @@
     },
     "tv:50042": {
       "title": "Below Deck",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
