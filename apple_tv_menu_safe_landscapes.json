@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-23T06:35:22.500955+00:00",
+  "generatedAt": "2026-12-23T06:45:16.487371+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -13396,6 +13396,138 @@
         }
       },
       "checkedAt": "2026-12-23T06:35:22.240683+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1514026": {
+      "title": "Buddy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 24,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T06:40:19.641799+00:00",
+      "qualityVersion": 3
+    },
+    "tv:270476": {
+      "title": "Widow's Bay",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T06:44:38.513039+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1081003": {
+      "title": "Supergirl",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 280,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T06:45:01.780551+00:00",
+      "qualityVersion": 3
+    },
+    "tv:1433": {
+      "title": "American Dad!",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 85,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 17,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 27,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-23T06:45:16.189351+00:00",
       "qualityVersion": 3
     }
   }
