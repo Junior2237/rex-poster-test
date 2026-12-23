@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-22T19:48:16.304531+00:00",
+  "generatedAt": "2026-12-23T00:53:27.652186+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11488,11 +11488,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:93870": {
+      "title": "SAS Rogue Heroes",
+      "layouts": {
+        "top20": {
+          "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
+          "posterPath": "/e72jhA4EKwo06zCBHgPyCZrBzYj.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 868,
+          "height": 1302,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
+          "posterPath": "/e72jhA4EKwo06zCBHgPyCZrBzYj.jpg",
+          "before": 0.736,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 868,
+          "height": 1302,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 7,
-    "text": 836,
+    "text": 873,
     "unknown": 0
   },
   "unresolved": {
@@ -11541,6 +11574,26 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1228834": {
+      "title": "The Fix",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1487852": {
+      "title": "March of the Jaguars",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
@@ -11561,13 +11614,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:253391": {
-      "title": "Sheriff Country",
+    "tv:50042": {
+      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
+    "tv:253391": {
+      "title": "Sheriff Country",
       "status": "unresolved",
       "mode": "excluded"
     },
