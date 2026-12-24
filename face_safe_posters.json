@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-23T19:36:31.536736+00:00",
+  "generatedAt": "2026-12-24T00:59:54.273746+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11785,11 +11785,129 @@
           "selection": "confirmed"
         }
       }
+    },
+    "movie:429": {
+      "title": "The Good, the Bad and the Ugly",
+      "layouts": {
+        "top20": {
+          "baseline": "/6tis7qmFzgu1cNhnqAmpbm8Dfq3.jpg",
+          "posterPath": "/obxBOJVjgPWt9VabIftGZHJ3V2h.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 864,
+          "height": 1225,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/6tis7qmFzgu1cNhnqAmpbm8Dfq3.jpg",
+          "posterPath": "/obxBOJVjgPWt9VabIftGZHJ3V2h.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 864,
+          "height": 1225,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:9386": {
+      "title": "In the Line of Fire",
+      "layouts": {
+        "top20": {
+          "baseline": "/oNFOj4369zyan6uzvOR0aM2EI7q.jpg",
+          "posterPath": "/vRStbr5J8FR6aRyr1oef4os91xT.jpg",
+          "before": 0.071,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1426,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/oNFOj4369zyan6uzvOR0aM2EI7q.jpg",
+          "posterPath": "/vRStbr5J8FR6aRyr1oef4os91xT.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1426,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1480574": {
+      "title": "Just Play Dead",
+      "layouts": {
+        "top20": {
+          "baseline": "/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+          "posterPath": "/2iykkb8n6rXosiwO1Ff7b8RMfaJ.jpg",
+          "before": 0.08,
+          "after": 0.012,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+          "posterPath": "/2iykkb8n6rXosiwO1Ff7b8RMfaJ.jpg",
+          "before": 0.007,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1145110": {
+      "title": "King",
+      "layouts": {
+        "trending": {
+          "baseline": "/y2d3StAw97iwwValYP3DShTaGDd.jpg",
+          "posterPath": "/5zclltDGmVhMizku9cnvEwKDtin.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 941,
+          "height": 1412,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 9,
-    "text": 950,
+    "clear": 10,
+    "text": 1110,
     "unknown": 0
   },
   "unresolved": {
@@ -11843,11 +11961,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1540936": {
-      "title": "Anything but Ghosts",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:342075": {
       "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
       "status": "unresolved",
@@ -11856,6 +11969,11 @@
     "movie:1487852": {
       "title": "March of the Jaguars",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1145110": {
+      "title": "King",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1458099": {
@@ -11878,13 +11996,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:50042": {
-      "title": "Below Deck",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "tv:50042": {
+      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
