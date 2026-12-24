@@ -60,9 +60,9 @@ var WidgetMetadata = {
   id: "junior.trakt.top20.native.test",
   title: "TMDB — Trending & Popular",
   description:
-    "Independent daily trending and popularity charts with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
+    "Daily trending and monthly most-watched popularity charts with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.6.32",
+  version: "3.6.33",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1376,15 +1376,15 @@ async function loadTrendingShows(params) {
 async function loadPopularMovies(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
   var manifest=await popular4KManifest();
-  return loadCachedRow("popular-movies-4k-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
-    return loadArtworkChart("movie", "popular", params, manifest);
+  return loadCachedRow("popular-movies-monthly-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
+    return loadArtworkChart("movie", "watched/monthly", params, manifest);
   });
 }
 async function loadPopularShows(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
   var manifest=await popular4KManifest();
-  return loadCachedRow("popular-shows-4k-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
-    return loadArtworkChart("tv", "popular", params, manifest);
+  return loadCachedRow("popular-shows-monthly-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
+    return loadArtworkChart("tv", "watched/monthly", params, manifest);
   });
 }
 
