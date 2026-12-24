@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-23T23:42:27.083159+00:00",
+  "generatedAt": "2026-12-24T06:45:12.704112+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -14512,6 +14512,138 @@
         }
       },
       "checkedAt": "2026-12-23T23:42:26.866884+00:00",
+      "qualityVersion": 3
+    },
+    "tv:294484": {
+      "title": "Us in Wonderland",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-24T06:43:53.432250+00:00",
+      "qualityVersion": 3
+    },
+    "tv:321518": {
+      "title": "The World's Strongest Witch",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-24T06:44:58.687734+00:00",
+      "qualityVersion": 3
+    },
+    "tv:297430": {
+      "title": "Purple Dahlia",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-24T06:45:01.745506+00:00",
+      "qualityVersion": 3
+    },
+    "tv:117061": {
+      "title": "The Detective Is Already Dead",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 16,
+          "checked": 16,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-24T06:45:12.523613+00:00",
       "qualityVersion": 3
     }
   }
