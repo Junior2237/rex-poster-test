@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-24T14:15:46.507186+00:00",
+  "generatedAt": "2026-12-24T19:20:23.214794+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12039,7 +12039,7 @@
   },
   "textScreening": {
     "clear": 0,
-    "text": 706,
+    "text": 677,
     "unknown": 0
   },
   "unresolved": {
@@ -12098,23 +12098,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:297430": {
-      "title": "Purple Dahlia",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:342075": {
       "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:294484": {
-      "title": "Us in Wonderland",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1395907": {
-      "title": "Adhure Hum Adhure Tum",
+    "tv:297430": {
+      "title": "Purple Dahlia",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12130,6 +12120,11 @@
     },
     "movie:1515392": {
       "title": "Bad Day",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:508965": {
+      "title": "Klaus",
       "status": "unresolved",
       "mode": "excluded"
     },
