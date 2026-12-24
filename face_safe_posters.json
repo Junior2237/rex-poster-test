@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-24T12:05:48.472600+00:00",
+  "generatedAt": "2026-12-24T14:15:46.507186+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12038,8 +12038,8 @@
     }
   },
   "textScreening": {
-    "clear": 8,
-    "text": 960,
+    "clear": 0,
+    "text": 706,
     "unknown": 0
   },
   "unresolved": {
@@ -12108,18 +12108,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1418428": {
-      "title": "The Assassin(s)",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1540936": {
-      "title": "Anything but Ghosts",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:294484": {
       "title": "Us in Wonderland",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1395907": {
+      "title": "Adhure Hum Adhure Tum",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12153,39 +12148,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1236153": {
-      "title": "Mercy",
+    "movie:1611767": {
+      "title": "Clashing Through the Snow",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:1171145": {
-      "title": "Crime 101",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:273240": {
-      "title": "Off Campus",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:278178": {
-      "title": "I Will Find You",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:136315": {
-      "title": "The Bear",
-      "status": "partial",
-      "mode": "excluded"
-    },
-    "tv:259731": {
-      "title": "HIS & HERS",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:260463": {
-      "title": "Daemons of the Shadow Realm",
-      "status": "unresolved",
       "mode": "excluded"
     }
   }
