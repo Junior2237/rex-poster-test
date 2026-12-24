@@ -62,7 +62,7 @@ var WidgetMetadata = {
   description:
     "Independent daily trending and popularity charts with locked artwork. Artwork: TMDB, Fanart.tv, TheTVDB, TVmaze (tvmaze.com).",
   author: "Junior",
-  version: "3.6.31",
+  version: "3.6.32",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -815,12 +815,67 @@ function hasEligibleTextlessPoster(artwork){
   return !!(artwork&&!artwork.nativePosterOnly&&artwork.verifiedPoster===artwork.cleanPoster&&artwork.verifiedPoster!=="/iXFOL9hCoCHFGACjJSIrY8eLlSY.jpg"&&approvedPosterRef(artwork.cleanPoster));
 }
 
+
+// Dedicated Popular-only original-resolution portrait catalog. The 4K scan
+// never changes a title's chart rank, release date, logo, or existing lock.
+var popular4KMemory=null,popular4KAt=0,popular4KPromise=null;
+function validPopular4KManifest(value) {
+  return value && value.schemaVersion===1 && value.policyVersion===1 &&
+    value.records && typeof value.records==="object" && !Array.isArray(value.records) ? value : null;
+}
+async function popular4KManifest() {
+  if(popular4KMemory&&Date.now()-popular4KAt<300000)return popular4KMemory;
+  if(popular4KPromise)return popular4KPromise;
+  popular4KPromise=(async function(){
+    var cached=validPopular4KManifest(startupCacheRead("popular-4k-manifest-v1",300));
+    if(cached)return cached;
+    try{
+      var data=validPopular4KManifest(unwrap(await Widget.http.get("https://raw.githubusercontent.com/Junior2237/rex-poster-test/refs/heads/main/popular_textless_4k.json",{headers:{Accept:"application/json"}})));
+      if(data){startupCacheWrite("popular-4k-manifest-v1",data);return data;}
+    }catch(e){}
+    return validPopular4KManifest(startupCacheRead("popular-4k-manifest-v1",Infinity))||{records:{}};
+  })();
+  try{popular4KMemory=await popular4KPromise;popular4KAt=Date.now();return popular4KMemory;}
+  finally{popular4KPromise=null;}
+}
+function popular4KArtwork(manifest,mediaType,id){
+  var row=manifest&&manifest.records&&manifest.records[mediaType+":"+id],a=row&&row.artwork;
+  if(!a||!Number.isInteger(a.width)||!Number.isInteger(a.height)||a.width<2560||a.height<3840||
+     a.width/a.height<.60||a.width/a.height>.75||a.width*a.height>50000000||
+     a.originalDecoded!==true||a.textCheck!=="clear"||a.textModel!=="ppocrv3-en"||
+     a.faceCheck!=="clear"||typeof a.faceRisk!=="number"||a.faceRisk<0||a.faceRisk>.04)return null;
+  var u=a.url,hosts={tmdb:/^https:\/\/image\.tmdb\.org\/t\/p\/original\/[A-Za-z0-9_-]+\.(?:jpe?g|png|webp)$/i,
+    tvmaze:/^https:\/\/static\.tvmaze\.com\/[A-Za-z0-9_./%~-]+\.(?:jpe?g|png|webp)$/i,
+    fanart:/^https:\/\/assets\.fanart\.tv\/[A-Za-z0-9_./%~-]+\.(?:jpe?g|png|webp)$/i,
+    tvdb:/^https:\/\/(?:artworks\.thetvdb\.com|(?:www\.)?thetvdb\.com)\/[A-Za-z0-9_./%~-]+\.(?:jpe?g|png|webp)$/i};
+  if(typeof u!=="string"||!hosts[a.provider]||!hosts[a.provider].test(u)||u.indexOf("..")>=0||
+     /\/(?:q8oPUh5C2VobBBTqvtiOz0GNJrX|iXFOL9hCoCHFGACjJSIrY8eLlSY)\.jpg$/i.test(u))return null;
+  return a;
+}
+function applyPopular4K(item,artwork,manifest,id,mediaType) {
+  var a=popular4KArtwork(manifest,mediaType,id);
+  if(!a)return item;
+  // Original URL goes to the oversized/custom card. A TMDB original can
+  // also be sent as a native path. Preserve the known-working relative
+  // native path for other providers; Rex may not resolve absolute paths.
+  if(a.provider==="tmdb"){
+    var p=a.url.slice(TMDB_BASE.length);
+    item.posterPath=p;item.detailPoster=p;item.backdropPath=p;
+    item.backdropPaths=nativeArtworkBundle(Object.assign({},artwork,{cleanPoster:p}));
+  }
+  item.coverUrl=a.url;item.cleanPosterPath=a.url;item.faceSafePosterPath=a.url;
+  item.lockedPosterPath=a.url;item.rexPosterOverride=a.url;
+  item.posterWidth=a.width;item.posterHeight=a.height;item.posterProvider=a.provider;item.posterOriginal4K=true;
+  return item;
+}
+
 async function buildItem(
   entry,
   mediaType,
   premiumPortrait,
   dailyRanking,
-  combinedTrending
+  combinedTrending,
+  popular4K
 ) {
   var row = entry.row;
   var subject =
@@ -904,6 +959,7 @@ async function buildItem(
     // Fail closed: no standard titled poster or unverified alternative in any row.
     if (!artwork.logo || !/^\/[A-Za-z0-9_-]+\.png$/i.test(artwork.logo)) return null;
     if (!hasEligibleTextlessPoster(artwork)) return null;
+    if (popular4K && artwork.userArtworkException) return null;
     // A single approved portrait is carried through every native/custom field.
     // Keep the genuine landscape in the bundle, never as a poster alternative.
     assignPosterFields(item, artwork, premiumPortrait);
@@ -943,6 +999,8 @@ async function buildItem(
       item.networkLogoPath =
         artwork.networkLogo;
     }
+
+    if(popular4K)applyPopular4K(item,artwork,popular4K,tmdbId,mediaType);
   }
 
 
@@ -1261,7 +1319,7 @@ async function fetchTraktChart(mediaType, chart, params, page) {
   return data;
 }
 
-async function loadArtworkChart(mediaType, chart, params) {
+async function loadArtworkChart(mediaType, chart, params, popular4K) {
   var results = [];
   var seen = Object.create(null);
   var sourceRank = 0;
@@ -1289,7 +1347,7 @@ async function loadArtworkChart(mediaType, chart, params) {
       var completed = await Promise.all(
         entries.slice(start, start + BATCH_SIZE).map(async function(entry) {
           try {
-            var item = await buildItem(entry, mediaType, true);
+            var item = await buildItem(entry, mediaType, true, false, false, popular4K);
             return item;
           } catch (error) {
             console.warn("Chart item failed:", entry.rank, errorText(error));
@@ -1317,14 +1375,16 @@ async function loadTrendingShows(params) {
 }
 async function loadPopularMovies(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
-  return loadCachedRow("popular-movies-v368", CHART_TARGET, function() {
-    return loadArtworkChart("movie", "popular", params);
+  var manifest=await popular4KManifest();
+  return loadCachedRow("popular-movies-4k-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
+    return loadArtworkChart("movie", "popular", params, manifest);
   });
 }
 async function loadPopularShows(params) {
   if (!String((params || {}).traktClientId || "").trim()) throw new Error("Missing Trakt Client ID.");
-  return loadCachedRow("popular-shows-v368", CHART_TARGET, function() {
-    return loadArtworkChart("tv", "popular", params);
+  var manifest=await popular4KManifest();
+  return loadCachedRow("popular-shows-4k-v1:"+String(manifest.generatedAt||"baseline"), CHART_TARGET, function() {
+    return loadArtworkChart("tv", "popular", params, manifest);
   });
 }
 
