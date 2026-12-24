@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-24T00:59:54.273746+00:00",
+  "generatedAt": "2026-12-24T12:05:48.472600+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11903,11 +11903,143 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1106739": {
+      "title": "Juror #2",
+      "layouts": {
+        "top20": {
+          "baseline": "/ugQkpGajKFQ8eyOEhGheR0HfWQ.jpg",
+          "posterPath": "/cNEqVfI9ewJxR2ZyMTSYLEh3Lw2.jpg",
+          "before": 0.794,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ugQkpGajKFQ8eyOEhGheR0HfWQ.jpg",
+          "posterPath": "/cNEqVfI9ewJxR2ZyMTSYLEh3Lw2.jpg",
+          "before": 0.57,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:1400": {
+      "title": "Seinfeld",
+      "layouts": {
+        "top20": {
+          "baseline": "/zEBkqVPrSr4xaWDy2lhhqh2999K.jpg",
+          "posterPath": "/aS1uIEhldAaqFNF1l8IOfRRPi4y.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1290,
+          "height": 1935,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zEBkqVPrSr4xaWDy2lhhqh2999K.jpg",
+          "posterPath": "/aS1uIEhldAaqFNF1l8IOfRRPi4y.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1290,
+          "height": 1935,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:82596": {
+      "title": "Emily in Paris",
+      "layouts": {
+        "top20": {
+          "baseline": "/vcqgEvP3fBabEk6OBasOAvm7owu.jpg",
+          "posterPath": "/s6LDMfjJJ2bxvv6uG9YLJm9rhkl.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vcqgEvP3fBabEk6OBasOAvm7owu.jpg",
+          "posterPath": "/s6LDMfjJJ2bxvv6uG9YLJm9rhkl.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1704200": {
+      "title": "Hail Mary",
+      "layouts": {
+        "top20": {
+          "baseline": "/z8Xf0CP77hVucV6r0cre7RdQXZ.jpg",
+          "posterPath": "/3yRH9E07sSrslQhhLTCOkAx3ntS.jpg",
+          "before": 0.673,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1578,
+          "height": 2368,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/z8Xf0CP77hVucV6r0cre7RdQXZ.jpg",
+          "posterPath": "/3yRH9E07sSrslQhhLTCOkAx3ntS.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1578,
+          "height": 2368,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 10,
-    "text": 1110,
+    "clear": 8,
+    "text": 960,
     "unknown": 0
   },
   "unresolved": {
@@ -11919,6 +12051,11 @@
     "tv:225171": {
       "title": "Pluribus",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:13382": {
@@ -11946,28 +12083,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:74430": {
-      "title": "Ordeal by Innocence",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:342075": {
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1487852": {
-      "title": "March of the Jaguars",
+    "tv:74430": {
+      "title": "Ordeal by Innocence",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -11976,14 +12098,39 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "tv:297430": {
+      "title": "Purple Dahlia",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:342075": {
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1418428": {
+      "title": "The Assassin(s)",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1540936": {
+      "title": "Anything but Ghosts",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:294484": {
+      "title": "Us in Wonderland",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1515392": {
@@ -11998,11 +12145,6 @@
     },
     "tv:249522": {
       "title": "Beast Games",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:50042": {
-      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
