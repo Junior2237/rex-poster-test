@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-25T00:48:01.894840+00:00",
+  "generatedAt": "2026-12-25T11:51:48.202433+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12068,11 +12068,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:70649": {
+      "title": "While You Were Sleeping",
+      "layouts": {
+        "top20": {
+          "baseline": "/w8LZmyKyC8xL3HX3U7rSaoNkvGm.jpg",
+          "posterPath": "/w8LZmyKyC8xL3HX3U7rSaoNkvGm.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/w8LZmyKyC8xL3HX3U7rSaoNkvGm.jpg",
+          "posterPath": "/w8LZmyKyC8xL3HX3U7rSaoNkvGm.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1579433": {
+      "title": "Mission: Cross 2",
+      "layouts": {
+        "top20": {
+          "baseline": "/pZ7vQYgBRhy28VKyO0yYcb4eGrj.jpg",
+          "posterPath": "/vntD1x8UtcigVrec66QBlXbTxpF.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 667,
+          "height": 1000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pZ7vQYgBRhy28VKyO0yYcb4eGrj.jpg",
+          "posterPath": "/vntD1x8UtcigVrec66QBlXbTxpF.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 667,
+          "height": 1000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:297430": {
+      "title": "Purple Dahlia",
+      "layouts": {
+        "top20": {
+          "baseline": "/zmL2a97C2g5R5f3yybxGkF4ImI8.jpg",
+          "posterPath": "/j0CZY9kRUdzlHAFFcuRuyFGEecx.jpg",
+          "before": 0.472,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zmL2a97C2g5R5f3yybxGkF4ImI8.jpg",
+          "posterPath": "/j0CZY9kRUdzlHAFFcuRuyFGEecx.jpg",
+          "before": 0.301,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 657,
+    "clear": 3,
+    "text": 744,
     "unknown": 0
   },
   "unresolved": {
@@ -12086,13 +12185,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12104,6 +12203,11 @@
     "movie:840430": {
       "title": "The Holdovers",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:9647": {
+      "title": "Scrooged",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:45571": {
@@ -12131,8 +12235,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:297430": {
-      "title": "Purple Dahlia",
+    "movie:1395907": {
+      "title": "Adhure Hum Adhure Tum",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12141,13 +12245,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1395907": {
-      "title": "Adhure Hum Adhure Tum",
+    "tv:294484": {
+      "title": "Us in Wonderland",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:294484": {
-      "title": "Us in Wonderland",
+    "tv:338938": {
+      "title": "I Miss You",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12166,13 +12270,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
