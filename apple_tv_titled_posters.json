@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:20:24.337976+00:00",
+  "generatedAt": "2026-12-25T06:47:41.440970+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -63,7 +63,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 69,
+          "discovered": 68,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:35:02.404845+00:00"
+      "checkedAt": "2026-12-25T06:43:21.624924+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:00:17.708711+00:00"
+      "checkedAt": "2026-12-25T06:28:10.406367+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:12:05.029699+00:00"
+      "checkedAt": "2026-12-25T06:34:16.729569+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T06:29:44.777382+00:00"
+      "checkedAt": "2026-12-25T06:41:20.581914+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:05:25.912895+00:00"
+      "checkedAt": "2026-12-25T06:30:53.208651+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:00:17.283509+00:00"
+      "checkedAt": "2026-12-25T06:27:10.627965+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:09:33.729317+00:00"
+      "checkedAt": "2026-12-25T06:38:35.614682+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T23:32:27.020005+00:00"
+      "checkedAt": "2026-12-25T06:47:41.127501+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -5063,7 +5063,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:10:45.809304+00:00"
+      "checkedAt": "2026-12-25T06:37:32.494659+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T06:43:10.018281+00:00"
+      "checkedAt": "2026-12-25T06:47:20.009800+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-23T23:23:33.767920+00:00"
+      "checkedAt": "2026-12-25T06:41:44.306965+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5767,7 +5767,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 27,
+          "discovered": 29,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:16:40.706672+00:00"
+      "checkedAt": "2026-12-25T06:46:34.801993+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:08:30.651335+00:00"
+      "checkedAt": "2026-12-25T06:36:38.325684+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -5991,8 +5991,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -6015,7 +6015,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:09:54.788128+00:00"
+      "checkedAt": "2026-12-25T06:38:14.150852+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:00:39.281815+00:00"
+      "checkedAt": "2026-12-25T06:26:23.247044+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:05:01.214610+00:00"
+      "checkedAt": "2026-12-25T06:25:11.613696+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:06:39.918308+00:00"
+      "checkedAt": "2026-12-25T06:33:17.229197+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:00:53.710723+00:00"
+      "checkedAt": "2026-12-25T06:26:01.762584+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:04:42.919205+00:00"
+      "checkedAt": "2026-12-25T06:28:52.409854+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7439,8 +7439,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 9,
-          "checked": 8,
+          "discovered": 0,
+          "checked": 0,
           "verified": 0,
           "status": "ok"
         },
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T18:56:26.581342+00:00"
+      "checkedAt": "2026-12-25T06:21:23.186926+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7495,7 +7495,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:13:48.956316+00:00"
+      "checkedAt": "2026-12-25T06:47:41.440445+00:00"
     },
     "movie:1704200": {
       "title": "Hail Mary",
@@ -7527,7 +7527,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-24T19:00:58.021727+00:00"
+      "checkedAt": "2026-12-25T06:26:23.693921+00:00"
     },
     "tv:82596": {
       "title": "Emily in Paris",
@@ -7568,6 +7568,70 @@
         }
       },
       "checkedAt": "2026-12-24T19:01:50.968653+00:00"
+    },
+    "tv:283428": {
+      "title": "The Ramparts of Ice",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-25T06:33:02.487662+00:00"
+    },
+    "tv:270603": {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-25T06:36:46.935654+00:00"
     }
   }
 }
