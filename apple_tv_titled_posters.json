@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:47:41.440970+00:00",
+  "generatedAt": "2026-12-25T19:12:01.767032+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -63,7 +63,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 68,
+          "discovered": 69,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:43:21.624924+00:00"
+      "checkedAt": "2026-12-25T19:08:16.803459+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -207,7 +207,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:20:24.337570+00:00"
+      "checkedAt": "2026-12-25T19:12:01.766608+00:00"
     },
     "movie:1300968": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 103,
+          "discovered": 101,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:28:10.406367+00:00"
+      "checkedAt": "2026-12-25T18:53:37.828934+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:34:16.729569+00:00"
+      "checkedAt": "2026-12-25T19:01:37.509511+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:41:20.581914+00:00"
+      "checkedAt": "2026-12-25T19:08:36.981793+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:30:53.208651+00:00"
+      "checkedAt": "2026-12-25T18:58:06.177588+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -4089,13 +4089,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "status": "error: TypeError",
-          "discovered": 0,
-          "checked": 0,
-          "verified": 0
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
         }
       },
-      "checkedAt": "2026-12-21T15:55:57.094662+00:00"
+      "checkedAt": "2026-12-25T19:08:37.871338+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:38:35.614682+00:00"
+      "checkedAt": "2026-12-25T19:01:36.226263+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4591,7 +4591,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 22,
+          "discovered": 23,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4615,7 +4615,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:16:35.343315+00:00"
+      "checkedAt": "2026-12-25T19:10:24.776307+00:00"
     },
     "tv:64840": {
       "title": "Signal",
@@ -5063,7 +5063,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:37:32.494659+00:00"
+      "checkedAt": "2026-12-25T19:08:08.489988+00:00"
     },
     "tv:310818": {
       "title": "Yunchu's Vengeance",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:46:34.801993+00:00"
+      "checkedAt": "2026-12-25T19:05:42.005262+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:36:38.325684+00:00"
+      "checkedAt": "2026-12-25T19:04:00.329261+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-24T19:13:07.801078+00:00"
+      "checkedAt": "2026-12-25T19:10:46.178212+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:25:11.613696+00:00"
+      "checkedAt": "2026-12-25T18:51:46.331362+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:33:17.229197+00:00"
+      "checkedAt": "2026-12-25T18:52:48.491198+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:26:01.762584+00:00"
+      "checkedAt": "2026-12-25T18:56:36.161249+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:28:52.409854+00:00"
+      "checkedAt": "2026-12-25T18:57:11.174424+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,17 +7463,33 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:21:23.186926+00:00"
+      "checkedAt": "2026-12-25T18:47:58.682928+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/Ag9hfpKuWUSuifmp1C2yhkG2rpx.jpg",
+        "provider": "tmdb",
+        "width": 1000,
+        "height": 1500,
+        "titleCheck": "ocr-title",
+        "score": 21.2578,
+        "detail": 1655.66
+      },
+      "native": {
+        "path": "/Ag9hfpKuWUSuifmp1C2yhkG2rpx.jpg",
+        "provider": "tmdb",
+        "width": 1000,
+        "height": 1500,
+        "titleCheck": "ocr-title",
+        "score": 21.2578,
+        "detail": 1655.66
+      },
       "providers": {
         "tmdb": {
           "discovered": 10,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -7495,7 +7511,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:47:41.440445+00:00"
+      "checkedAt": "2026-12-25T19:11:55.316087+00:00"
     },
     "movie:1704200": {
       "title": "Hail Mary",
@@ -7527,7 +7543,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-25T06:26:23.693921+00:00"
+      "checkedAt": "2026-12-25T18:56:36.865912+00:00"
     },
     "tv:82596": {
       "title": "Emily in Paris",
@@ -7571,7 +7587,15 @@
     },
     "tv:283428": {
       "title": "The Ramparts of Ice",
-      "best": null,
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/612/1531910.jpg",
+        "provider": "tvmaze",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.0523,
+        "detail": 871.8
+      },
       "native": null,
       "providers": {
         "tmdb": {
@@ -7583,7 +7607,7 @@
         "tvmaze": {
           "discovered": 3,
           "checked": 3,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "fanart": {
@@ -7599,7 +7623,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:33:02.487662+00:00"
+      "checkedAt": "2026-12-25T18:59:40.804290+00:00"
     },
     "tv:270603": {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
@@ -7632,6 +7656,78 @@
         }
       },
       "checkedAt": "2026-12-25T06:36:46.935654+00:00"
+    },
+    "movie:1579433": {
+      "title": "Mission: Cross 2",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/movie/372904/posters/6b2e2f846aa21.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.1096,
+        "detail": 1546.64
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 2,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-25T18:49:40.592949+00:00"
+    },
+    "tv:297430": {
+      "title": "Purple Dahlia",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-25T18:54:08.644241+00:00"
     }
   }
 }
