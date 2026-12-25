@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-24T19:20:23.214794+00:00",
+  "generatedAt": "2026-12-25T00:48:01.894840+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12035,11 +12035,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:283428": {
+      "title": "The Ramparts of Ice",
+      "layouts": {
+        "top20": {
+          "baseline": "/ijNMMSRI9L7yv5ruqcOJ8doe1rt.jpg",
+          "posterPath": "/B5qevR13QmbumzjLA0IoCbzpBI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/ijNMMSRI9L7yv5ruqcOJ8doe1rt.jpg",
+          "posterPath": "/B5qevR13QmbumzjLA0IoCbzpBI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 0,
-    "text": 677,
+    "clear": 1,
+    "text": 657,
     "unknown": 0
   },
   "unresolved": {
@@ -12088,8 +12121,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:74430": {
-      "title": "Ordeal by Innocence",
+    "tv:261572": {
+      "title": "Cabin in the Woods",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12098,13 +12131,23 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:342075": {
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+    "tv:297430": {
+      "title": "Purple Dahlia",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:297430": {
-      "title": "Purple Dahlia",
+    "movie:1313587": {
+      "title": "GROTESQQQUE",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1395907": {
+      "title": "Adhure Hum Adhure Tum",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:294484": {
+      "title": "Us in Wonderland",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12118,18 +12161,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:508965": {
       "title": "Klaus",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12138,14 +12176,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1611767": {
       "title": "Clashing Through the Snow",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:213375": {
+      "title": "VisionQuest",
+      "status": "unresolved",
       "mode": "excluded"
     }
   }
