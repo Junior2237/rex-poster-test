@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-25T11:51:48.202433+00:00",
+  "generatedAt": "2026-12-25T19:07:32.968938+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12170,8 +12170,8 @@
     }
   },
   "textScreening": {
-    "clear": 3,
-    "text": 744,
+    "clear": 0,
+    "text": 718,
     "unknown": 0
   },
   "unresolved": {
@@ -12190,13 +12190,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "movie:1581": {
+      "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12235,11 +12235,6 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1395907": {
-      "title": "Adhure Hum Adhure Tum",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1313587": {
       "title": "GROTESQQQUE",
       "status": "unresolved",
@@ -12255,18 +12250,28 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1395907": {
+      "title": "Adhure Hum Adhure Tum",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1322273": {
+      "title": "A STAR IN THE SKY",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
+    "movie:508965": {
+      "title": "Klaus",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:508965": {
-      "title": "Klaus",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
