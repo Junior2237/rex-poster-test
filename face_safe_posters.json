@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-25T19:07:32.968938+00:00",
+  "generatedAt": "2026-12-26T00:40:05.380802+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12167,11 +12167,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1562642": {
+      "title": "Ghost Soldier",
+      "layouts": {
+        "top20": {
+          "baseline": "/zfBBv19yI7WtjtcG0rpUUouVkh7.jpg",
+          "posterPath": "/zHX013RiEqQPmkAOgbB3XUZ0EmW.jpg",
+          "before": 0.034,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zfBBv19yI7WtjtcG0rpUUouVkh7.jpg",
+          "posterPath": "/zHX013RiEqQPmkAOgbB3XUZ0EmW.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 0,
-    "text": 718,
+    "clear": 1,
+    "text": 791,
     "unknown": 0
   },
   "unresolved": {
@@ -12225,9 +12258,9 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:261572": {
-      "title": "Cabin in the Woods",
-      "status": "unresolved",
+    "tv:214259": {
+      "title": "Joan",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1145110": {
@@ -12240,23 +12273,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:294484": {
-      "title": "Us in Wonderland",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:338938": {
-      "title": "I Miss You",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1395907": {
       "title": "Adhure Hum Adhure Tum",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1322273": {
-      "title": "A STAR IN THE SKY",
+      "title": "Aakasamlo Oka Tara",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12275,19 +12298,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1515392": {
       "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1611767": {
-      "title": "Clashing Through the Snow",
-      "status": "partial",
+    "tv:249522": {
+      "title": "Beast Games",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:213375": {
