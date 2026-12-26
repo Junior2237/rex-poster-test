@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:12:01.767032+00:00",
+  "generatedAt": "2026-12-26T06:29:36.732986+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:08:16.803459+00:00"
+      "checkedAt": "2026-12-26T06:24:33.964965+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 101,
+          "discovered": 103,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:53:37.828934+00:00"
+      "checkedAt": "2026-12-26T06:14:37.397262+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:01:37.509511+00:00"
+      "checkedAt": "2026-12-26T06:20:43.883035+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:08:36.981793+00:00"
+      "checkedAt": "2026-12-26T06:27:54.524800+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 39,
+          "discovered": 40,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:58:06.177588+00:00"
+      "checkedAt": "2026-12-26T06:17:48.395390+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:27:10.627965+00:00"
+      "checkedAt": "2026-12-26T06:18:39.901534+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:01:36.226263+00:00"
+      "checkedAt": "2026-12-26T06:24:53.193437+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:47:41.127501+00:00"
+      "checkedAt": "2026-12-26T06:29:36.732434+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:41:44.306965+00:00"
+      "checkedAt": "2026-12-26T06:27:18.311205+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:05:42.005262+00:00"
+      "checkedAt": "2026-12-26T06:29:27.422828+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:04:00.329261+00:00"
+      "checkedAt": "2026-12-26T06:22:29.252100+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:26:23.247044+00:00"
+      "checkedAt": "2026-12-26T06:11:20.800685+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:51:46.331362+00:00"
+      "checkedAt": "2026-12-26T06:12:24.264454+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:52:48.491198+00:00"
+      "checkedAt": "2026-12-26T06:13:21.567428+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:56:36.161249+00:00"
+      "checkedAt": "2026-12-26T06:15:39.345689+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:57:11.174424+00:00"
+      "checkedAt": "2026-12-26T06:22:50.614464+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:47:58.682928+00:00"
+      "checkedAt": "2026-12-26T06:08:35.082481+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7543,7 +7543,7 @@
           "verified": 0
         }
       },
-      "checkedAt": "2026-12-25T18:56:36.865912+00:00"
+      "checkedAt": "2026-12-26T06:24:34.420198+00:00"
     },
     "tv:82596": {
       "title": "Emily in Paris",
@@ -7655,7 +7655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:36:46.935654+00:00"
+      "checkedAt": "2026-12-26T06:28:56.078407+00:00"
     },
     "movie:1579433": {
       "title": "Mission: Cross 2",
@@ -7699,13 +7699,29 @@
     },
     "tv:297430": {
       "title": "Purple Dahlia",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/epSF8dtyMCMLKoOoaeydoWdUI9Q.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.153,
+        "detail": 579.78
+      },
+      "native": {
+        "path": "/epSF8dtyMCMLKoOoaeydoWdUI9Q.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.153,
+        "detail": 579.78
+      },
       "providers": {
         "tmdb": {
           "discovered": 4,
           "checked": 4,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -7727,7 +7743,55 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T18:54:08.644241+00:00"
+      "checkedAt": "2026-12-26T06:18:46.020380+00:00"
+    },
+    "movie:1562642": {
+      "title": "Ghost Soldier",
+      "best": {
+        "path": "/h3N9bQbuDtswq6nNtREpyhUYyv9.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2765,
+        "detail": 1995.79
+      },
+      "native": {
+        "path": "/h3N9bQbuDtswq6nNtREpyhUYyv9.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2765,
+        "detail": 1995.79
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-26T06:10:59.189695+00:00"
     }
   }
 }
