@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-26T15:22:04.660890+00:00",
+  "generatedAt": "2026-12-26T20:30:15.236131+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12302,8 +12302,8 @@
     }
   },
   "textScreening": {
-    "clear": 2,
-    "text": 746,
+    "clear": 1,
+    "text": 753,
     "unknown": 0
   },
   "unresolved": {
@@ -12377,6 +12377,11 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1322273": {
+      "title": "Aakasamlo Oka Tara",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
@@ -12389,6 +12394,11 @@
     },
     "movie:1515392": {
       "title": "Bad Day",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
       "status": "unresolved",
       "mode": "excluded"
     },
