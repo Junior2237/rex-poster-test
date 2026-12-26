@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-26T06:56:54.671708+00:00",
+  "generatedAt": "2026-12-26T13:53:07.632370+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -16453,6 +16453,198 @@
         }
       },
       "checkedAt": "2026-12-26T06:48:01.485109+00:00",
+      "qualityVersion": 3
+    },
+    "tv:346567": {
+      "title": "What the Heart Wants",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T13:43:47.134920+00:00",
+      "qualityVersion": 3
+    },
+    "tv:327266": {
+      "title": "NewBorn",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T13:45:36.664750+00:00",
+      "qualityVersion": 3
+    },
+    "tv:108255": {
+      "title": "All Creatures Great & Small",
+      "best": {
+        "path": "/i7IVn5hOpfJ5mdsAlagiivBY9uG.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.705,
+        "detail": 1356.49
+      },
+      "native": {
+        "path": "/i7IVn5hOpfJ5mdsAlagiivBY9uG.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.705,
+        "detail": 1356.49
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 56,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 43,
+          "checked": 20,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T13:53:02.343775+00:00",
+      "qualityVersion": 3
+    },
+    "tv:2734": {
+      "title": "Law & Order: Special Victims Unit",
+      "best": {
+        "path": "/8uS7Gpc7tQjtlK5sQCyl2SPzNos.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.667,
+        "detail": 927.14
+      },
+      "native": {
+        "path": "/8uS7Gpc7tQjtlK5sQCyl2SPzNos.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.667,
+        "detail": 927.14
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 127,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 19,
+          "checked": 19,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 77,
+          "checked": 20,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T13:53:07.065577+00:00",
       "qualityVersion": 3
     }
   }
