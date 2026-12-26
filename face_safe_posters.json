@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-26T00:40:05.380802+00:00",
+  "generatedAt": "2026-12-26T06:39:27.934437+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11490,7 +11490,7 @@
       }
     },
     "tv:93870": {
-      "title": "SAS: Rogue Heroes",
+      "title": "SAS Rogue Heroes",
       "layouts": {
         "top20": {
           "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
@@ -12200,11 +12200,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1437696": {
+      "title": "Fatherland",
+      "layouts": {
+        "top20": {
+          "baseline": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+          "posterPath": "/wUSIzWIIDptFCNksJt1fgPSzyC5.jpg",
+          "before": 0.815,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+          "posterPath": "/wUSIzWIIDptFCNksJt1fgPSzyC5.jpg",
+          "before": 0.408,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 1,
-    "text": 791,
+    "text": 773,
     "unknown": 0
   },
   "unresolved": {
@@ -12223,13 +12256,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
+    "movie:1457866": {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1457866": {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "movie:1581": {
+      "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12258,6 +12291,11 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "tv:6357": {
+      "title": "The Twilight Zone",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:214259": {
       "title": "Joan",
       "status": "partial",
@@ -12268,13 +12306,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1313587": {
-      "title": "GROTESQQQUE",
+    "tv:302986": {
+      "title": "On Your Ground",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1395907": {
-      "title": "Adhure Hum Adhure Tum",
+    "movie:1313587": {
+      "title": "GROTESQQQUE",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12283,14 +12321,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:1395907": {
+      "title": "Adhure Hum Adhure Tum",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:508965": {
-      "title": "Klaus",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1458099": {
@@ -12298,8 +12336,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "movie:508965": {
+      "title": "Klaus",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12310,6 +12348,11 @@
     },
     "tv:213375": {
       "title": "VisionQuest",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     }
