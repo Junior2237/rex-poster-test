@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-26T06:39:27.934437+00:00",
+  "generatedAt": "2026-12-26T15:22:04.660890+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12233,11 +12233,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:105009": {
+      "title": "Tokyo Revengers",
+      "layouts": {
+        "top20": {
+          "baseline": "/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg",
+          "posterPath": "/1I8o9D2qApYeSlEjquBnsXT0LWV.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 2831,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg",
+          "posterPath": "/1I8o9D2qApYeSlEjquBnsXT0LWV.jpg",
+          "before": 0.817,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 2831,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:320909": {
+      "title": "Firefly Wedding",
+      "layouts": {
+        "top20": {
+          "baseline": "/whRrGYThCiGOvSu2AkaI5HBad2C.jpg",
+          "posterPath": "/uThWnQgTLyMWLNgRAACn9nn17h2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/whRrGYThCiGOvSu2AkaI5HBad2C.jpg",
+          "posterPath": "/uThWnQgTLyMWLNgRAACn9nn17h2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 773,
+    "clear": 2,
+    "text": 746,
     "unknown": 0
   },
   "unresolved": {
@@ -12261,14 +12327,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:840430": {
       "title": "The Holdovers",
       "status": "partial",
+      "mode": "excluded"
+    },
+    "movie:1581": {
+      "title": "The Holiday",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:9647": {
@@ -12286,18 +12352,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
+    "tv:214259": {
+      "title": "Joan",
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:6357": {
-      "title": "The Twilight Zone",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:214259": {
-      "title": "Joan",
+    "tv:171802": {
+      "title": "Blade Runner 2099",
       "status": "partial",
       "mode": "excluded"
     },
@@ -12316,16 +12377,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1395907": {
-      "title": "Adhure Hum Adhure Tum",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
@@ -12336,8 +12387,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:508965": {
-      "title": "Klaus",
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12348,11 +12399,6 @@
     },
     "tv:213375": {
       "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1515392": {
-      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     }
