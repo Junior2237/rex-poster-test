@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-26T22:30:45.360118+00:00",
+  "generatedAt": "2026-12-26T22:40:08.920833+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -17056,6 +17056,168 @@
         }
       },
       "checkedAt": "2026-12-26T22:30:45.239427+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1824014": {
+      "title": "Dependent",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-26T22:31:01.378805+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1450527": {
+      "title": "Forbidden Fruits",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 71,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T22:38:06.830904+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1301421": {
+      "title": "The Sheep Detectives",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 51,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T22:39:56.257522+00:00",
+      "qualityVersion": 3
+    },
+    "tv:106379": {
+      "title": "Fallout",
+      "best": {
+        "path": "/6lDtmtNfJPIvuDdlzDUtvgpk48s.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.5711,
+        "detail": 354.48
+      },
+      "native": {
+        "path": "/6lDtmtNfJPIvuDdlzDUtvgpk48s.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.5711,
+        "detail": 354.48
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 47,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 13,
+          "checked": 11,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 46,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-26T22:40:08.533821+00:00",
       "qualityVersion": 3
     }
   }
