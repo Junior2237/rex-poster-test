@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "source": "authenticated-trakt-readback",
   "user": "junior2237",
-  "generatedAt": "2026-12-26T06:40:03.587781+00:00",
+  "generatedAt": "2026-12-26T15:23:02.685678+00:00",
   "lists": {
     "today-s-top-20-movies": [
       {
         "rank": 1,
         "movie": {
-          "title": "It's a Wonderful Life",
-          "year": 1946,
-          "rating": 8.49034595489502,
-          "votes": 10405,
-          "released": "1946-12-20",
+          "title": "A Christmas Story",
+          "year": 1983,
+          "rating": 7.738428592681885,
+          "votes": 5444,
+          "released": "1983-11-18",
           "ids": {
-            "tmdb": 1585,
-            "imdb": "tt0038650",
-            "trakt": 1040
+            "tmdb": 850,
+            "imdb": "tt0085334",
+            "trakt": 693
           }
         }
       },
@@ -25,8 +25,8 @@
         "movie": {
           "title": "Die Hard",
           "year": 1988,
-          "rating": 8.27729606628418,
-          "votes": 30760,
+          "rating": 8.277397155761719,
+          "votes": 30789,
           "released": "1988-07-15",
           "ids": {
             "tmdb": 562,
@@ -38,40 +38,25 @@
       {
         "rank": 3,
         "movie": {
-          "title": "A Christmas Story",
-          "year": 1983,
-          "rating": 7.736435890197754,
-          "votes": 5437,
-          "released": "1983-11-18",
+          "title": "It's a Wonderful Life",
+          "year": 1946,
+          "rating": 8.49219036102295,
+          "votes": 10427,
+          "released": "1946-12-20",
           "ids": {
-            "tmdb": 850,
-            "imdb": "tt0085334",
-            "trakt": 693
+            "tmdb": 1585,
+            "imdb": "tt0038650",
+            "trakt": 1040
           }
         }
       },
       {
         "rank": 4,
         "movie": {
-          "title": "National Lampoon's Christmas Vacation",
-          "year": 1989,
-          "rating": 7.8178935050964355,
-          "votes": 10977,
-          "released": "1989-12-01",
-          "ids": {
-            "tmdb": 5825,
-            "imdb": "tt0097958",
-            "trakt": 3309
-          }
-        }
-      },
-      {
-        "rank": 5,
-        "movie": {
           "title": "Home Alone",
           "year": 1990,
-          "rating": 8.023385047912598,
-          "votes": 37985,
+          "rating": 8.024435043334961,
+          "votes": 38061,
           "released": "1990-11-16",
           "ids": {
             "tmdb": 771,
@@ -81,27 +66,27 @@
         }
       },
       {
-        "rank": 6,
+        "rank": 5,
         "movie": {
-          "title": "Elf",
-          "year": 2003,
-          "rating": 7.473049163818359,
-          "votes": 16117,
-          "released": "2003-11-07",
+          "title": "National Lampoon's Christmas Vacation",
+          "year": 1989,
+          "rating": 7.818556785583496,
+          "votes": 10984,
+          "released": "1989-12-01",
           "ids": {
-            "tmdb": 10719,
-            "imdb": "tt0319343",
-            "trakt": 5887
+            "tmdb": 5825,
+            "imdb": "tt0097958",
+            "trakt": 3309
           }
         }
       },
       {
-        "rank": 7,
+        "rank": 6,
         "movie": {
           "title": "How the Grinch Stole Christmas",
           "year": 2000,
-          "rating": 7.3048834800720215,
-          "votes": 17285,
+          "rating": 7.30513334274292,
+          "votes": 17307,
           "released": "2000-11-17",
           "ids": {
             "tmdb": 8871,
@@ -111,12 +96,27 @@
         }
       },
       {
+        "rank": 7,
+        "movie": {
+          "title": "Elf",
+          "year": 2003,
+          "rating": 7.473105430603027,
+          "votes": 16132,
+          "released": "2003-11-07",
+          "ids": {
+            "tmdb": 10719,
+            "imdb": "tt0319343",
+            "trakt": 5887
+          }
+        }
+      },
+      {
         "rank": 8,
         "movie": {
           "title": "The Muppet Christmas Carol",
           "year": 1992,
-          "rating": 7.941414833068848,
-          "votes": 4848,
+          "rating": 7.944141864776611,
+          "votes": 4852,
           "released": "1992-12-11",
           "ids": {
             "tmdb": 10437,
@@ -130,7 +130,7 @@
         "movie": {
           "title": "How the Grinch Stole Christmas!",
           "year": 1966,
-          "rating": 8.088156700134277,
+          "rating": 8.092634201049805,
           "votes": 3573,
           "released": "1966-12-18",
           "ids": {
@@ -145,8 +145,8 @@
         "movie": {
           "title": "White Christmas",
           "year": 1954,
-          "rating": 7.763787269592285,
-          "votes": 2176,
+          "rating": 7.771704196929932,
+          "votes": 2177,
           "released": "2024-12-19",
           "ids": {
             "tmdb": 13368,
@@ -158,40 +158,10 @@
       {
         "rank": 11,
         "movie": {
-          "title": "A Charlie Brown Christmas",
-          "year": 1965,
-          "rating": 8.06586742401123,
-          "votes": 3659,
-          "released": "1965-12-09",
-          "ids": {
-            "tmdb": 13187,
-            "imdb": "tt0059026",
-            "trakt": 7733
-          }
-        }
-      },
-      {
-        "rank": 12,
-        "movie": {
-          "title": "Love Actually",
-          "year": 2003,
-          "rating": 7.568667411804199,
-          "votes": 17729,
-          "released": "2003-11-21",
-          "ids": {
-            "tmdb": 508,
-            "imdb": "tt0314331",
-            "trakt": 400
-          }
-        }
-      },
-      {
-        "rank": 13,
-        "movie": {
           "title": "Heart of the Beast",
           "year": 2026,
-          "rating": 7.832271099090576,
-          "votes": 10368,
+          "rating": 7.832386493682861,
+          "votes": 10393,
           "released": "2026-09-25",
           "ids": {
             "tmdb": 1263337,
@@ -201,12 +171,42 @@
         }
       },
       {
+        "rank": 12,
+        "movie": {
+          "title": "A Charlie Brown Christmas",
+          "year": 1965,
+          "rating": 8.070259094238281,
+          "votes": 3658,
+          "released": "1965-12-09",
+          "ids": {
+            "tmdb": 13187,
+            "imdb": "tt0059026",
+            "trakt": 7733
+          }
+        }
+      },
+      {
+        "rank": 13,
+        "movie": {
+          "title": "Love Actually",
+          "year": 2003,
+          "rating": 7.569684982299805,
+          "votes": 17750,
+          "released": "2003-11-21",
+          "ids": {
+            "tmdb": 508,
+            "imdb": "tt0314331",
+            "trakt": 400
+          }
+        }
+      },
+      {
         "rank": 14,
         "movie": {
           "title": "The Grinch",
           "year": 2018,
-          "rating": 7.191420078277588,
-          "votes": 11770,
+          "rating": 7.192733287811279,
+          "votes": 11778,
           "released": "2018-11-09",
           "ids": {
             "tmdb": 360920,
@@ -218,15 +218,15 @@
       {
         "rank": 15,
         "movie": {
-          "title": "The Polar Express",
-          "year": 2004,
-          "rating": 7.168957233428955,
-          "votes": 14299,
-          "released": "2004-11-10",
+          "title": "Coyote vs. Acme",
+          "year": 2026,
+          "rating": 7.703042030334473,
+          "votes": 9456,
+          "released": "2026-08-28",
           "ids": {
-            "tmdb": 5255,
-            "imdb": "tt0338348",
-            "trakt": 3051
+            "tmdb": 1204680,
+            "imdb": "tt1756855",
+            "trakt": 970531
           }
         }
       },
@@ -235,8 +235,8 @@
         "movie": {
           "title": "Dune",
           "year": 2021,
-          "rating": 8.181288719177246,
-          "votes": 70669,
+          "rating": 8.181092262268066,
+          "votes": 70736,
           "released": "2021-10-21",
           "ids": {
             "tmdb": 438631,
@@ -250,8 +250,8 @@
         "movie": {
           "title": "Ray Gunn",
           "year": 2026,
-          "rating": 8.005621910095215,
-          "votes": 2489,
+          "rating": 8.003499031066895,
+          "votes": 2569,
           "released": "2026-12-04",
           "ids": {
             "tmdb": 940009,
@@ -263,25 +263,10 @@
       {
         "rank": 18,
         "movie": {
-          "title": "Coyote vs. Acme",
-          "year": 2026,
-          "rating": 7.703514575958252,
-          "votes": 9434,
-          "released": "2026-08-28",
-          "ids": {
-            "tmdb": 1204680,
-            "imdb": "tt1756855",
-            "trakt": 970531
-          }
-        }
-      },
-      {
-        "rank": 19,
-        "movie": {
           "title": "Dune: Part Two",
           "year": 2024,
-          "rating": 8.612279891967773,
-          "votes": 56191,
+          "rating": 8.612420082092285,
+          "votes": 56254,
           "released": "2024-03-01",
           "ids": {
             "tmdb": 693134,
@@ -291,12 +276,27 @@
         }
       },
       {
+        "rank": 19,
+        "movie": {
+          "title": "LA BOLA NEGRA",
+          "year": 2026,
+          "rating": 8.429553031921387,
+          "votes": 3308,
+          "released": "2026-09-25",
+          "ids": {
+            "tmdb": 1422041,
+            "imdb": "tt35511966",
+            "trakt": 1163229
+          }
+        }
+      },
+      {
         "rank": 20,
         "movie": {
           "title": "The Invite",
           "year": 2026,
-          "rating": 7.528170108795166,
-          "votes": 10190,
+          "rating": 7.527388095855713,
+          "votes": 10207,
           "released": "2026-06-26",
           "ids": {
             "tmdb": 950028,
@@ -312,8 +312,8 @@
         "show": {
           "title": "Harry Potter",
           "year": 2026,
-          "rating": 8.705805778503418,
-          "votes": 758,
+          "rating": 8.748383522033691,
+          "votes": 926,
           "first_aired": "2026-12-25T05:00:00.000Z",
           "ids": {
             "tmdb": 224377,
@@ -327,8 +327,8 @@
         "show": {
           "title": "FROM",
           "year": 2022,
-          "rating": 8.178633689880371,
-          "votes": 21284,
+          "rating": 8.178872108459473,
+          "votes": 21306,
           "first_aired": "2022-02-21T02:00:00.000Z",
           "ids": {
             "tmdb": 124364,
@@ -342,8 +342,8 @@
         "show": {
           "title": "Doctor Who",
           "year": 2005,
-          "rating": 8.559120178222656,
-          "votes": 12026,
+          "rating": 8.558990478515625,
+          "votes": 12027,
           "first_aired": "2005-03-26T18:30:00.000Z",
           "ids": {
             "tmdb": 57243,
@@ -355,25 +355,10 @@
       {
         "rank": 4,
         "show": {
-          "title": "Nocturne",
-          "year": 2026,
-          "rating": 8.266073226928711,
-          "votes": 1804,
-          "first_aired": "2026-10-30T01:00:00.000Z",
-          "ids": {
-            "tmdb": 292741,
-            "imdb": "tt26598805",
-            "trakt": 287248
-          }
-        }
-      },
-      {
-        "rank": 5,
-        "show": {
           "title": "The Other Bennet Sister",
           "year": 2026,
-          "rating": 8.525642395019531,
-          "votes": 1092,
+          "rating": 8.529681205749512,
+          "votes": 1095,
           "first_aired": "2026-03-15T20:00:00.000Z",
           "ids": {
             "tmdb": 273866,
@@ -383,42 +368,27 @@
         }
       },
       {
+        "rank": 5,
+        "show": {
+          "title": "Nocturne",
+          "year": 2026,
+          "rating": 8.263298988342285,
+          "votes": 1842,
+          "first_aired": "2026-10-30T01:00:00.000Z",
+          "ids": {
+            "tmdb": 292741,
+            "imdb": "tt26598805",
+            "trakt": 287248
+          }
+        }
+      },
+      {
         "rank": 6,
-        "show": {
-          "title": "Only Murders in the Building",
-          "year": 2021,
-          "rating": 7.986194133758545,
-          "votes": 11442,
-          "first_aired": "2021-08-31T04:00:00.000Z",
-          "ids": {
-            "tmdb": 107113,
-            "imdb": "tt11691774",
-            "trakt": 165314
-          }
-        }
-      },
-      {
-        "rank": 7,
-        "show": {
-          "title": "Bad Monkey",
-          "year": 2024,
-          "rating": 7.406340599060059,
-          "votes": 2461,
-          "first_aired": "2024-08-14T01:00:00.000Z",
-          "ids": {
-            "tmdb": 130853,
-            "imdb": "tt15203646",
-            "trakt": 185699
-          }
-        }
-      },
-      {
-        "rank": 8,
         "show": {
           "title": "Frisco King",
           "year": 2026,
-          "rating": 8.288887977600098,
-          "votes": 180,
+          "rating": 8.32512378692627,
+          "votes": 203,
           "first_aired": "2026-12-18T05:00:00.000Z",
           "ids": {
             "tmdb": 296244,
@@ -428,17 +398,47 @@
         }
       },
       {
+        "rank": 7,
+        "show": {
+          "title": "Dexter: Resurrection",
+          "year": 2025,
+          "rating": 8.79500961303711,
+          "votes": 9035,
+          "first_aired": "2025-07-14T00:00:00.000Z",
+          "ids": {
+            "tmdb": 259909,
+            "imdb": "tt33043892",
+            "trakt": 249647
+          }
+        }
+      },
+      {
+        "rank": 8,
+        "show": {
+          "title": "Yellowjackets",
+          "year": 2021,
+          "rating": 7.672546863555908,
+          "votes": 6413,
+          "first_aired": "2021-11-15T02:00:00.000Z",
+          "ids": {
+            "tmdb": 117488,
+            "imdb": "tt11041332",
+            "trakt": 176276
+          }
+        }
+      },
+      {
         "rank": 9,
         "show": {
-          "title": "Emily in Paris",
-          "year": 2020,
-          "rating": 7.218211650848389,
-          "votes": 7314,
-          "first_aired": "2020-10-02T07:00:00.000Z",
+          "title": "Only Murders in the Building",
+          "year": 2021,
+          "rating": 7.986034393310547,
+          "votes": 11454,
+          "first_aired": "2021-08-31T04:00:00.000Z",
           "ids": {
-            "tmdb": 82596,
-            "imdb": "tt8962124",
-            "trakt": 148191
+            "tmdb": 107113,
+            "imdb": "tt11691774",
+            "trakt": 165314
           }
         }
       },
@@ -447,8 +447,8 @@
         "show": {
           "title": "The Gilded Age",
           "year": 2022,
-          "rating": 8.304078102111816,
-          "votes": 3167,
+          "rating": 8.308109283447266,
+          "votes": 3171,
           "first_aired": "2022-01-25T02:00:00.000Z",
           "ids": {
             "tmdb": 81723,
@@ -460,54 +460,39 @@
       {
         "rank": 11,
         "show": {
-          "title": "Stick",
-          "year": 2025,
-          "rating": 7.741767406463623,
-          "votes": 2308,
-          "first_aired": "2025-06-04T01:00:00.000Z",
+          "title": "Emily in Paris",
+          "year": 2020,
+          "rating": 7.22329568862915,
+          "votes": 7340,
+          "first_aired": "2020-10-02T07:00:00.000Z",
           "ids": {
-            "tmdb": 248830,
-            "imdb": "tt31710249",
-            "trakt": 230595
+            "tmdb": 82596,
+            "imdb": "tt8962124",
+            "trakt": 148191
           }
         }
       },
       {
         "rank": 12,
         "show": {
-          "title": "Yellowjackets",
-          "year": 2021,
-          "rating": 7.671872138977051,
-          "votes": 6412,
-          "first_aired": "2021-11-15T02:00:00.000Z",
+          "title": "Bad Monkey",
+          "year": 2024,
+          "rating": 7.40852165222168,
+          "votes": 2465,
+          "first_aired": "2024-08-14T01:00:00.000Z",
           "ids": {
-            "tmdb": 117488,
-            "imdb": "tt11041332",
-            "trakt": 176276
+            "tmdb": 130853,
+            "imdb": "tt15203646",
+            "trakt": 185699
           }
         }
       },
       {
         "rank": 13,
         "show": {
-          "title": "Dexter: Resurrection",
-          "year": 2025,
-          "rating": 8.79379940032959,
-          "votes": 9016,
-          "first_aired": "2025-07-14T00:00:00.000Z",
-          "ids": {
-            "tmdb": 259909,
-            "imdb": "tt33043892",
-            "trakt": 249647
-          }
-        }
-      },
-      {
-        "rank": 14,
-        "show": {
           "title": "SAS: Rogue Heroes",
           "year": 2022,
-          "rating": 8.193680763244629,
+          "rating": 8.196599960327148,
           "votes": 2055,
           "first_aired": "2022-10-30T21:00:00.000Z",
           "ids": {
@@ -518,12 +503,42 @@
         }
       },
       {
+        "rank": 14,
+        "show": {
+          "title": "Stick",
+          "year": 2025,
+          "rating": 7.74199104309082,
+          "votes": 2310,
+          "first_aired": "2025-06-04T01:00:00.000Z",
+          "ids": {
+            "tmdb": 248830,
+            "imdb": "tt31710249",
+            "trakt": 230595
+          }
+        }
+      },
+      {
         "rank": 15,
+        "show": {
+          "title": "The Body",
+          "year": 2026,
+          "rating": 8.17188835144043,
+          "votes": 3363,
+          "first_aired": "2026-11-11T05:00:00.000Z",
+          "ids": {
+            "tmdb": 291507,
+            "imdb": "tt8014982",
+            "trakt": 285725
+          }
+        }
+      },
+      {
+        "rank": 16,
         "show": {
           "title": "Percy Jackson and the Olympians",
           "year": 2023,
-          "rating": 7.72981595993042,
-          "votes": 7062,
+          "rating": 7.731922626495361,
+          "votes": 7069,
           "first_aired": "2023-12-19T08:00:00.000Z",
           "ids": {
             "tmdb": 103540,
@@ -533,12 +548,12 @@
         }
       },
       {
-        "rank": 16,
+        "rank": 17,
         "show": {
           "title": "12 12 12",
           "year": 2026,
-          "rating": 7.445179462432861,
-          "votes": 912,
+          "rating": 7.454258441925049,
+          "votes": 940,
           "first_aired": "2026-11-13T02:00:00.000Z",
           "ids": {
             "tmdb": 254630,
@@ -548,12 +563,12 @@
         }
       },
       {
-        "rank": 17,
+        "rank": 18,
         "show": {
           "title": "Tulsa King",
           "year": 2022,
-          "rating": 8.056204795837402,
-          "votes": 10641,
+          "rating": 8.057745933532715,
+          "votes": 10651,
           "first_aired": "2022-11-13T08:00:00.000Z",
           "ids": {
             "tmdb": 153312,
@@ -563,12 +578,12 @@
         }
       },
       {
-        "rank": 18,
+        "rank": 19,
         "show": {
           "title": "The Rainmaker",
           "year": 2025,
-          "rating": 8.06032943725586,
-          "votes": 1210,
+          "rating": 8.060904502868652,
+          "votes": 1215,
           "first_aired": "2025-08-16T02:00:00.000Z",
           "ids": {
             "tmdb": 256711,
@@ -578,32 +593,17 @@
         }
       },
       {
-        "rank": 19,
+        "rank": 20,
         "show": {
           "title": "DIG",
           "year": 2026,
-          "rating": 7.5325446128845215,
-          "votes": 507,
+          "rating": 7.536203861236572,
+          "votes": 511,
           "first_aired": "2026-11-23T05:00:00.000Z",
           "ids": {
             "tmdb": 290826,
             "imdb": "tt36843594",
             "trakt": 284854
-          }
-        }
-      },
-      {
-        "rank": 20,
-        "show": {
-          "title": "The Body",
-          "year": 2026,
-          "rating": 8.1731538772583,
-          "votes": 3350,
-          "first_aired": "2026-11-11T05:00:00.000Z",
-          "ids": {
-            "tmdb": 291507,
-            "imdb": "tt8014982",
-            "trakt": 285725
           }
         }
       }
