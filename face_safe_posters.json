@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-26T20:30:15.236131+00:00",
+  "generatedAt": "2026-12-27T00:14:12.594642+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11490,7 +11490,7 @@
       }
     },
     "tv:93870": {
-      "title": "SAS Rogue Heroes",
+      "title": "SAS: Rogue Heroes",
       "layouts": {
         "top20": {
           "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
@@ -12299,11 +12299,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:672": {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "layouts": {
+        "top20": {
+          "baseline": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg",
+          "posterPath": "/soGEg5WIjbeJ7u5urGiaoUW9W6h.jpg",
+          "before": 0.832,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg",
+          "posterPath": "/soGEg5WIjbeJ7u5urGiaoUW9W6h.jpg",
+          "before": 0.561,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 1,
-    "text": 753,
+    "text": 691,
     "unknown": 0
   },
   "unresolved": {
@@ -12315,11 +12348,6 @@
     "tv:225171": {
       "title": "Pluribus",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1457866": {
@@ -12337,8 +12365,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:9647": {
-      "title": "Scrooged",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12374,11 +12402,6 @@
     },
     "movie:1313587": {
       "title": "GROTESQQQUE",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
       "status": "unresolved",
       "mode": "excluded"
     },
