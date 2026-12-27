@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-27T06:34:50.171849+00:00",
+  "generatedAt": "2026-12-27T15:44:38.631434+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12332,11 +12332,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:207347": {
+      "title": "Blue Box",
+      "layouts": {
+        "top20": {
+          "baseline": "/zcTZA9FKSx1BNLfgEJiUA987jas.jpg",
+          "posterPath": "/v0bZiAgziegFFaC7XDphUJX7zQI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zcTZA9FKSx1BNLfgEJiUA987jas.jpg",
+          "posterPath": "/v0bZiAgziegFFaC7XDphUJX7zQI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 0,
-    "text": 693,
+    "clear": 1,
+    "text": 713,
     "unknown": 0
   },
   "unresolved": {
@@ -12395,8 +12428,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:302986": {
-      "title": "On Your Ground",
+    "tv:224021": {
+      "title": "The Åre Murders",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12405,13 +12438,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:334919": {
-      "title": "Call the Midwife: Sisters in Arms",
+    "tv:302986": {
+      "title": "On Your Ground",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1313587": {
       "title": "GROTESQQQUE",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:243360": {
+      "title": "Ludwig",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:334919": {
+      "title": "Call the Midwife: Sisters in Arms",
       "status": "unresolved",
       "mode": "excluded"
     },
