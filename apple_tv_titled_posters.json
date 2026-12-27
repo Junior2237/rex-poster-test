@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:24:01.111760+00:00",
+  "generatedAt": "2026-12-27T13:57:20.375858+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:14:15.328989+00:00"
+      "checkedAt": "2026-12-27T13:57:12.543642+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:03:27.927263+00:00"
+      "checkedAt": "2026-12-27T13:38:39.044679+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:07:34.023374+00:00"
+      "checkedAt": "2026-12-27T13:37:49.100087+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:09:21.737751+00:00"
+      "checkedAt": "2026-12-27T13:37:38.804565+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:24:01.111223+00:00"
+      "checkedAt": "2026-12-27T13:50:54.811536+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-26T22:27:34.222127+00:00"
+      "checkedAt": "2026-12-27T13:57:20.373016+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:22:50.560612+00:00"
+      "checkedAt": "2026-12-27T13:44:00.519982+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:16:52.065581+00:00"
+      "checkedAt": "2026-12-27T13:49:27.740869+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:09:42.862182+00:00"
+      "checkedAt": "2026-12-27T13:41:59.531585+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:23:51.386776+00:00"
+      "checkedAt": "2026-12-27T13:44:06.246622+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:01:26.634586+00:00"
+      "checkedAt": "2026-12-27T13:36:50.404391+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:01:57.664966+00:00"
+      "checkedAt": "2026-12-27T13:41:40.127496+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:20:47.007997+00:00"
+      "checkedAt": "2026-12-27T13:53:26.378937+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:05:34.298449+00:00"
+      "checkedAt": "2026-12-27T13:41:51.798148+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T05:57:16.013607+00:00"
+      "checkedAt": "2026-12-27T13:32:37.666643+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7631,8 +7631,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 2,
-          "checked": 2,
+          "discovered": 3,
+          "checked": 3,
           "verified": 0,
           "status": "ok"
         },
@@ -7655,7 +7655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-26T06:28:56.078407+00:00"
+      "checkedAt": "2026-12-27T13:55:01.760522+00:00"
     },
     "movie:1579433": {
       "title": "Mission: Cross 2",
@@ -7871,7 +7871,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:16:40.458602+00:00"
+      "checkedAt": "2026-12-27T13:56:24.474291+00:00"
     },
     "tv:105009": {
       "title": "Tokyo Revengers",
@@ -7903,7 +7903,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:18:39.890668+00:00"
+      "checkedAt": "2026-12-27T13:51:11.964698+00:00"
     },
     "tv:125988": {
       "title": "Silo",
