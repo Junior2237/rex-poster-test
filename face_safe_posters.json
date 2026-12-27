@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-27T15:44:38.631434+00:00",
+  "generatedAt": "2026-12-27T21:06:30.372693+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time in... Hollywood",
+      "title": "Once Upon a Time... in Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -12365,11 +12365,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:341099": {
+      "title": "Spirit Circle",
+      "layouts": {
+        "top20": {
+          "baseline": "/yhMYCdKSYJb972v1e6k2LzVBwmy.jpg",
+          "posterPath": "/tDVmOUNseixjYmz9mCBkQ4qr5Tl.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1024,
+          "height": 1536,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/yhMYCdKSYJb972v1e6k2LzVBwmy.jpg",
+          "posterPath": "/tDVmOUNseixjYmz9mCBkQ4qr5Tl.jpg",
+          "before": 0.927,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1024,
+          "height": 1536,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:673": {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "layouts": {
+        "top20": {
+          "baseline": "/1fkeuOQ2VwzmR8FjXDrGCIKLcTz.jpg",
+          "posterPath": "/f3xS8FV21629sPPmQen3FYB6Cy2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1fkeuOQ2VwzmR8FjXDrGCIKLcTz.jpg",
+          "posterPath": "/f3xS8FV21629sPPmQen3FYB6Cy2.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 713,
+    "clear": 3,
+    "text": 735,
     "unknown": 0
   },
   "unresolved": {
@@ -12438,11 +12504,6 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:302986": {
-      "title": "On Your Ground",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1313587": {
       "title": "GROTESQQQUE",
       "status": "unresolved",
@@ -12453,19 +12514,14 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:334919": {
-      "title": "Call the Midwife: Sisters in Arms",
+    "movie:1458099": {
+      "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
     "movie:772": {
       "title": "Home Alone 2: Lost in New York",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:1458099": {
-      "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1515392": {
@@ -12478,13 +12534,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "tv:213375": {
+      "title": "VisionQuest",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:213375": {
-      "title": "VisionQuest",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     }
