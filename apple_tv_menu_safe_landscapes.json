@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-26T22:56:37.312667+00:00",
+  "generatedAt": "2026-12-27T06:40:06.360435+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -17251,6 +17251,138 @@
         }
       },
       "checkedAt": "2026-12-26T22:56:37.106751+00:00",
+      "qualityVersion": 3
+    },
+    "tv:337989": {
+      "title": "Absolute Resonance",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-27T06:34:46.116021+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1125822": {
+      "title": "Eternal Return",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 95,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-27T06:39:02.113238+00:00",
+      "qualityVersion": 3
+    },
+    "tv:87012": {
+      "title": "The Great British Bake Off",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 28,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-27T06:39:55.780127+00:00",
+      "qualityVersion": 3
+    },
+    "tv:243360": {
+      "title": "Ludwig",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 29,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-27T06:40:06.155044+00:00",
       "qualityVersion": 3
     }
   }
