@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-27T22:59:21.471043+00:00",
+  "generatedAt": "2026-12-27T23:07:42.243867+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1285,8 +1285,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 17,
-          "checked": 17,
+          "discovered": 24,
+          "checked": 20,
           "verified": 0,
           "status": "ok"
         },
@@ -1309,7 +1309,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:44:55.932634+00:00",
+      "checkedAt": "2026-12-27T23:07:26.081547+00:00",
       "qualityVersion": 3
     },
     "movie:1170608": {
@@ -1483,7 +1483,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 74,
+          "discovered": 96,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1507,7 +1507,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:46:01.707906+00:00",
+      "checkedAt": "2026-12-27T23:04:25.679105+00:00",
       "qualityVersion": 3
     },
     "movie:1458300": {
@@ -18181,6 +18181,87 @@
         }
       },
       "checkedAt": "2026-12-27T22:59:21.220402+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1318314": {
+      "title": "Irandu Vaanam",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-27T23:01:34.189241+00:00",
+      "qualityVersion": 3
+    },
+    "tv:60625": {
+      "title": "Rick and Morty",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/275274/backgrounds/6314783135c79.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6921,
+        "detail": 1191.14
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 141,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 37,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 55,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-27T23:07:42.061368+00:00",
       "qualityVersion": 3
     }
   }
