@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-27T00:14:12.594642+00:00",
+  "generatedAt": "2026-12-27T06:34:50.171849+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12335,8 +12335,8 @@
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 691,
+    "clear": 0,
+    "text": 693,
     "unknown": 0
   },
   "unresolved": {
@@ -12397,6 +12397,16 @@
     },
     "tv:302986": {
       "title": "On Your Ground",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1322273": {
+      "title": "Aakasamlo Oka Tara",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:334919": {
+      "title": "Call the Midwife: Sisters in Arms",
       "status": "unresolved",
       "mode": "excluded"
     },
