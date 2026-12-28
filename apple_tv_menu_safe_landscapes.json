@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-28T07:26:51.271066+00:00",
+  "generatedAt": "2026-12-28T07:32:00.957460+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -18424,6 +18424,138 @@
         }
       },
       "checkedAt": "2026-12-28T07:26:50.857977+00:00",
+      "qualityVersion": 3
+    },
+    "tv:347124": {
+      "title": "Make It Two",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-28T07:26:53.307775+00:00",
+      "qualityVersion": 3
+    },
+    "tv:249037": {
+      "title": "The Twin",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-28T07:29:46.182128+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1671548": {
+      "title": "Dear You",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 17,
+          "checked": 17,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-28T07:31:47.121057+00:00",
+      "qualityVersion": 3
+    },
+    "tv:220102": {
+      "title": "Spider-Noir",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 54,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-28T07:32:00.557761+00:00",
       "qualityVersion": 3
     }
   }
