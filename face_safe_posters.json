@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-27T21:06:30.372693+00:00",
+  "generatedAt": "2026-12-28T07:29:46.634960+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12434,8 +12434,8 @@
     }
   },
   "textScreening": {
-    "clear": 3,
-    "text": 735,
+    "clear": 4,
+    "text": 676,
     "unknown": 0
   },
   "unresolved": {
@@ -12479,24 +12479,24 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:214259": {
-      "title": "Joan",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1145110": {
-      "title": "King",
+    "tv:214259": {
+      "title": "Joan",
       "status": "partial",
       "mode": "excluded"
     },
     "tv:224021": {
       "title": "The Åre Murders",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1145110": {
+      "title": "King",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1322273": {
@@ -12536,11 +12536,6 @@
     },
     "tv:213375": {
       "title": "VisionQuest",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:249522": {
-      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     }
