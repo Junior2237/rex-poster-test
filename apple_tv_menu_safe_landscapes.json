@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-28T07:32:00.957460+00:00",
+  "generatedAt": "2026-12-28T07:36:55.480960+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1615,7 +1615,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 24,
+          "discovered": 30,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1639,7 +1639,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:47:00.573169+00:00",
+      "checkedAt": "2026-12-28T07:36:55.175342+00:00",
       "qualityVersion": 3
     },
     "movie:1594516": {
@@ -1747,7 +1747,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 24,
+          "discovered": 40,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1771,7 +1771,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:47:41.659359+00:00",
+      "checkedAt": "2026-12-28T07:36:46.527142+00:00",
       "qualityVersion": 3
     },
     "tv:312359": {
@@ -18556,6 +18556,72 @@
         }
       },
       "checkedAt": "2026-12-28T07:32:00.557761+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1601174": {
+      "title": "Chelot",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-28T07:32:24.609151+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1290418": {
+      "title": "The Cycle",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 23,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-28T07:35:59.650244+00:00",
       "qualityVersion": 3
     }
   }
