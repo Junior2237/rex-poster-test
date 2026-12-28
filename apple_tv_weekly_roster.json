@@ -1,7 +1,9 @@
 {
   "schemaVersion": 1,
-  "weekOf": "2026-12-21",
+  "weekOf": "2026-12-28",
   "roster": [
+    "movie:33",
+    "movie:927",
     "movie:1841136",
     "movie:1366",
     "tv:64840",
@@ -499,13 +501,11 @@
     "movie:1857506",
     "tv:75817",
     "movie:1801350",
-    "movie:1773006",
-    "tv:279172",
-    "tv:223418"
+    "movie:1773006"
   ],
   "priority": [
-    "movie:1841136",
-    "movie:1366"
+    "movie:33",
+    "movie:927"
   ],
   "recent": {
     "movie:1841136": {
@@ -523,6 +523,22 @@
     "tv:327814": {
       "kind": "removed",
       "week": "2026-12-21"
+    },
+    "movie:33": {
+      "kind": "added",
+      "week": "2026-12-28"
+    },
+    "tv:223418": {
+      "kind": "removed",
+      "week": "2026-12-28"
+    },
+    "movie:927": {
+      "kind": "added",
+      "week": "2026-12-28"
+    },
+    "tv:279172": {
+      "kind": "removed",
+      "week": "2026-12-28"
     }
   }
 }
