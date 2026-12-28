@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-28T07:29:46.634960+00:00",
+  "generatedAt": "2026-12-28T19:32:48.044361+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time... in Hollywood",
+      "title": "Once Upon a Time in... Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -12431,11 +12431,77 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:674": {
+      "title": "Harry Potter and the Goblet of Fire",
+      "layouts": {
+        "top20": {
+          "baseline": "/hJjJ6kvcJkWkFc2gfgvwsLTDoGs.jpg",
+          "posterPath": "/49y4xRYhCHoUH0rOguQmUd0wW26.jpg",
+          "before": 0.354,
+          "after": 0.019,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/hJjJ6kvcJkWkFc2gfgvwsLTDoGs.jpg",
+          "posterPath": "/49y4xRYhCHoUH0rOguQmUd0wW26.jpg",
+          "before": 0.204,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 6,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:79744": {
+      "title": "The Rookie",
+      "layouts": {
+        "trending": {
+          "baseline": "/bL1mwXDnH5fCxqc4S2n40hoVyoe.jpg",
+          "posterPath": "/3OQ9LDfaUI4FNQCauKIOnwm6p27.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/bL1mwXDnH5fCxqc4S2n40hoVyoe.jpg",
+          "posterPath": "/oKsFzBqovvMcMVFboJW7NADVnTw.jpg",
+          "before": 0.403,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 9,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 4,
-    "text": 676,
+    "clear": 3,
+    "text": 569,
     "unknown": 0
   },
   "unresolved": {
@@ -12474,23 +12540,23 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:171802": {
       "title": "Blade Runner 2099",
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:214259": {
-      "title": "Joan",
-      "status": "partial",
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:224021": {
       "title": "The Åre Murders",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1322273": {
+      "title": "Aakasamlo Oka Tara",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12499,18 +12565,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "movie:1313587": {
       "title": "GROTESQQQUE",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:243360": {
-      "title": "Ludwig",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12519,9 +12575,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:772": {
-      "title": "Home Alone 2: Lost in New York",
-      "status": "partial",
+    "movie:1559982": {
+      "title": "Give Me Some Sugah",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1515392": {
@@ -12529,9 +12585,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
-      "status": "unresolved",
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:213375": {
