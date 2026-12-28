@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-28T23:01:15.414182+00:00",
+  "generatedAt": "2026-12-28T23:09:42.315728+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -1582,7 +1582,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 37,
+          "discovered": 43,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1594,19 +1594,19 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 4,
+          "checked": 4,
           "verified": 0,
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 3,
-          "checked": 3,
+          "discovered": 13,
+          "checked": 13,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:47:00.260319+00:00",
+      "checkedAt": "2026-12-28T23:09:41.816743+00:00",
       "qualityVersion": 3
     },
     "tv:213375": {
@@ -1780,7 +1780,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 25,
+          "discovered": 27,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1804,7 +1804,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:47:47.280385+00:00",
+      "checkedAt": "2026-12-28T23:09:07.038783+00:00",
       "qualityVersion": 3
     },
     "movie:1595124": {
@@ -1813,7 +1813,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 28,
+          "discovered": 27,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -1825,8 +1825,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -1837,7 +1837,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:47:57.495784+00:00",
+      "checkedAt": "2026-12-28T23:09:34.054066+00:00",
       "qualityVersion": 3
     },
     "movie:1457866": {
@@ -18784,6 +18784,39 @@
         }
       },
       "checkedAt": "2026-12-28T23:01:14.525042+00:00",
+      "qualityVersion": 3
+    },
+    "tv:3034": {
+      "title": "Scene of the Crime",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 26,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-28T23:03:49.978572+00:00",
       "qualityVersion": 3
     }
   }
