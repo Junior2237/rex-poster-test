@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:53:47.188235+00:00",
+  "generatedAt": "2026-12-28T07:19:41.652994+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:49:53.946960+00:00"
+      "checkedAt": "2026-12-28T07:12:24.799483+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:32:34.923589+00:00"
+      "checkedAt": "2026-12-28T06:59:11.572554+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:35:08.438970+00:00"
+      "checkedAt": "2026-12-28T06:59:05.574505+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:46:12.597953+00:00"
+      "checkedAt": "2026-12-28T07:12:50.599298+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:36:02.389595+00:00"
+      "checkedAt": "2026-12-28T07:02:37.362980+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:41:10.926585+00:00"
+      "checkedAt": "2026-12-28T07:09:35.921021+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:39:04.749382+00:00"
+      "checkedAt": "2026-12-28T07:05:10.607469+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:39:47.052587+00:00"
+      "checkedAt": "2026-12-28T07:05:31.937760+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4343,7 +4343,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:23:59.312033+00:00"
+      "checkedAt": "2026-12-28T07:05:52.259079+00:00"
     },
     "tv:302987": {
       "title": "Gift",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T13:57:20.373016+00:00"
+      "checkedAt": "2026-12-28T07:19:41.652442+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:49:30.491218+00:00"
+      "checkedAt": "2026-12-28T07:15:10.082016+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:42:59.181990+00:00"
+      "checkedAt": "2026-12-28T07:08:15.180367+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:53:34.511336+00:00"
+      "checkedAt": "2026-12-28T07:17:03.964712+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:43:20.847576+00:00"
+      "checkedAt": "2026-12-28T07:10:07.781959+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:35:30.571355+00:00"
+      "checkedAt": "2026-12-28T07:06:13.943708+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:30:02.213603+00:00"
+      "checkedAt": "2026-12-28T06:56:44.038035+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:32:34.721594+00:00"
+      "checkedAt": "2026-12-28T07:05:51.846998+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:29:36.396593+00:00"
+      "checkedAt": "2026-12-28T07:01:12.344963+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:25:57.186598+00:00"
+      "checkedAt": "2026-12-28T06:53:14.113994+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7875,7 +7875,15 @@
     },
     "tv:105009": {
       "title": "Tokyo Revengers",
-      "best": null,
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/393478/posters/6544c4ec741c7.jpg",
+        "provider": "tvdb",
+        "width": 680,
+        "height": 1000,
+        "titleCheck": "ocr-title",
+        "score": 20.1269,
+        "detail": 1837.74
+      },
       "native": null,
       "providers": {
         "tmdb": {
@@ -7899,11 +7907,11 @@
         "tvdb": {
           "discovered": 28,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T13:51:11.964698+00:00"
+      "checkedAt": "2026-12-28T07:19:32.016034+00:00"
     },
     "tv:125988": {
       "title": "Silo",
@@ -7983,7 +7991,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:27:41.264621+00:00"
+      "checkedAt": "2026-12-28T06:54:17.458017+00:00"
     },
     "tv:207347": {
       "title": "Blue Box",
@@ -8015,7 +8023,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:36:44.038026+00:00"
+      "checkedAt": "2026-12-28T07:01:20.266051+00:00"
     }
   }
 }
