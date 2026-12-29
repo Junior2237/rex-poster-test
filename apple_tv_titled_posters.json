@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T23:06:52.728451+00:00",
+  "generatedAt": "2026-12-29T07:39:33.688219+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -63,7 +63,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 69,
+          "discovered": 71,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T07:12:24.799483+00:00"
+      "checkedAt": "2026-12-29T07:36:40.839184+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 101,
+          "discovered": 102,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:45:30.099221+00:00"
+      "checkedAt": "2026-12-29T07:26:56.611360+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:48:14.087159+00:00"
+      "checkedAt": "2026-12-29T07:29:44.658352+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:42:11.431239+00:00"
+      "checkedAt": "2026-12-29T07:24:30.786321+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:50:14.664365+00:00"
+      "checkedAt": "2026-12-29T07:32:42.857409+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:54:40.297198+00:00"
+      "checkedAt": "2026-12-29T07:31:05.314073+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4375,7 +4375,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T22:53:38.440822+00:00"
+      "checkedAt": "2026-12-29T07:35:38.612046+00:00"
     },
     "movie:1290418": {
       "title": "The Cycle",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T23:06:06.932323+00:00"
+      "checkedAt": "2026-12-29T07:39:33.687837+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5447,8 +5447,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 7,
-          "checked": 7,
+          "discovered": 8,
+          "checked": 8,
           "verified": 0,
           "status": "ok"
         },
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:51:15.115452+00:00"
+      "checkedAt": "2026-12-29T07:23:29.888191+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:50:44.294235+00:00"
+      "checkedAt": "2026-12-29T07:31:41.124027+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T13:44:06.246622+00:00"
+      "checkedAt": "2026-12-29T07:34:03.562067+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6567,7 +6567,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 16,
+          "discovered": 18,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:42:18.051333+00:00"
+      "checkedAt": "2026-12-29T07:24:33.472726+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T23:06:50.205954+00:00"
+      "checkedAt": "2026-12-29T07:39:27.578716+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:43:15.931199+00:00"
+      "checkedAt": "2026-12-29T07:27:43.354239+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:38:27.172238+00:00"
+      "checkedAt": "2026-12-29T07:23:50.726019+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7991,7 +7991,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:44:01.655232+00:00"
+      "checkedAt": "2026-12-29T07:26:17.979023+00:00"
     },
     "tv:207347": {
       "title": "Blue Box",
