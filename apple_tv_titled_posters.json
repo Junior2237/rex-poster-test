@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:39:33.688219+00:00",
+  "generatedAt": "2026-12-29T20:35:19.424767+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:36:40.839184+00:00"
+      "checkedAt": "2026-12-29T20:26:55.752557+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 102,
+          "discovered": 103,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:26:56.611360+00:00"
+      "checkedAt": "2026-12-29T20:14:37.774179+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:29:44.658352+00:00"
+      "checkedAt": "2026-12-29T20:16:19.686438+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1095,7 +1095,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 28,
+          "discovered": 29,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:59:01.290479+00:00"
+      "checkedAt": "2026-12-29T20:11:27.682143+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1503,7 +1503,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 39,
+          "discovered": 40,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:24:30.786321+00:00"
+      "checkedAt": "2026-12-29T20:11:00.633235+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:32:42.857409+00:00"
+      "checkedAt": "2026-12-29T20:24:19.752752+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:31:05.314073+00:00"
+      "checkedAt": "2026-12-29T20:20:35.152753+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:39:33.687837+00:00"
+      "checkedAt": "2026-12-29T20:35:19.369909+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:23:29.888191+00:00"
+      "checkedAt": "2026-12-29T20:14:30.678652+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:31:41.124027+00:00"
+      "checkedAt": "2026-12-29T20:25:29.129723+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:38:48.610202+00:00"
+      "checkedAt": "2026-12-29T20:06:59.366078+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6567,7 +6567,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 18,
+          "discovered": 19,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:24:33.472726+00:00"
+      "checkedAt": "2026-12-29T20:11:21.523481+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:51:15.288239+00:00"
+      "checkedAt": "2026-12-29T20:20:13.382143+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:47:14.637210+00:00"
+      "checkedAt": "2026-12-29T20:18:44.977960+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:39:27.578716+00:00"
+      "checkedAt": "2026-12-29T20:34:10.641295+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7279,7 +7279,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 59,
+          "discovered": 60,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:27:43.354239+00:00"
+      "checkedAt": "2026-12-29T20:15:19.571083+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:23:50.726019+00:00"
+      "checkedAt": "2026-12-29T20:14:51.505735+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -7991,17 +7991,33 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:26:17.979023+00:00"
+      "checkedAt": "2026-12-29T20:22:19.507758+00:00"
     },
     "tv:207347": {
       "title": "Blue Box",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/yLF1qBS9DEoz7Di8hnijwkzcHMH.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 2826,
+        "titleCheck": "ocr-title",
+        "score": 23.1425,
+        "detail": 1237.26
+      },
+      "native": {
+        "path": "/yLF1qBS9DEoz7Di8hnijwkzcHMH.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 2826,
+        "titleCheck": "ocr-title",
+        "score": 23.1425,
+        "detail": 1237.26
+      },
       "providers": {
         "tmdb": {
           "discovered": 20,
           "checked": 8,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -8023,7 +8039,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:58:09.051443+00:00"
+      "checkedAt": "2026-12-29T20:22:10.613757+00:00"
     },
     "movie:1226863": {
       "title": "The Super Mario Galaxy Movie",
@@ -8056,6 +8072,134 @@
         }
       },
       "checkedAt": "2026-12-28T23:06:45.373751+00:00"
+    },
+    "tv:286160": {
+      "title": "Whispers of Time",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-29T20:15:19.797861+00:00"
+    },
+    "tv:95350": {
+      "title": "Lanterns",
+      "best": {
+        "path": "/9WvY1jicpfYLA6KoczwvdMRNGvc.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2363,
+        "detail": 1335.89
+      },
+      "native": {
+        "path": "/9WvY1jicpfYLA6KoczwvdMRNGvc.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.2363,
+        "detail": 1335.89
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 26,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 12,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 9,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 17,
+          "checked": 8,
+          "verified": 2,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-29T20:31:26.107756+00:00"
+    },
+    "movie:931285": {
+      "title": "Mortal Kombat II",
+      "best": {
+        "path": "/riB3AJ2ONCuJS8hCSntYpDulTRp.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1601,
+        "detail": 622.62
+      },
+      "native": {
+        "path": "/riB3AJ2ONCuJS8hCSntYpDulTRp.jpg",
+        "provider": "tmdb",
+        "width": 2000,
+        "height": 3000,
+        "titleCheck": "ocr-title",
+        "score": 23.1601,
+        "detail": 622.62
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 78,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 11,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 16,
+          "checked": 8,
+          "verified": 3,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-29T20:35:19.424353+00:00"
     }
   }
 }
