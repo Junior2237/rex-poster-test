@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-29T17:02:41.218437+00:00",
+  "generatedAt": "2026-12-29T22:27:40.318531+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -13061,8 +13061,8 @@
     }
   },
   "textScreening": {
-    "clear": 14,
-    "text": 964,
+    "clear": 1,
+    "text": 618,
     "unknown": 0
   },
   "unresolved": {
@@ -13116,13 +13116,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1145110": {
-      "title": "King",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13131,8 +13131,8 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "tv:50042": {
+      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
