@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-28T19:32:48.044361+00:00",
+  "generatedAt": "2026-12-29T03:20:50.494456+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12497,11 +12497,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:675": {
+      "title": "Harry Potter and the Order of the Phoenix",
+      "layouts": {
+        "top20": {
+          "baseline": "/3ej0gfVCeSBMitlK5F7DIeCqJ8O.jpg",
+          "posterPath": "/oK7b7vjv6rJ8iqXiLVUvWnzs4xK.jpg",
+          "before": 0.941,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/3ej0gfVCeSBMitlK5F7DIeCqJ8O.jpg",
+          "posterPath": "/oK7b7vjv6rJ8iqXiLVUvWnzs4xK.jpg",
+          "before": 0.609,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 3,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 3,
-    "text": 569,
+    "clear": 2,
+    "text": 561,
     "unknown": 0
   },
   "unresolved": {
@@ -12545,18 +12578,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:224021": {
       "title": "The Åre Murders",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12565,8 +12593,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1313587": {
-      "title": "GROTESQQQUE",
+    "movie:1322273": {
+      "title": "Aakasamlo Oka Tara",
       "status": "unresolved",
       "mode": "excluded"
     },
