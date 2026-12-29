@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-29T20:34:51.598847+00:00",
+  "generatedAt": "2026-12-29T20:44:03.420806+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2173,7 +2173,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 42,
+          "discovered": 46,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -2197,7 +2197,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:50:59.620573+00:00",
+      "checkedAt": "2026-12-29T20:42:32.174689+00:00",
       "qualityVersion": 3
     },
     "tv:37854": {
@@ -2404,14 +2404,14 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 29,
+          "discovered": 52,
           "checked": 20,
           "verified": 0,
           "status": "ok"
         },
         "tvmaze": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 4,
+          "checked": 4,
           "verified": 0,
           "status": "ok"
         },
@@ -2422,13 +2422,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 12,
-          "checked": 12,
+          "discovered": 31,
+          "checked": 20,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T01:13:30.528973+00:00",
+      "checkedAt": "2026-12-29T20:44:03.192663+00:00",
       "qualityVersion": 3
     },
     "tv:295778": {
@@ -19372,6 +19372,72 @@
         }
       },
       "checkedAt": "2026-12-29T20:34:51.403694+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1299329": {
+      "title": "Josephine",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 20,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-29T20:41:07.977733+00:00",
+      "qualityVersion": 3
+    },
+    "movie:931285": {
+      "title": "Mortal Kombat II",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 80,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-29T20:43:55.588641+00:00",
       "qualityVersion": 3
     }
   }
