@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-29T07:45:46.278944+00:00",
+  "generatedAt": "2026-12-29T07:55:26.702080+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2206,7 +2206,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 129,
+          "discovered": 134,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -2230,7 +2230,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:51:13.774979+00:00",
+      "checkedAt": "2026-12-29T07:55:26.155284+00:00",
       "qualityVersion": 3
     },
     "tv:81723": {
@@ -2317,8 +2317,8 @@
           "status": "ok"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -2329,7 +2329,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:51:49.590422+00:00",
+      "checkedAt": "2026-12-29T07:54:58.797105+00:00",
       "qualityVersion": 3
     },
     "movie:1422041": {
@@ -2338,7 +2338,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 278,
+          "discovered": 168,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -2362,7 +2362,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:52:13.780248+00:00",
+      "checkedAt": "2026-12-29T07:55:03.934728+00:00",
       "qualityVersion": 3
     },
     "movie:1286656": {
@@ -2371,7 +2371,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 27,
+          "discovered": 52,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -2389,13 +2389,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 1,
-          "checked": 1,
+          "discovered": 2,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T01:11:14.252024+00:00",
+      "checkedAt": "2026-12-29T07:54:00.468178+00:00",
       "qualityVersion": 3
     },
     "tv:224377": {
