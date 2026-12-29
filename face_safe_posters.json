@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-29T13:06:45.580762+00:00",
+  "generatedAt": "2026-12-29T17:02:41.218437+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -12629,11 +12629,440 @@
           "selection": "confirmed"
         }
       }
+    },
+    "movie:1061474": {
+      "title": "Superman",
+      "layouts": {
+        "top20": {
+          "baseline": "/1ZLhjqbNgd0jzczAQtqMbwuMJKB.jpg",
+          "posterPath": "/tIyTyE9sOMR9XO9jeWdW4r9ulaB.jpg",
+          "before": 0.19,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1ZLhjqbNgd0jzczAQtqMbwuMJKB.jpg",
+          "posterPath": "/tIyTyE9sOMR9XO9jeWdW4r9ulaB.jpg",
+          "before": 0.133,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1084242": {
+      "title": "Zootopia 2",
+      "layouts": {
+        "top20": {
+          "baseline": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+          "posterPath": "/6Trl9NbSJVI7GcxfuZEDVu8AYZn.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+          "posterPath": "/6Trl9NbSJVI7GcxfuZEDVu8AYZn.jpg",
+          "before": 1,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:911430": {
+      "title": "F1",
+      "layouts": {
+        "top20": {
+          "baseline": "/zgjU3hBztV4agGyiivPG2QHc6yY.jpg",
+          "posterPath": "/brx8IYFuZ3AJb7dnz52VFmjonFY.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zgjU3hBztV4agGyiivPG2QHc6yY.jpg",
+          "posterPath": "/brx8IYFuZ3AJb7dnz52VFmjonFY.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1233413": {
+      "title": "Sinners",
+      "layouts": {
+        "top20": {
+          "baseline": "/zWGxWz3zu6w2oFvwxLjkXrhWjtu.jpg",
+          "posterPath": "/1lFRMUvAtjVxR3AE1mZ9QiKIlgP.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zWGxWz3zu6w2oFvwxLjkXrhWjtu.jpg",
+          "posterPath": "/1lFRMUvAtjVxR3AE1mZ9QiKIlgP.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1234821": {
+      "title": "Jurassic World Rebirth",
+      "layouts": {
+        "top20": {
+          "baseline": "/j15dYzTx2hxqTO4E8od3ZJ9mY5k.jpg",
+          "posterPath": "/rTxsUEHPOUAQCGxmtLf5ZuiaLUj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/j15dYzTx2hxqTO4E8od3ZJ9mY5k.jpg",
+          "posterPath": "/rTxsUEHPOUAQCGxmtLf5ZuiaLUj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1078605": {
+      "title": "Weapons",
+      "layouts": {
+        "top20": {
+          "baseline": "/3npQJlwv6b9ZmNWe2ukGuBKJJvU.jpg",
+          "posterPath": "/3npQJlwv6b9ZmNWe2ukGuBKJJvU.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/3npQJlwv6b9ZmNWe2ukGuBKJJvU.jpg",
+          "posterPath": "/3npQJlwv6b9ZmNWe2ukGuBKJJvU.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
+    },
+    "movie:1242898": {
+      "title": "Predator: Badlands",
+      "layouts": {
+        "top20": {
+          "baseline": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
+          "posterPath": "/q5RSjaOWh2Q0vH9KxYHCRgjmDrK.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
+          "posterPath": "/q5RSjaOWh2Q0vH9KxYHCRgjmDrK.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1054867": {
+      "title": "One Battle After Another",
+      "layouts": {
+        "top20": {
+          "baseline": "/myR3pfQLG2hm4xM6kNuVQwUmbEa.jpg",
+          "posterPath": "/peb2f6KLNBsQ13YpsnifgV9cHoq.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/myR3pfQLG2hm4xM6kNuVQwUmbEa.jpg",
+          "posterPath": "/peb2f6KLNBsQ13YpsnifgV9cHoq.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:812583": {
+      "title": "Wake Up Dead Man: A Knives Out Mystery",
+      "layouts": {
+        "top20": {
+          "baseline": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
+          "posterPath": "/d4x5s1Jab2tsRFg32DJ9DV1OPbx.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
+          "posterPath": "/d4x5s1Jab2tsRFg32DJ9DV1OPbx.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 5,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:157239": {
+      "title": "Alien: Earth",
+      "layouts": {
+        "top20": {
+          "baseline": "/v9q9VLMTMagiqYnMP7br3FjVzcI.jpg",
+          "posterPath": "/twmaOAVsnmGnizZVCgv8vSDQGaW.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/v9q9VLMTMagiqYnMP7br3FjVzcI.jpg",
+          "posterPath": "/twmaOAVsnmGnizZVCgv8vSDQGaW.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:127532": {
+      "title": "Solo Leveling",
+      "layouts": {
+        "top20": {
+          "baseline": "/a7i9OdTUo9jZ1XoraCRIQNJ6ACX.jpg",
+          "posterPath": "/t3dDpWlb2VYOvQbeasnXd13XFyL.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/a7i9OdTUo9jZ1XoraCRIQNJ6ACX.jpg",
+          "posterPath": "/t3dDpWlb2VYOvQbeasnXd13XFyL.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:100088": {
+      "title": "The Last of Us",
+      "layouts": {
+        "top20": {
+          "baseline": "/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+          "posterPath": "/mTRaQYU0i0EhZ63TnWVYCW1ieg6.jpg",
+          "before": 0.541,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+          "posterPath": "/mTRaQYU0i0EhZ63TnWVYCW1ieg6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:240411": {
+      "title": "Dan Da Dan",
+      "layouts": {
+        "top20": {
+          "baseline": "/4h2m9BO7milJaCsbKBgKvCX0dOZ.jpg",
+          "posterPath": "/w39MQls533P0CozLKGp4d81uFaI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/4h2m9BO7milJaCsbKBgKvCX0dOZ.jpg",
+          "posterPath": "/w39MQls533P0CozLKGp4d81uFaI.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 3,
-    "text": 556,
+    "clear": 14,
+    "text": 964,
     "unknown": 0
   },
   "unresolved": {
@@ -12677,13 +13106,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:224021": {
-      "title": "The Åre Murders",
+    "tv:289729": {
+      "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
+    "movie:1322273": {
+      "title": "Aakasamlo Oka Tara",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12707,14 +13136,24 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:772": {
-      "title": "Home Alone 2: Lost in New York",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "tv:213375": {
       "title": "VisionQuest",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:273240": {
+      "title": "Off Campus",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:278178": {
+      "title": "I Will Find You",
+      "status": "partial",
+      "mode": "excluded"
+    },
+    "tv:136315": {
+      "title": "The Bear",
+      "status": "partial",
       "mode": "excluded"
     }
   }
