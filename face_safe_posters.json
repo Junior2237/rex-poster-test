@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-29T03:20:50.494456+00:00",
+  "generatedAt": "2026-12-29T13:06:45.580762+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time in... Hollywood",
+      "title": "Once Upon a Time... in Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -12530,11 +12530,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1124142": {
+      "title": "The Rivals of Amziah King",
+      "layouts": {
+        "top20": {
+          "baseline": "/3iVDCDS1VwHIm95PjWEPwsfdhaf.jpg",
+          "posterPath": "/ozibGHRKEdBmvtH1onP8r9vwJ9J.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/3iVDCDS1VwHIm95PjWEPwsfdhaf.jpg",
+          "posterPath": "/ozibGHRKEdBmvtH1onP8r9vwJ9J.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:67384": {
+      "title": "Goliath",
+      "layouts": {
+        "top20": {
+          "baseline": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+          "posterPath": "/qMBS0ztvT1tMOkZlJBBzQdG1Zvu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+          "posterPath": "/qMBS0ztvT1tMOkZlJBBzQdG1Zvu.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:286160": {
+      "title": "Whispers of Time",
+      "layouts": {
+        "top20": {
+          "baseline": "/wJE0jakauiWT1brbEXonPaL6QJM.jpg",
+          "posterPath": "/wJE0jakauiWT1brbEXonPaL6QJM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        },
+        "trending": {
+          "baseline": "/wJE0jakauiWT1brbEXonPaL6QJM.jpg",
+          "posterPath": "/wJE0jakauiWT1brbEXonPaL6QJM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "confirmed"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 2,
-    "text": 561,
+    "clear": 3,
+    "text": 556,
     "unknown": 0
   },
   "unresolved": {
@@ -12558,13 +12657,13 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "movie:1581": {
-      "title": "The Holiday",
+    "movie:13382": {
+      "title": "Rudolph the Red-Nosed Reindeer",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:13382": {
-      "title": "Rudolph the Red-Nosed Reindeer",
+    "movie:1581": {
+      "title": "The Holiday",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -12591,11 +12690,6 @@
     "movie:1145110": {
       "title": "King",
       "status": "partial",
-      "mode": "excluded"
-    },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
-      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1458099": {
