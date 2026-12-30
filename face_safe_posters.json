@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-30T07:16:31.674968+00:00",
+  "generatedAt": "2026-12-30T16:38:16.356467+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time in... Hollywood",
+      "title": "Once Upon a Time... in Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -13072,11 +13072,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:639933": {
+      "title": "The Northman",
+      "layouts": {
+        "top20": {
+          "baseline": "/rdx0bIkwxW3EHvWn5kxZBFUT1Am.jpg",
+          "posterPath": "/zUVqUuddxk81iZhLWC43D2FewOM.jpg",
+          "before": 0.12,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/rdx0bIkwxW3EHvWn5kxZBFUT1Am.jpg",
+          "posterPath": "/zUVqUuddxk81iZhLWC43D2FewOM.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
     "clear": 2,
-    "text": 595,
+    "text": 690,
     "unknown": 0
   },
   "unresolved": {
@@ -13115,11 +13148,6 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:293691": {
-      "title": "One Night in Idaho",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:289729": {
       "title": "Unaccustomed Earth",
       "status": "unresolved",
@@ -13142,6 +13170,11 @@
     },
     "tv:50042": {
       "title": "Below Deck",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
