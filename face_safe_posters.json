@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-30T16:38:16.356467+00:00",
+  "generatedAt": "2026-12-30T22:36:50.929712+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -13105,11 +13105,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1433583": {
+      "title": "The Weight",
+      "layouts": {
+        "top20": {
+          "baseline": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+          "posterPath": "/qvq82aNmGD4fyE9kK1YJV91sC7K.jpg",
+          "before": 0.15,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+          "posterPath": "/qvq82aNmGD4fyE9kK1YJV91sC7K.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:1340206": {
+      "title": "Tuner",
+      "layouts": {
+        "top20": {
+          "baseline": "/kyM60vcgf7lfofmZB4F5Rj7OrHW.jpg",
+          "posterPath": "/om130X0lY76HdKf7AVZW0Ysn09n.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/kyM60vcgf7lfofmZB4F5Rj7OrHW.jpg",
+          "posterPath": "/om130X0lY76HdKf7AVZW0Ysn09n.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "movie:767": {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "layouts": {
+        "top20": {
+          "baseline": "/db0PiSMBIlinKaPpJtZHLVhXbdZ.jpg",
+          "posterPath": "/bMgMEQs0qbhPNASpNCuT4AVRPBC.jpg",
+          "before": 0.206,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/db0PiSMBIlinKaPpJtZHLVhXbdZ.jpg",
+          "posterPath": "/bMgMEQs0qbhPNASpNCuT4AVRPBC.jpg",
+          "before": 0.113,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 4,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 2,
-    "text": 690,
+    "clear": 3,
+    "text": 691,
     "unknown": 0
   },
   "unresolved": {
@@ -13168,13 +13267,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:50042": {
-      "title": "Below Deck",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "tv:50042": {
+      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
