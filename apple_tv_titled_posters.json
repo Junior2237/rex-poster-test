@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:35:19.424767+00:00",
+  "generatedAt": "2026-12-30T07:11:24.062017+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:26:55.752557+00:00"
+      "checkedAt": "2026-12-30T07:04:10.493260+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:14:37.774179+00:00"
+      "checkedAt": "2026-12-30T06:51:11.637509+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:16:19.686438+00:00"
+      "checkedAt": "2026-12-30T06:49:47.439310+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:11:27.682143+00:00"
+      "checkedAt": "2026-12-30T06:48:47.150124+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:11:00.633235+00:00"
+      "checkedAt": "2026-12-30T06:49:05.047485+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:24:19.752752+00:00"
+      "checkedAt": "2026-12-30T07:10:39.484260+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -2879,7 +2879,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 58,
+          "discovered": 59,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -2897,13 +2897,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 20,
+          "discovered": 21,
           "checked": 8,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-06T21:07:39.898237+00:00"
+      "checkedAt": "2026-12-30T07:07:21.398932+00:00"
     },
     "movie:1255833": {
       "title": "Whalefall",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:20:35.152753+00:00"
+      "checkedAt": "2026-12-30T07:04:39.619949+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4967,7 +4967,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:35:19.369909+00:00"
+      "checkedAt": "2026-12-30T07:04:53.887980+00:00"
     },
     "movie:1697911": {
       "title": "Drummer Boy",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T07:15:10.082016+00:00"
+      "checkedAt": "2026-12-30T07:10:23.334003+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:14:30.678652+00:00"
+      "checkedAt": "2026-12-30T06:53:36.858251+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T07:17:03.964712+00:00"
+      "checkedAt": "2026-12-30T07:00:31.107330+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:25:29.129723+00:00"
+      "checkedAt": "2026-12-30T06:55:15.705970+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6231,7 +6231,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:06:59.366078+00:00"
+      "checkedAt": "2026-12-30T06:49:27.265824+00:00"
     },
     "movie:1620662": {
       "title": "The Champs",
@@ -6559,7 +6559,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T07:34:03.562067+00:00"
+      "checkedAt": "2026-12-30T07:09:36.271394+00:00"
     },
     "movie:1260649": {
       "title": "Jumanji: Open World",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:11:21.523481+00:00"
+      "checkedAt": "2026-12-30T06:53:50.169435+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:20:13.382143+00:00"
+      "checkedAt": "2026-12-30T07:00:37.234946+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:18:44.977960+00:00"
+      "checkedAt": "2026-12-30T06:57:28.068999+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:34:10.641295+00:00"
+      "checkedAt": "2026-12-30T07:11:12.779850+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:15:19.571083+00:00"
+      "checkedAt": "2026-12-30T06:53:07.937008+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:14:51.505735+00:00"
+      "checkedAt": "2026-12-30T06:50:24.908952+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -8103,7 +8103,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-29T20:15:19.797861+00:00"
+      "checkedAt": "2026-12-30T06:55:16.039539+00:00"
     },
     "tv:95350": {
       "title": "Lanterns",
@@ -8200,6 +8200,46 @@
         }
       },
       "checkedAt": "2026-12-29T20:35:19.424353+00:00"
+    },
+    "movie:1314481": {
+      "title": "The Devil Wears Prada 2",
+      "best": {
+        "path": "https://assets.fanart.tv/fanart/the-devil-wears-prada-2-69dd83fde0396.jpg",
+        "provider": "fanart",
+        "width": 1000,
+        "height": 1426,
+        "titleCheck": "ocr-title",
+        "score": 21.2141,
+        "detail": 2218.92
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 56,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 8,
+          "checked": 5,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 37,
+          "checked": 8,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T07:11:24.061644+00:00"
     }
   }
 }
