@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-29T22:27:40.318531+00:00",
+  "generatedAt": "2026-12-30T07:16:31.674968+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time... in Hollywood",
+      "title": "Once Upon a Time in... Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -9265,6 +9265,20 @@
           "width": 2000,
           "height": 3000,
           "selection": "alternate"
+        },
+        "top20": {
+          "baseline": "/tEOv8xzRs5vK4q0y7Xf3FeifBCj.jpg",
+          "posterPath": "/p54wLPLfGkZ82utyN33BZk387qe.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
         }
       }
     },
@@ -13061,8 +13075,8 @@
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 618,
+    "clear": 2,
+    "text": 595,
     "unknown": 0
   },
   "unresolved": {
@@ -13079,11 +13093,6 @@
     "movie:1457866": {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:840430": {
-      "title": "The Holdovers",
-      "status": "partial",
       "mode": "excluded"
     },
     "movie:13382": {
@@ -13106,23 +13115,23 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "tv:293691": {
+      "title": "One Night in Idaho",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:289729": {
       "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1322273": {
-      "title": "Aakasamlo Oka Tara",
-      "status": "unresolved",
+    "movie:1145110": {
+      "title": "King",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:1515392": {
-      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
