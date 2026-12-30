@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-30T20:00:20.796393+00:00",
+  "generatedAt": "2026-12-30T20:07:06.034667+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2496,13 +2496,43 @@
     },
     "tv:107113": {
       "title": "Only Murders in the Building",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/5Bl6oLxKTY0fL4PJeZdqcMytF5T.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6151,
+        "detail": 551.1
+      },
+      "native": {
+        "path": "/5Bl6oLxKTY0fL4PJeZdqcMytF5T.jpg",
+        "provider": "tmdb",
+        "width": 3840,
+        "height": 2160,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.6151,
+        "detail": 551.1
+      },
       "providers": {
         "tmdb": {
           "discovered": 55,
           "checked": 20,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -2518,13 +2548,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 30,
+          "discovered": 29,
           "checked": 20,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T01:14:18.529687+00:00",
+      "checkedAt": "2026-12-30T20:07:04.486183+00:00",
       "qualityVersion": 3
     },
     "movie:950028": {
@@ -3261,7 +3291,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 42,
+          "discovered": 46,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -3273,8 +3303,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -3285,7 +3315,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T16:05:16.924346+00:00",
+      "checkedAt": "2026-12-30T20:06:39.421656+00:00",
       "qualityVersion": 3
     },
     "movie:858035": {
@@ -19960,6 +19990,72 @@
         }
       },
       "checkedAt": "2026-12-30T20:00:20.153619+00:00",
+      "qualityVersion": 3
+    },
+    "tv:277010": {
+      "title": "The Later Daters",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T20:02:04.244259+00:00",
+      "qualityVersion": 3
+    },
+    "tv:243214": {
+      "title": "Criminal",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 8,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T20:05:21.498276+00:00",
       "qualityVersion": 3
     }
   }
