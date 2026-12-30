@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-29T20:44:03.420806+00:00",
+  "generatedAt": "2026-12-30T07:22:52.622222+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -19438,6 +19438,168 @@
         }
       },
       "checkedAt": "2026-12-29T20:43:55.588641+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1433568": {
+      "title": "The Rope Curse 4: Kuntilanak",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-30T07:16:24.539694+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1452168": {
+      "title": "Behemoth!",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 51,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T07:22:39.587937+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1340206": {
+      "title": "Tuner",
+      "best": {
+        "path": "/d3fnToNyG48FnMYSTAOe2ndyvoC.jpg",
+        "provider": "tmdb",
+        "width": 3556,
+        "height": 2000,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.4436,
+        "detail": 913.24
+      },
+      "native": {
+        "path": "/d3fnToNyG48FnMYSTAOe2ndyvoC.jpg",
+        "provider": "tmdb",
+        "width": 3556,
+        "height": 2000,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 23.4436,
+        "detail": 913.24
+      },
+      "providers": {
+        "tmdb": {
+          "discovered": 77,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T07:22:45.819488+00:00",
+      "qualityVersion": 3
+    },
+    "tv:243006": {
+      "title": "NCIS: Origins",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 18,
+          "checked": 18,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 10,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-30T07:22:52.428326+00:00",
       "qualityVersion": 3
     }
   }
