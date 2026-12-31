@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-31T20:28:18.371015+00:00",
+  "generatedAt": "2026-12-31T20:34:56.690337+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -2897,8 +2897,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 19,
-          "checked": 19,
+          "discovered": 20,
+          "checked": 20,
           "verified": 0,
           "status": "ok"
         },
@@ -2917,11 +2917,11 @@
         "tvdb": {
           "discovered": 15,
           "checked": 14,
-          "verified": 1,
+          "verified": 2,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T01:34:35.104411+00:00",
+      "checkedAt": "2026-12-31T20:34:56.380951+00:00",
       "qualityVersion": 3
     },
     "tv:79744": {
@@ -3354,7 +3354,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 32,
+          "discovered": 36,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -3366,8 +3366,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -3378,7 +3378,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-11T16:05:17.079916+00:00",
+      "checkedAt": "2026-12-31T20:34:44.679430+00:00",
       "qualityVersion": 3
     },
     "movie:791523": {
@@ -20578,6 +20578,72 @@
         }
       },
       "checkedAt": "2026-12-31T20:28:18.051227+00:00",
+      "qualityVersion": 3
+    },
+    "tv:303630": {
+      "title": "Cupertino",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 14,
+          "checked": 14,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T20:32:18.131854+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1591675": {
+      "title": "Look Back",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 61,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2026-12-31T20:34:11.773451+00:00",
       "qualityVersion": 3
     }
   }
