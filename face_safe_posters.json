@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-30T22:36:50.929712+00:00",
+  "generatedAt": "2026-12-31T07:22:34.458703+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -13204,11 +13204,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1492198": {
+      "title": "Artificial",
+      "layouts": {
+        "top20": {
+          "baseline": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "posterPath": "/h8pHTMhTIZvO209W52gqE8d93Xj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "posterPath": "/h8pHTMhTIZvO209W52gqE8d93Xj.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 3,
-    "text": 691,
+    "clear": 2,
+    "text": 578,
     "unknown": 0
   },
   "unresolved": {
@@ -13225,6 +13258,11 @@
     "movie:1457866": {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1290418": {
+      "title": "The Cycle",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:13382": {
@@ -13252,28 +13290,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1145110": {
-      "title": "King",
-      "status": "partial",
-      "mode": "excluded"
-    },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1559982": {
-      "title": "Give Me Some Sugah",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:249522": {
       "title": "Beast Games",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:50042": {
-      "title": "Below Deck",
       "status": "unresolved",
       "mode": "excluded"
     },
