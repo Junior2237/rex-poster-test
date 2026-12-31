@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-31T20:15:59.307062+00:00",
+  "generatedAt": "2026-12-31T20:28:18.371015+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -20416,6 +20416,168 @@
         }
       },
       "checkedAt": "2026-12-31T20:15:59.027525+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1280015": {
+      "title": "Sunny Dancer",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 22,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T20:22:56.873045+00:00",
+      "qualityVersion": 3
+    },
+    "movie:911430": {
+      "title": "F1",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 91,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 14,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 13,
+          "checked": 13,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T20:27:12.942809+00:00",
+      "qualityVersion": 3
+    },
+    "tv:95557": {
+      "title": "INVINCIBLE",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/368207/backgrounds/608d53f31dfc1.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6926,
+        "detail": 1197.56
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 63,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 49,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T20:28:09.119580+00:00",
+      "qualityVersion": 3
+    },
+    "tv:136315": {
+      "title": "The Bear",
+      "best": {
+        "path": "https://artworks.thetvdb.com/banners/v4/series/403294/backgrounds/6a3e272895b47.jpg",
+        "provider": "tvdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6279,
+        "detail": 626.52
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 136,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 22,
+          "checked": 20,
+          "verified": 1,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T20:28:18.051227+00:00",
       "qualityVersion": 3
     }
   }
