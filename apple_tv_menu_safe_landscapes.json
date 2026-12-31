@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2026-12-31T07:22:10.502627+00:00",
+  "generatedAt": "2026-12-31T07:26:41.155884+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -975,13 +975,43 @@
     },
     "tv:213562": {
       "title": "Crystal Lake",
-      "best": null,
-      "native": null,
+      "best": {
+        "path": "/jzgdYAEAiwY2Y2QNIovrxltm3zu.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6826,
+        "detail": 1083.76
+      },
+      "native": {
+        "path": "/jzgdYAEAiwY2Y2QNIovrxltm3zu.jpg",
+        "provider": "tmdb",
+        "width": 1920,
+        "height": 1080,
+        "titleCheck": "ocr-title",
+        "menuSafe": true,
+        "safeZone": [
+          0.06,
+          0.08,
+          0.94,
+          0.68
+        ],
+        "score": 21.6826,
+        "detail": 1083.76
+      },
       "providers": {
         "tmdb": {
           "discovered": 21,
           "checked": 20,
-          "verified": 0,
+          "verified": 1,
           "status": "ok"
         },
         "tvmaze": {
@@ -1003,7 +1033,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-11-30T13:43:13.610670+00:00",
+      "checkedAt": "2026-12-31T07:26:28.351812+00:00",
       "qualityVersion": 3
     },
     "movie:1083381": {
@@ -3517,8 +3547,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 6,
-          "checked": 6,
+          "discovered": 9,
+          "checked": 9,
           "verified": 0,
           "status": "ok"
         },
@@ -3529,8 +3559,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
+          "discovered": 1,
+          "checked": 1,
           "verified": 0,
           "status": "ok"
         },
@@ -3541,7 +3571,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-12T09:56:46.934307+00:00",
+      "checkedAt": "2026-12-31T07:24:34.183970+00:00",
       "qualityVersion": 3
     },
     "tv:243875": {
@@ -20188,6 +20218,72 @@
         }
       },
       "checkedAt": "2026-12-31T07:22:10.289803+00:00",
+      "qualityVersion": 3
+    },
+    "tv:281235": {
+      "title": "Star Gate",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T07:22:33.400129+00:00",
+      "qualityVersion": 3
+    },
+    "tv:124003": {
+      "title": "Perfect World",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 50,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 6,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 10,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2026-12-31T07:26:40.909686+00:00",
       "qualityVersion": 3
     }
   }
