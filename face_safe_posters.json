@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-31T07:22:34.458703+00:00",
+  "generatedAt": "2026-12-31T16:49:44.310413+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11504,7 +11504,7 @@
       }
     },
     "tv:93870": {
-      "title": "SAS: Rogue Heroes",
+      "title": "SAS Rogue Heroes",
       "layouts": {
         "top20": {
           "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
@@ -13240,8 +13240,8 @@
     }
   },
   "textScreening": {
-    "clear": 2,
-    "text": 578,
+    "clear": 0,
+    "text": 576,
     "unknown": 0
   },
   "unresolved": {
@@ -13285,9 +13285,24 @@
       "status": "partial",
       "mode": "excluded"
     },
+    "tv:75666": {
+      "title": "McMafia",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "tv:289729": {
       "title": "Unaccustomed Earth",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:339650": {
+      "title": "The Day",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1145110": {
+      "title": "King",
+      "status": "partial",
       "mode": "excluded"
     },
     "movie:1458099": {
