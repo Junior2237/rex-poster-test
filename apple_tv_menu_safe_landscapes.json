@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2027-01-01T07:48:59.272441+00:00",
+  "generatedAt": "2027-01-01T20:33:50.864452+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -20842,6 +20842,138 @@
         }
       },
       "checkedAt": "2027-01-01T07:40:59.920884+00:00",
+      "qualityVersion": 3
+    },
+    "tv:345598": {
+      "title": "How To Lose It All",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-01T20:30:58.750698+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1654912": {
+      "title": "Mayan: Chapter 1",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "status": "error: TypeError",
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0
+        }
+      },
+      "checkedAt": "2027-01-01T20:31:34.791555+00:00",
+      "qualityVersion": 3
+    },
+    "tv:210178": {
+      "title": "Black Snow",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 2,
+          "checked": 2,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 5,
+          "checked": 5,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-01T20:33:43.627934+00:00",
+      "qualityVersion": 3
+    },
+    "movie:1062722": {
+      "title": "Frankenstein",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 154,
+          "checked": 20,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "not applicable"
+        },
+        "fanart": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 15,
+          "checked": 15,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-01T20:33:50.517173+00:00",
       "qualityVersion": 3
     }
   }
