@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:41:24.164313+00:00",
+  "generatedAt": "2027-01-01T20:15:36.869099+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:16:10.309890+00:00"
+      "checkedAt": "2027-01-01T20:06:30.175196+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:18:56.746220+00:00"
+      "checkedAt": "2027-01-01T20:09:00.377491+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:13:51.501450+00:00"
+      "checkedAt": "2027-01-01T20:03:31.812762+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1527,7 +1527,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:17:54.150017+00:00"
+      "checkedAt": "2027-01-01T20:07:34.669085+00:00"
     },
     "tv:103540": {
       "title": "Percy Jackson and the Olympians",
@@ -4095,7 +4095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T19:08:37.871338+00:00"
+      "checkedAt": "2027-01-01T20:15:04.631903+00:00"
     },
     "movie:1058424": {
       "title": "Hope",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:26:33.640331+00:00"
+      "checkedAt": "2027-01-01T20:15:22.549894+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4559,7 +4559,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 55,
+          "discovered": 56,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:22:49.328321+00:00"
+      "checkedAt": "2027-01-01T20:14:43.694278+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:22:24.962788+00:00"
+      "checkedAt": "2027-01-01T20:15:08.730892+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:27:14.740360+00:00"
+      "checkedAt": "2027-01-01T20:12:31.815306+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:13:55.683489+00:00"
+      "checkedAt": "2027-01-01T20:03:34.537561+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-30T07:00:37.234946+00:00"
+      "checkedAt": "2027-01-01T20:12:03.316239+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:31:28.153363+00:00"
+      "checkedAt": "2027-01-01T20:15:36.868662+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:22:21.695862+00:00"
+      "checkedAt": "2027-01-01T20:10:55.595442+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:18:14.959567+00:00"
+      "checkedAt": "2027-01-01T20:08:08.859214+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -8423,7 +8423,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:18:14.597037+00:00"
+      "checkedAt": "2027-01-01T20:06:57.708595+00:00"
     },
     "movie:1081003": {
       "title": "Supergirl",
