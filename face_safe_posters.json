@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2027-01-01T13:18:09.086202+00:00",
+  "generatedAt": "2027-01-01T22:37:52.266449+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -4288,7 +4288,7 @@
       }
     },
     "movie:466272": {
-      "title": "Once Upon a Time... in Hollywood",
+      "title": "Once Upon a Time in... Hollywood",
       "layouts": {
         "top20": {
           "baseline": "/xCsSce4T4MC7T4Trn18d94lSdxE.jpg",
@@ -13303,11 +13303,110 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:6357": {
+      "title": "The Twilight Zone",
+      "layouts": {
+        "top20": {
+          "baseline": "/vgWeFyAi093C5g3CZ3oLZQyJwqB.jpg",
+          "posterPath": "/b1laeVae3gvduafaRewFuDbbP5N.jpg",
+          "before": 0.604,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/vgWeFyAi093C5g3CZ3oLZQyJwqB.jpg",
+          "posterPath": "/b1laeVae3gvduafaRewFuDbbP5N.jpg",
+          "before": 0.467,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:249037": {
+      "title": "The Twin",
+      "layouts": {
+        "top20": {
+          "baseline": "/hi3ElruL8XVwe6cBmKFpBsnFNd5.jpg",
+          "posterPath": "/gVKyNP4SxJo1gj0FOeFePkYWmm6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/hi3ElruL8XVwe6cBmKFpBsnFNd5.jpg",
+          "posterPath": "/gVKyNP4SxJo1gj0FOeFePkYWmm6.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 2,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
+    },
+    "tv:114461": {
+      "title": "Ahsoka",
+      "layouts": {
+        "top20": {
+          "baseline": "/eSSpDAvWfpASFacpG3p88fH9Go5.jpg",
+          "posterPath": "/x6FWc2SkuiHvBGHf3LG8usWzwhS.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/eSSpDAvWfpASFacpG3p88fH9Go5.jpg",
+          "posterPath": "/x6FWc2SkuiHvBGHf3LG8usWzwhS.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 1,
+          "faceAssessment": "overlap_within_limit",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 2,
-    "text": 767,
+    "clear": 4,
+    "text": 690,
     "unknown": 0
   },
   "unresolved": {
@@ -13346,18 +13445,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:339650": {
-      "title": "The Day",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:45571": {
       "title": "The Story of Film: An Odyssey",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:6357": {
-      "title": "The Twilight Zone",
+    "tv:339650": {
+      "title": "The Day",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13366,24 +13460,14 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:249037": {
-      "title": "The Twin",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:290897": {
-      "title": "We Live in Nanjing",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:337733": {
       "title": "The Fledgling Demon Lord's Starter Shop",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1145110": {
-      "title": "King",
-      "status": "partial",
+    "tv:210178": {
+      "title": "Black Snow",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:1458099": {
@@ -13394,11 +13478,6 @@
     "movie:1515392": {
       "title": "Bad Day",
       "status": "unresolved",
-      "mode": "excluded"
-    },
-    "movie:772": {
-      "title": "Home Alone 2: Lost in New York",
-      "status": "partial",
       "mode": "excluded"
     },
     "tv:249522": {
