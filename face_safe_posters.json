@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2027-01-01T01:43:22.658925+00:00",
+  "generatedAt": "2027-01-01T13:18:09.086202+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -13270,11 +13270,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:284": {
+      "title": "The Apartment",
+      "layouts": {
+        "top20": {
+          "baseline": "/zoRtYw6m36Mc2vDQRo5itwYt7DV.jpg",
+          "posterPath": "/xZ91xt6EzAW3noiuRTNUE7gIRrn.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/zoRtYw6m36Mc2vDQRo5itwYt7DV.jpg",
+          "posterPath": "/xZ91xt6EzAW3noiuRTNUE7gIRrn.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1000,
+          "height": 1500,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 1,
-    "text": 623,
+    "clear": 2,
+    "text": 767,
     "unknown": 0
   },
   "unresolved": {
@@ -13293,6 +13326,11 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "movie:62838": {
+      "title": "New Year's Eve",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
     "movie:1290418": {
       "title": "The Cycle",
       "status": "partial",
@@ -13308,18 +13346,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:45571": {
-      "title": "The Story of Film: An Odyssey",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
     "tv:339650": {
       "title": "The Day",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:75666": {
-      "title": "McMafia",
+    "tv:45571": {
+      "title": "The Story of Film: An Odyssey",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:6357": {
+      "title": "The Twilight Zone",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13328,13 +13366,18 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:289729": {
-      "title": "Unaccustomed Earth",
+    "tv:249037": {
+      "title": "The Twin",
       "status": "unresolved",
       "mode": "excluded"
     },
     "tv:290897": {
       "title": "We Live in Nanjing",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "tv:337733": {
+      "title": "The Fledgling Demon Lord's Starter Shop",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13345,6 +13388,11 @@
     },
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
+      "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:1515392": {
+      "title": "Bad Day",
       "status": "unresolved",
       "mode": "excluded"
     },
