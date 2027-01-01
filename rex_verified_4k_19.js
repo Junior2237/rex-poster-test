@@ -1,15 +1,15 @@
 /*
  * Rex — Verified 4K Collection (19 titles)
- * Standalone, fixed collection. No charts, substitutions or artwork lookups.
+ * Standalone, fixed collection with complete eight-poster rotation. No charts, substitutions or artwork lookups.
  * Original landscape key art; 3840 x 2160, embedded titles.
- * Latest recommendations first. No changes to other widgets.
+ * Latest recommendations first on launch. Two complete groups per cycle; carry three forward. No changes to other widgets.
  */
 var WidgetMetadata = {
   id: "junior.rex.verified.4k.19",
   title: "Apple TV — Verified 4K Collection",
-  description: "19 hand-selected movies and TV shows with fixed 3840×2160 titled landscape art.",
+  description: "19 fixed 3840×2160 titled artworks, rotating in complete groups of eight. Two groups per cycle; the other three go first next cycle.",
   author: "Junior",
-  version: "1.0.0",
+  version: "1.0.1",
   requiredVersion: "0.0.1",
   modules: [{
     id: "verified-4k-19",
@@ -43,8 +43,90 @@ var VERIFIED_TITLES = [
   ["The Super Mario Galaxy Movie","movie",1226863,"2026-04-01","https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt8eeb12ea714f4781/69f24ef3709dafd0e62ab1b3/TheSuperMarioGalaxyMovie_keyart_mobile_3840x2160.jpg"]
 ];
 
+// Rex Top Shelf displays at most eight cards. Keep a request-driven cursor
+// rather than returning the same 19 in the same order on every refresh.
+// Two complete groups are one cycle. The unshown three lead the next cycle;
+// walking the circular roster ensures all 19 appear before any title repeats.
+var VERIFIED_GROUP_SIZE = 8;
+var VERIFIED_GROUPS_PER_CYCLE = 2;
+var VERIFIED_ROTATION_MS = 30000;
+var VERIFIED_ROTATION_NAMESPACE = "junior.rex.verified.4k.19.rotation";
+var VERIFIED_ROTATION_KEY = "complete-groups-v1";
+var verifiedRotationMemory = null;
+
+function verifiedRosterSignature() {
+  return VERIFIED_TITLES.map(function(row) { return row[1] + ":" + row[2]; }).join("|");
+}
+
+function verifiedReadRotation(shared) {
+  try {
+    if (typeof Widget === "undefined") return null;
+    var store = shared ? Widget.sharedCache : Widget.storage;
+    if (!store || typeof store.get !== "function") return null;
+    var raw = shared ? store.get(VERIFIED_ROTATION_NAMESPACE, VERIFIED_ROTATION_KEY) :
+      store.get(VERIFIED_ROTATION_NAMESPACE + ":" + VERIFIED_ROTATION_KEY);
+    return typeof raw === "string" ? JSON.parse(raw) : raw;
+  } catch (e) { return null; }
+}
+
+function verifiedWriteRotation(state, shared) {
+  try {
+    if (typeof Widget === "undefined") return false;
+    var store = shared ? Widget.sharedCache : Widget.storage;
+    if (!store || typeof store.set !== "function") return false;
+    var raw = JSON.stringify(state);
+    if (shared) store.set(VERIFIED_ROTATION_NAMESPACE, VERIFIED_ROTATION_KEY, raw);
+    else store.set(VERIFIED_ROTATION_NAMESPACE + ":" + VERIFIED_ROTATION_KEY, raw);
+    return true;
+  } catch (e) { return false; }
+}
+
+function verifiedValidRotation(state, now, roster) {
+  return state && state.roster === roster &&
+    Number.isInteger(state.start) && state.start >= 0 && state.start < VERIFIED_TITLES.length &&
+    Number.isInteger(state.group) && state.group >= 0 && state.group < VERIFIED_GROUPS_PER_CYCLE &&
+    Number.isFinite(state.at) && state.at >= 0 && state.at <= now;
+}
+
+function verifiedNextRotation(now, previous) {
+  var roster = verifiedRosterSignature();
+  var n = VERIFIED_TITLES.length;
+  if (!verifiedValidRotation(previous, now, roster)) {
+    return {roster:roster, start:0, group:0, at:now};
+  }
+  if (now - previous.at < VERIFIED_ROTATION_MS) return previous;
+  var group = previous.group + 1;
+  var start = previous.start;
+  if (group === VERIFIED_GROUPS_PER_CYCLE) {
+    group = 0;
+    start = (start + VERIFIED_GROUP_SIZE * VERIFIED_GROUPS_PER_CYCLE) % n;
+  }
+  return {roster:roster, start:start, group:group, at:now};
+}
+
 async function loadVerified4KTitles() {
-  return VERIFIED_TITLES.map(function (row, index) {
+  var now = Date.now(), roster = verifiedRosterSignature();
+  var previous = [verifiedRotationMemory, verifiedReadRotation(true), verifiedReadRotation(false)]
+    .reduce(function(best, state) {
+      return verifiedValidRotation(state, now, roster) && (!best || state.at > best.at) ? state : best;
+    }, null);
+  var state = verifiedNextRotation(now, previous);
+  var sharedSaved = verifiedWriteRotation(state, true);
+  var localSaved = verifiedWriteRotation(state, false);
+  // If neither persistent store works and the context restarts, use a
+  // deterministic time-slot cursor instead of permanently replaying group 1.
+  if (!previous && !sharedSaved && !localSaved) {
+    var slot = Math.floor(now / VERIFIED_ROTATION_MS);
+    state.start = (Math.floor(slot / VERIFIED_GROUPS_PER_CYCLE) % VERIFIED_TITLES.length *
+      VERIFIED_GROUPS_PER_CYCLE * VERIFIED_GROUP_SIZE) % VERIFIED_TITLES.length;
+    state.group = slot % VERIFIED_GROUPS_PER_CYCLE;
+  }
+  verifiedRotationMemory = state;
+  var offset = state.start + state.group * VERIFIED_GROUP_SIZE;
+  var indexes = [];
+  for (var i = 0; i < VERIFIED_GROUP_SIZE; i++) indexes.push((offset + i) % VERIFIED_TITLES.length);
+  return indexes.map(function (index, position) {
+    var row = VERIFIED_TITLES[index];
     var title = row[0], mediaType = row[1], id = row[2];
     var date = row[3], url = row[4];
     return {
@@ -56,7 +138,7 @@ async function loadVerified4KTitles() {
       year: Number(date.slice(0, 4)),
       releaseDate: date,
       rank: index + 1,
-      position: index + 1,
+      position: position + 1,
       posterPath: url,
       posterUrl: url,
       detailPoster: url,
