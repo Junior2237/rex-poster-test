@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2026-12-31T16:49:44.310413+00:00",
+  "generatedAt": "2027-01-01T01:43:22.658925+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -11504,7 +11504,7 @@
       }
     },
     "tv:93870": {
-      "title": "SAS Rogue Heroes",
+      "title": "SAS: Rogue Heroes",
       "layouts": {
         "top20": {
           "baseline": "/qEaxiDrPaTY34eIg6naXMfM2IKC.jpg",
@@ -13237,11 +13237,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "tv:46195": {
+      "title": "MONOGATARI Series",
+      "layouts": {
+        "top20": {
+          "baseline": "/z0GPizkLzcx2pmyXJJQewg8EvhC.jpg",
+          "posterPath": "/v0r5GzZnFinf5QWXALbacBjw9jr.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1240,
+          "height": 1754,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/z0GPizkLzcx2pmyXJJQewg8EvhC.jpg",
+          "posterPath": "/v0r5GzZnFinf5QWXALbacBjw9jr.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 1240,
+          "height": 1754,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 0,
-    "text": 576,
+    "clear": 1,
+    "text": 623,
     "unknown": 0
   },
   "unresolved": {
@@ -13280,9 +13313,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:171802": {
-      "title": "Blade Runner 2099",
-      "status": "partial",
+    "tv:339650": {
+      "title": "The Day",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "tv:75666": {
@@ -13290,13 +13323,18 @@
       "status": "unresolved",
       "mode": "excluded"
     },
+    "tv:171802": {
+      "title": "Blade Runner 2099",
+      "status": "partial",
+      "mode": "excluded"
+    },
     "tv:289729": {
       "title": "Unaccustomed Earth",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:339650": {
-      "title": "The Day",
+    "tv:290897": {
+      "title": "We Live in Nanjing",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13308,6 +13346,11 @@
     "movie:1458099": {
       "title": "The Only Living Pickpocket in New York",
       "status": "unresolved",
+      "mode": "excluded"
+    },
+    "movie:772": {
+      "title": "Home Alone 2: Lost in New York",
+      "status": "partial",
       "mode": "excluded"
     },
     "tv:249522": {
@@ -13330,8 +13373,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:136315": {
-      "title": "The Bear",
+    "tv:256721": {
+      "title": "Gachiakuta",
       "status": "partial",
       "mode": "excluded"
     }
