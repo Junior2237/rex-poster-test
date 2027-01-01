@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2027-01-01T07:41:00.286836+00:00",
+  "generatedAt": "2027-01-01T07:48:59.272441+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3793,8 +3793,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 16,
-          "checked": 16,
+          "discovered": 15,
+          "checked": 15,
           "verified": 0,
           "status": "ok"
         },
@@ -3805,19 +3805,19 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 0,
-          "checked": 0,
-          "verified": 0,
-          "status": "ok"
-        },
-        "tvdb": {
           "discovered": 1,
           "checked": 1,
           "verified": 0,
           "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
         }
       },
-      "checkedAt": "2026-12-12T10:09:49.756740+00:00",
+      "checkedAt": "2027-01-01T07:48:17.984293+00:00",
       "qualityVersion": 3
     },
     "tv:292741": {
@@ -4006,7 +4006,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 115,
+          "discovered": 104,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -4018,8 +4018,8 @@
           "status": "not applicable"
         },
         "fanart": {
-          "discovered": 3,
-          "checked": 1,
+          "discovered": 4,
+          "checked": 2,
           "verified": 0,
           "status": "ok"
         },
@@ -4030,7 +4030,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:02:34.435358+00:00",
+      "checkedAt": "2027-01-01T07:48:59.121519+00:00",
       "qualityVersion": 3
     },
     "tv:345433": {
@@ -4072,7 +4072,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 80,
+          "discovered": 90,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -4090,13 +4090,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 2,
-          "checked": 2,
+          "discovered": 3,
+          "checked": 3,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:09:21.026128+00:00",
+      "checkedAt": "2027-01-01T07:48:30.206284+00:00",
       "qualityVersion": 3
     },
     "movie:1058424": {
@@ -4129,7 +4129,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:09:56.666146+00:00",
+      "checkedAt": "2027-01-01T07:48:53.241169+00:00",
       "qualityVersion": 3
     },
     "tv:64840": {
