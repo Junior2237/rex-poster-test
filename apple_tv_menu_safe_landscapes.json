@@ -11,7 +11,7 @@
   "minimumHeight": 1080,
   "minimumDetail": 250,
   "scanPages": 10,
-  "generatedAt": "2027-01-02T07:16:26.211281+00:00",
+  "generatedAt": "2027-01-02T07:23:59.101377+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -3940,7 +3940,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 23,
+          "discovered": 27,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -3964,7 +3964,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:02:03.994000+00:00",
+      "checkedAt": "2027-01-02T07:23:38.788615+00:00",
       "qualityVersion": 3
     },
     "movie:1248832": {
@@ -4138,7 +4138,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 20,
+          "discovered": 21,
           "checked": 20,
           "verified": 0,
           "status": "ok"
@@ -4156,13 +4156,13 @@
           "status": "ok"
         },
         "tvdb": {
-          "discovered": 8,
-          "checked": 7,
+          "discovered": 12,
+          "checked": 11,
           "verified": 0,
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-13T05:09:56.950240+00:00",
+      "checkedAt": "2027-01-02T07:23:58.796827+00:00",
       "qualityVersion": 3
     },
     "movie:1419806": {
@@ -21502,6 +21502,72 @@
         }
       },
       "checkedAt": "2027-01-02T07:16:25.881908+00:00",
+      "qualityVersion": 3
+    },
+    "tv:286867": {
+      "title": "Too Hot to Handle: Italy",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 7,
+          "checked": 7,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-02T07:18:11.062034+00:00",
+      "qualityVersion": 3
+    },
+    "tv:247085": {
+      "title": "My Sibling's Romance",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 12,
+          "checked": 12,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 9,
+          "checked": 9,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-02T07:23:52.904875+00:00",
       "qualityVersion": 3
     }
   }
