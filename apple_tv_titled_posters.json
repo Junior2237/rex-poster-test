@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:15:36.869099+00:00",
+  "generatedAt": "2027-01-02T07:10:45.615991+00:00",
   "chart": "tmdb/trending/all/day",
   "providers": [
     "tmdb",
@@ -87,7 +87,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:33:51.128676+00:00"
+      "checkedAt": "2027-01-02T07:07:38.829496+00:00"
     },
     "movie:1480665": {
       "title": "The Hunchback, Soul of Paris",
@@ -447,7 +447,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 101,
+          "discovered": 106,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -471,7 +471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:06:30.175196+00:00"
+      "checkedAt": "2027-01-02T06:47:19.624156+00:00"
     },
     "tv:293607": {
       "title": "100 Days of Deception",
@@ -959,7 +959,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:09:00.377491+00:00"
+      "checkedAt": "2027-01-02T06:53:22.068570+00:00"
     },
     "movie:1195803": {
       "title": "Wicker",
@@ -1095,7 +1095,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 28,
+          "discovered": 29,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -1119,7 +1119,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:03:31.812762+00:00"
+      "checkedAt": "2027-01-02T06:44:32.405474+00:00"
     },
     "tv:85077": {
       "title": "The Chosen",
@@ -1295,8 +1295,8 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 8,
-          "checked": 8,
+          "discovered": 7,
+          "checked": 7,
           "verified": 0,
           "status": "ok"
         },
@@ -1319,7 +1319,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-28T22:55:13.123237+00:00"
+      "checkedAt": "2027-01-02T07:07:21.430138+00:00"
     },
     "tv:73223": {
       "title": "Black Clover",
@@ -1399,7 +1399,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-27T06:21:42.761841+00:00"
+      "checkedAt": "2027-01-02T07:10:45.614639+00:00"
     },
     "movie:1496696": {
       "title": "Breeder",
@@ -1655,7 +1655,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-31T07:00:19.829349+00:00"
+      "checkedAt": "2027-01-02T07:10:44.205333+00:00"
     },
     "tv:312580": {
       "title": "The Grim Lover",
@@ -4127,7 +4127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:15:22.549894+00:00"
+      "checkedAt": "2027-01-02T06:54:16.356155+00:00"
     },
     "movie:1125627": {
       "title": "DreamQuil",
@@ -4559,7 +4559,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 56,
+          "discovered": 58,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -4583,7 +4583,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:14:43.694278+00:00"
+      "checkedAt": "2027-01-02T06:57:34.820163+00:00"
     },
     "movie:1437511": {
       "title": "How to Rob a Bank",
@@ -5127,7 +5127,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:23:56.474073+00:00"
+      "checkedAt": "2027-01-02T07:00:13.572746+00:00"
     },
     "tv:338215": {
       "title": "The Riot",
@@ -5471,7 +5471,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:15:08.730892+00:00"
+      "checkedAt": "2027-01-02T07:00:44.230156+00:00"
     },
     "tv:343253": {
       "title": "TIMBERLAKE",
@@ -5791,7 +5791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-31T20:16:25.449839+00:00"
+      "checkedAt": "2027-01-02T07:05:13.495155+00:00"
     },
     "movie:617126": {
       "title": "The Fantastic 4: First Steps",
@@ -5983,7 +5983,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:12:31.815306+00:00"
+      "checkedAt": "2027-01-02T07:04:14.745141+00:00"
     },
     "movie:1870711": {
       "title": "Avengers: Doomsday World Premiere",
@@ -6015,7 +6015,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-25T06:38:14.150852+00:00"
+      "checkedAt": "2027-01-02T06:54:38.133707+00:00"
     },
     "movie:1286656": {
       "title": "I Play Rocky",
@@ -6567,7 +6567,7 @@
       "native": null,
       "providers": {
         "tmdb": {
-          "discovered": 22,
+          "discovered": 25,
           "checked": 8,
           "verified": 0,
           "status": "ok"
@@ -6591,7 +6591,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:03:34.537561+00:00"
+      "checkedAt": "2027-01-02T06:44:35.129284+00:00"
     },
     "movie:1137888": {
       "title": "The Man with the Bag",
@@ -6791,7 +6791,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:12:03.316239+00:00"
+      "checkedAt": "2027-01-02T06:50:09.414146+00:00"
     },
     "tv:236356": {
       "title": "Family Matters",
@@ -6919,7 +6919,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T07:35:44.592363+00:00"
+      "checkedAt": "2027-01-02T06:58:59.814145+00:00"
     },
     "movie:675871": {
       "title": "Super Troopers 3",
@@ -7095,7 +7095,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:15:36.868662+00:00"
+      "checkedAt": "2027-01-02T07:07:36.287148+00:00"
     },
     "tv:207863": {
       "title": "Mayfair Witches",
@@ -7303,7 +7303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:10:55.595442+00:00"
+      "checkedAt": "2027-01-02T06:48:25.828793+00:00"
     },
     "tv:313346": {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -7463,7 +7463,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:08:08.859214+00:00"
+      "checkedAt": "2027-01-02T06:53:42.953145+00:00"
     },
     "movie:1480574": {
       "title": "Just Play Dead",
@@ -8303,7 +8303,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2026-12-31T07:11:17.206354+00:00"
+      "checkedAt": "2027-01-02T07:10:14.467917+00:00"
     },
     "movie:1327819": {
       "title": "Hoppers",
@@ -8423,7 +8423,7 @@
           "status": "ok"
         }
       },
-      "checkedAt": "2027-01-01T20:06:57.708595+00:00"
+      "checkedAt": "2027-01-02T06:51:31.827541+00:00"
     },
     "movie:1081003": {
       "title": "Supergirl",
@@ -8504,6 +8504,78 @@
         }
       },
       "checkedAt": "2027-01-01T07:41:24.163922+00:00"
+    },
+    "tv:249037": {
+      "title": "The Twin",
+      "best": null,
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 4,
+          "checked": 4,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 3,
+          "checked": 3,
+          "verified": 0,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 0,
+          "checked": 0,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 1,
+          "checked": 1,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-02T06:43:03.989343+00:00"
+    },
+    "tv:114461": {
+      "title": "Ahsoka",
+      "best": {
+        "path": "https://static.tvmaze.com/uploads/images/original_untouched/470/1177127.jpg",
+        "provider": "tvmaze",
+        "width": 1013,
+        "height": 1500,
+        "titleCheck": "ocr-title",
+        "score": 21.2352,
+        "detail": 1096.28
+      },
+      "native": null,
+      "providers": {
+        "tmdb": {
+          "discovered": 64,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvmaze": {
+          "discovered": 6,
+          "checked": 6,
+          "verified": 1,
+          "status": "ok"
+        },
+        "fanart": {
+          "discovered": 13,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        },
+        "tvdb": {
+          "discovered": 53,
+          "checked": 8,
+          "verified": 0,
+          "status": "ok"
+        }
+      },
+      "checkedAt": "2027-01-02T06:57:27.412164+00:00"
     }
   }
 }
