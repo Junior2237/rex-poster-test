@@ -3,7 +3,7 @@
   "algorithm": "yunet-ppocr-v5",
   "displayAuditVersion": 1,
   "displayUpgrades": [],
-  "generatedAt": "2027-01-01T22:37:52.266449+00:00",
+  "generatedAt": "2027-01-02T07:05:06.586141+00:00",
   "overrides": {
     "movie:2609": {
       "title": "Planes, Trains and Automobiles",
@@ -13402,11 +13402,44 @@
           "selection": "alternate"
         }
       }
+    },
+    "movie:1514026": {
+      "title": "Buddy",
+      "layouts": {
+        "top20": {
+          "baseline": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+          "posterPath": "/hSeIUtEzU4FGwhxYMINP0WUkBcZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        },
+        "trending": {
+          "baseline": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+          "posterPath": "/hSeIUtEzU4FGwhxYMINP0WUkBcZ.jpg",
+          "before": 0.0,
+          "after": 0.0,
+          "textCheck": "clear",
+          "textModel": "ppocrv3-en",
+          "faceCheck": "clear",
+          "faceCount": 0,
+          "faceAssessment": "no_faces_detected",
+          "width": 2000,
+          "height": 3000,
+          "selection": "alternate"
+        }
+      }
     }
   },
   "textScreening": {
-    "clear": 4,
-    "text": 690,
+    "clear": 1,
+    "text": 665,
     "unknown": 0
   },
   "unresolved": {
@@ -13430,9 +13463,9 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1290418": {
-      "title": "The Cycle",
-      "status": "partial",
+    "movie:281": {
+      "title": "Strange Days",
+      "status": "unresolved",
       "mode": "excluded"
     },
     "movie:13382": {
@@ -13460,13 +13493,8 @@
       "status": "partial",
       "mode": "excluded"
     },
-    "tv:337733": {
-      "title": "The Fledgling Demon Lord's Starter Shop",
-      "status": "unresolved",
-      "mode": "excluded"
-    },
-    "tv:210178": {
-      "title": "Black Snow",
+    "tv:290897": {
+      "title": "We Live in Nanjing",
       "status": "unresolved",
       "mode": "excluded"
     },
@@ -13475,13 +13503,13 @@
       "status": "unresolved",
       "mode": "excluded"
     },
-    "movie:1515392": {
-      "title": "Bad Day",
+    "tv:249522": {
+      "title": "Beast Games",
       "status": "unresolved",
       "mode": "excluded"
     },
-    "tv:249522": {
-      "title": "Beast Games",
+    "tv:215307": {
+      "title": "The Traitors",
       "status": "unresolved",
       "mode": "excluded"
     },
